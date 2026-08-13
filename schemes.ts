@@ -232,4 +232,44 @@ export const schemes: Scheme[] = [
   dateValue: "2026-06-25",
   color: "#FF6B00"
 },
+{
+  id: 20260714001,
+  tag: "LAUNCH · JUL 14",
+  name: "🩺 Nalam TN — Digital Health Platform",
+  status: "ACTIVE", statusClass: "",
+  desc: "CM Vijay launched the Nalam TN digital health platform on July 14, 2026, alongside healthcare projects worth ₹139 crore and appointment orders for 2,144 healthcare personnel (Assistant Medical Officers and Health Inspectors Grade II). Its core component, the NalamAI conversational WhatsApp chatbot (launched July 8 at Rajiv Gandhi Government General Hospital; save 96192 22999 and send 'Hi'), offers outpatient appointment booking, self-registration, doctors' prescriptions, laboratory test reports, and a locator for nearby government hospitals and health centres — in Tamil and English. First phase covers 22 districts, strengthening digital healthcare delivery across Tamil Nadu.",
+  date: "Launched: July 14, 2026 · Health & Family Welfare Department",
+  dateValue: "2026-07-14",
+  color: "#00C9A7"
+},
+{
+  id: 20260805001,
+  tag: "BUDGET · AUG 5",
+  name: "🎀 Annanin Seer — Women's Welfare Scheme",
+  status: "PENDING", statusClass: "pending",
+  desc: "Announced in Budget 2026-27 as the funded alternative to the manifesto's pledged ₹2,500/month cash aid for women — provides a set of gold and silk sarees instead of a monthly cash transfer. Budget allocation: ₹812 crore. Implementation GO yet to be issued as of August 13, 2026.",
+  date: "Announced: August 5, 2026 · Budget 2026-27",
+  dateValue: "2026-08-05",
+  color: "#FFB800"
+},
+{
+  id: 20260805002,
+  tag: "BUDGET · AUG 5",
+  name: "🐄 Free Milch Cow Revival Scheme",
+  status: "PENDING", statusClass: "pending",
+  desc: "Budget 2026-27 scheme to revive free milch-cow distribution for rural women, targeting about 10,000 women per year. Budget allocation: ₹57 crore. Implementation GO yet to be issued as of August 13, 2026.",
+  date: "Announced: August 5, 2026 · Budget 2026-27",
+  dateValue: "2026-08-05",
+  color: "#FFB800"
+},
+{
+  id: 20260805003,
+  tag: "BUDGET · AUG 5",
+  name: "🏭 New SIPCOT Industrial Parks",
+  status: "PENDING", statusClass: "pending",
+  desc: "Budget 2026-27 commitment to develop new SIPCOT industrial parks over five years to expand manufacturing capacity and attract investment across districts. Budget allocation: ₹3,200 crore over 5 years.",
+  date: "Announced: August 5, 2026 · Budget 2026-27",
+  dateValue: "2026-08-05",
+  color: "#1A73E8"
+},
 ];

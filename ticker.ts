@@ -25,7 +25,7 @@ export const tickerItems: TickerItem[] = [
   { id: 20260513001, tag: "DAY 3",     tagIcon: "✅",  text: "May 13: Trust Vote passed — 144 Ayes vs 22 Noes. DMK + DMDK walked out. 25 AIADMK rebels backed Vijay" },
   { id: 20260513002, tag: "ASSEMBLY",  tagIcon: "🗳️", text: "TVK won 108 seats — First non-Dravidian party govt since 1967" },
   { id: 20260513003, tag: "MANIFESTO", tagIcon: "📊",  text: "₹2,500/month for women below 60 years — Implementation pending" },
-  { id: 20260700001, tag: "UPCOMING",  tagIcon: "📋",  text: "First full budget 2026–27 expected June–July 2026" },
+  { id: 20260700001, tag: "BUDGET",    tagIcon: "📋",  text: "Budget 2026-27 presented Aug 5 by FM N Marie Wilson — ₹4.72L cr disbursements, fiscal deficit ₹1.22L cr" },
   { id: 20260522001, tag: "CABINET",   tagIcon: "👥",  text: "Cabinet expansion complete with 35 ministers from TVK, INC, VCK, and IUML coalition" },
   { id: 20260523001, tag: "DELHI VISIT", tagIcon: "✈️", text: "CM Vijay visits New Delhi for the first time since taking office to meet PM Modi and President Murmu" },
   { id: 20260523002, tag: "WELFARE",     tagIcon: "💼", text: "PWD Minister Aadhav Arjuna guarantees job security and alternative government positions for closed TASMAC shop workers" },
@@ -55,5 +55,15 @@ export const tickerItems: TickerItem[] = [
   { id: 20260618001, tag: "ASSEMBLY",  tagIcon: "🏛️", text: "Jun 18: 2nd Session opens — Governor Arlekar reaffirms two-language policy, announces Social Justice Survey; DMK protests with black badges" },
   { id: 20260622001, tag: "SCHEME",    tagIcon: "💍", text: "Thaimaaman Gold Ring Scheme: every newborn in TN govt hospitals gets 1g gold ring — GO issued Jun 22, ₹755 cr annual budget" },
   { id: 20260624001, tag: "JOBS",      tagIcon: "⚡", text: "TNEB Mega Recruitment: 20,449 vacancies announced in Assembly — 15,058 new posts + 5,391 pending Gangman appointments" },
-  { id: 20260625001, tag: "ENERGY",    tagIcon: "⚡", text: "TNEB White Paper: power sector debt ₹2.47L cr — No tariff hike for 2026, free electricity for farmers continues" }
+  { id: 20260625001, tag: "ENERGY",    tagIcon: "⚡", text: "TNEB White Paper: power sector debt ₹2.47L cr — No tariff hike for 2026, free electricity for farmers continues" },
+  { id: 20260707001, tag: "INVESTMENT",tagIcon: "⚡", text: "Hitachi Energy signs ₹1,000 cr MoU — HVDC tech and manufacturing expansion in Chennai and Chengalpattu, 1,000 high-tech jobs" },
+  { id: 20260709001, tag: "INVESTMENT",tagIcon: "🔋", text: "Vikram Solar to build ₹15,037 cr BESS plant at SIPCOT Gangaikondan, Tirunelveli — 2,670 jobs, TN's largest energy-storage investment" },
+  { id: 20260710001, tag: "KARUR",     tagIcon: "🏭", text: "CM Vijay in Karur: ₹850 cr Adidas footwear plant phase II foundation laid — job orders handed to 31 families of crush victims" },
+  { id: 20260714001, tag: "HEALTH",    tagIcon: "🩺", text: "Nalam TN digital health platform launched — NalamAI WhatsApp chatbot for OP booking; ₹139 cr projects, 2,144 health staff appointed" },
+  { id: 20260720001, tag: "INVESTMENT",tagIcon: "🚗", text: "Ford Motor to restart Maraimalainagar engine plant — ₹3,250 cr investment, ~600 jobs" },
+  { id: 20260730001, tag: "INVESTMENT",tagIcon: "🌐", text: "4 global MoUs signed: Chubb & Nordex GCCs, MotiveLink ₹300 cr plant, Univ. of Western Australia's first India campus in Chennai" },
+  { id: 20260805002, tag: "BUDGET",    tagIcon: "💰", text: "Budget 2026-27: ₹2,500/mo women's aid, free LPG & senior pension NOT funded — 'Annanin Seer' gold/saree scheme (₹812 cr) instead" },
+  { id: 20260806001, tag: "FARMERS",   tagIcon: "🌾", text: "Agriculture Budget: ₹5,932 cr cooperative crop loan waiver for 14.43 lakh farmers" },
+  { id: 20260810001, tag: "ASSEMBLY",  tagIcon: "🏛️", text: "Assembly unanimously mandates 'Tamil Thai Vazhthu' at the start of all govt functions, schools and PSUs statewide" },
+  { id: 20260813001, tag: "INVESTMENT",tagIcon: "🏆", text: "100 Days: Vetri TN Investors Conclave nets ₹1,02,514 cr across 104 MoUs, ~1.21 lakh jobs projected — govt-claimed figure, disputed by opposition" }
 ];

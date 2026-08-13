@@ -470,5 +470,148 @@ export const newsFeed: FeedItem[] = [
     text: "CM Vijay writes to PM Modi opposing NLC India Limited divestment, seeking protection of workers' employment and Tamil Nadu's coal supply security.",
     source: "Source: CMO Press Release",
     color: "#FF4757"
+  },
+  {
+    id: 20260626001,
+    date: "June 26, 2026",
+    dateValue: "2026-06-26",
+    text: "International Day Against Drug Abuse: CM Vijay flags off the 'Start Run, Stop Drugs' anti-drug awareness run and awards the Chief Minister's Police Medal 2026 for outstanding work in eradicating drug production and illicit trafficking.",
+    source: "Source: CMO Press Release",
+    color: "#FF4757"
+  },
+  {
+    id: 20260629001,
+    date: "June 29, 2026",
+    dateValue: "2026-06-29",
+    text: "CM Vijay chairs the two-day conference of District Collectors, Police Officers and Forest Officers (June 29-30). Awards presented for Best District Collector, Best Commissioner of Police, excellence in all 20 health indicators, crime control, and Green Awards for environmental protection.",
+    source: "Source: CMO Press Release",
+    color: "#1A73E8"
+  },
+  {
+    id: 20260701001,
+    date: "July 1, 2026",
+    dateValue: "2026-07-01",
+    text: "CM Vijay writes to PM Modi raising concerns over the Centre's new Viksit Bharat - Guarantee for Rozgar and Ajeevika Mission (Gramin) scheme, effective July 1 — warns its revised funding pattern would impose an additional burden of over ₹5,000 crore on Tamil Nadu.",
+    source: "Source: The South First / CMO D.O. Letter",
+    color: "#FF4757"
+  },
+  {
+    id: 20260707001,
+    date: "July 7, 2026",
+    dateValue: "2026-07-07",
+    text: "Hitachi Energy signs ₹1,000 crore MoU with Tamil Nadu in CM Vijay's presence — expansion of its Global Technology and Innovation Centre at Porur and manufacturing facility at Chengalpattu for semiconductor-based HVDC conversion equipment; about 1,000 high-skilled technology jobs over 3-5 years.",
+    source: "Source: The Print / Deccan Herald",
+    color: "#00C9A7",
+    highlight: true
+  },
+  {
+    id: 20260709001,
+    date: "July 9, 2026",
+    dateValue: "2026-07-09",
+    text: "Vikram Solar signs MoU for a ₹15,037 crore Battery Energy Storage Systems (BESS) manufacturing facility at SIPCOT Gangaikondan, Tirunelveli — around 2,670 jobs, one of TN's largest advanced energy-storage investments. TNEB Ltd also signs MoU with IIT Madras for adoption of advanced technologies.",
+    source: "Source: SolarQuarter / Energetica India",
+    color: "#00C9A7",
+    highlight: true
+  },
+  {
+    id: 20260710001,
+    date: "July 10, 2026",
+    dateValue: "2026-07-10",
+    text: "CM Vijay makes his first visit to Karur since the September 27 crowd crush — hands over compassionate appointment orders to 31 legal heirs of the victims and lays the foundation stone for Evervan Kothari Footwear's ₹850 crore phase II non-leather footwear plant (Adidas) at Manavasi, expected to employ about 6,750 people.",
+    source: "Source: Business Today / The South First",
+    color: "#FF6B00",
+    highlight: true
+  },
+  {
+    id: 20260713001,
+    date: "July 13, 2026",
+    dateValue: "2026-07-13",
+    text: "TVK government to give final approval to key budget proposals at a Cabinet meeting chaired by CM Vijay on July 16; the first full Budget 2026-27 is expected to be presented in the Assembly in the first week of August. Pre-budget consultations with sector representatives held July 14.",
+    source: "Source: New Kerala / ProKerala",
+    color: "#FFB800"
+  },
+  {
+    id: 20260714001,
+    date: "July 14, 2026",
+    dateValue: "2026-07-14",
+    text: "CM Vijay launches the Nalam TN digital health platform with the NalamAI WhatsApp chatbot for OP booking, lab reports and prescriptions — unveils ₹139 crore healthcare projects and distributes appointment orders to 2,144 healthcare personnel.",
+    source: "Source: ETV Bharat / News Today",
+    color: "#00C9A7"
+  },
+  {
+    id: 20260715001,
+    date: "July 15, 2026",
+    dateValue: "2026-07-15",
+    text: "Kerala Home Minister calls on CM Vijay in Chennai — Tamil Nadu and Kerala hold discussions on joint measures to prevent inter-state drug trafficking. CM also pays floral tributes to Perunthalaivar Kamarajar on his 124th birth anniversary.",
+    source: "Source: CMO Press Release",
+    color: "#1A73E8"
+  },
+  {
+    id: 20260716001,
+    date: "July 16, 2026",
+    dateValue: "2026-07-16",
+    text: "CM Vijay chairs the second Cabinet meeting to finalize Budget 2026-27 proposals — warns ministers against corruption and publicity-seeking 'reel' gimmicks. Separately, Greater Chennai Corporation suspends six officials over bribery and tender-fraud allegations.",
+    source: "Source: The Week / Prokerala",
+    color: "#FF4757"
+  },
+  {
+    id: 20260720001,
+    date: "July 20, 2026",
+    dateValue: "2026-07-20",
+    text: "Ford Motor Company delegation, led by VP Mathew Godlewski, meets CM Vijay — confirms it will resume engine production at its idle Maraimalainagar plant (dormant since 2021) with a ₹3,250 crore investment, creating about 600 jobs.",
+    source: "Source: NewsToday / ETV Bharat",
+    color: "#00C9A7",
+    highlight: true
+  },
+  {
+    id: 20260730001,
+    date: "July 30, 2026",
+    dateValue: "2026-07-30",
+    text: "CM Vijay witnesses four global MoU signings via Guidance Tamil Nadu: Chubb (Swiss insurer, first India GCC, ~220 jobs), Nordex (German wind-turbine maker, first India GCC, ~1,000 jobs), MotiveLink (South Korean auto-components, ₹300 crore plant at SIPCOT Pillaipakkam, ~1,500 jobs), and the University of Western Australia's first India campus in Velachery, Chennai (₹125 crore).",
+    source: "Source: Business Standard / SiliconIndia",
+    color: "#00C9A7",
+    highlight: true
+  },
+  {
+    id: 20260805001,
+    date: "August 5, 2026",
+    dateValue: "2026-08-05",
+    text: "Finance Minister N. Marie Wilson presents the TVK government's maiden Budget 2026-27 in the Assembly: ₹3,50,766 crore total receipts, ₹4,72,585 crore disbursements, fiscal deficit ₹1,21,819 crore (~3% of GSDP). Key allocations: School Education ₹44,527 cr, Health ₹23,357 cr, Social Welfare ₹9,818 cr. The promised ₹2,500/month women's cash aid, free LPG cylinders and ₹3,000 senior pension are not funded; 'Annanin Seer' (gold + silk saree for women, ₹812 cr) is funded instead. DMK and AIADMK both criticised the budget; Congress (coalition partner) welcomed it.",
+    source: "Source: DT Next / ANI / Deccan Chronicle",
+    color: "#FFB800",
+    highlight: true
+  },
+  {
+    id: 20260806001,
+    date: "August 6, 2026",
+    dateValue: "2026-08-06",
+    text: "Agriculture Minister R. Vinoth presents the Agriculture Budget 2026-27 — includes a ₹5,932 crore cooperative crop loan waiver for 14.43 lakh farmers, short of the manifesto's full waiver pledge.",
+    source: "Source: DT Next",
+    color: "#FFB800"
+  },
+  {
+    id: 20260810001,
+    date: "August 10, 2026",
+    dateValue: "2026-08-10",
+    text: "CM Vijay moves a Government Resolution, unanimously adopted by the Assembly, making 'Tamil Thai Vazhthu' mandatory as the first item at all government functions, educational institutions and PSUs across Tamil Nadu.",
+    source: "Source: Deccan Herald / Business Standard",
+    color: "#1A73E8"
+  },
+  {
+    id: 20260811001,
+    date: "August 11, 2026",
+    dateValue: "2026-08-11",
+    text: "Assembly unanimously adopts two resolutions: urging the Centre to abolish NEET for UG medical admissions in favour of Class 12 marks (moved by Health Minister K. Arunraaj), and opposing the proposed Foreign Contribution (Regulation) Amendment Bill, 2026 (moved by Minister Rajmohan).",
+    source: "Source: Organiser / The Hans India",
+    color: "#1A73E8"
+  },
+  {
+    id: 20260813001,
+    date: "August 13, 2026",
+    dateValue: "2026-08-13",
+    text: "CM Vijay inaugurates the 'Vetri Tamil Nadu Investors Conclave 2026' at ITC Grand Chola, Chennai, marking the government's self-declared 'first 100 days' milestone — announces cumulative investment commitments of ₹1,02,514 crore across 104 MoUs, projected to create 1.21 lakh jobs. Largest sectors: data centres (₹26,417 cr), automobile (₹17,073 cr), renewable energy (₹15,787 cr). Opposition (DMK) and analysts have questioned the figure, alleging many MoUs are pre-existing projects re-announced as new.",
+    source: "Source: ANI / The Tribune / ThePrint",
+    color: "#00C9A7",
+    highlight: true
   }
 ];

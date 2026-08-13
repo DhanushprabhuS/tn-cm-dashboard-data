@@ -19,13 +19,6 @@ export interface CalendarItem {
 
 export const assemblyCalendar: CalendarItem[] = [
   {
-    id: 20260601001,
-    icon: "💰",
-    date: "Expected: June–July 2026",
-    title: "Full State Budget 2026–27",
-    desc: "Vijay govt's first full budget. Will cover welfare scheme funding (₹2,500/women, LPG, pensions), debt management, and capital expenditure. State debt at ₹9.52 lakh crore inherited from previous govt.",
-  },
-  {
     id: 20260701001,
     icon: "📜",
     date: "Expected: Q3 2026",
@@ -60,12 +53,5 @@ export const assemblyCalendar: CalendarItem[] = [
     date: "Closed: June 23, 2026",
     title: "First Session Closed — 13 Days, 13 Bills",
     desc: "The First Session of the 17th Tamil Nadu Legislative Assembly concluded on June 23, 2026 after 13 sitting days (May 11 – June 23). Key milestones: Trust Vote passed (Day 3), unanimous Mekedatu resolution (June 19), CM Vijay's maiden full floor speech (June 23). 13 bills introduced · 629 questions listed · 245 papers laid · 228 members participated.",
-  },
-  {
-    id: 20260700001,
-    icon: "💰",
-    date: "Expected: July 2026",
-    title: "Full State Budget 2026–27",
-    desc: "Vijay government's first full annual budget — expected to address welfare scheme funding (₹2,500/month women aid, LPG, pensions), TNEB debt restructuring strategy following the white papers, and capital expenditure roadmap.",
   },
 ];

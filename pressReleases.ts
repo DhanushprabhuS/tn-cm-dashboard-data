@@ -3659,5 +3659,2653 @@ export const pressReleases: PressRelease[] = [
     pdfUrls: [
       "https://cms.tn.gov.in/cms_migrated/document/press_release/pr110626_210.pdf"
     ]
-  }
+  },
+  {
+    id: 20260714001,
+    dept: ["Labour"],
+    date: "July 14, 2026",
+    dateValue: "2026-07-14",
+    title: "Honble Minister for Agriculture and Farmers Welfare called on the Director of IIT Madras and held discussions on Agricultural Technology, Skill Development and Employment Opportunities",
+    summary: "Official press release from the Tamil Nadu government regarding: Honble Minister for Agriculture and Farmers Welfare called on the Director of IIT Madras and held discussions on Agricultural Technology, Skill Development and Employment Opportunities.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr140726_agri1.JPG"],
+    pdfUrls: []
+  },
+  {
+    id: 20260714002,
+    dept: ["General"],
+    date: "July 14, 2026",
+    dateValue: "2026-07-14",
+    title: "Honble Ministers held pre-budget discussion with Representatives of various sectors for the 2026–27 Tamil Nadu budget",
+    summary: "Official press release from the Tamil Nadu government regarding: Honble Ministers held pre-budget discussion with Representatives of various sectors for the 2026–27 Tamil Nadu budget.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr140726_m.JPG"],
+    pdfUrls: []
+  },
+  {
+    id: 20260714003,
+    dept: ["General"],
+    date: "July 14, 2026",
+    dateValue: "2026-07-14",
+    title: "Honble Minister for Agriculture and Farmers Welfare chaired review meeting of the Sugar Department for 2026–27 budget",
+    summary: "Official press release from the Tamil Nadu government regarding: Honble Minister for Agriculture and Farmers Welfare chaired review meeting of the Sugar Department for 2026–27 budget.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr140726_agri.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260714004,
+    dept: ["Education"],
+    date: "July 14, 2026",
+    dateValue: "2026-07-14",
+    title: "Honble Minister for School Education, Tamil Development, Information and Publicity issued no objection certificates and school opening permissions to private schools",
+    summary: "Official press release from the Tamil Nadu government regarding: Honble Minister for School Education, Tamil Development, Information and Publicity issued no objection certificates and school opening permissions to private schools.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr140726_sedu1.JPG"],
+    pdfUrls: []
+  },
+  {
+    id: 20260714005,
+    dept: ["CMO"],
+    date: "July 14, 2026",
+    dateValue: "2026-07-14",
+    title: "Honble Chief Minister chaired review meeting on the schemes and activities of the Fisheries and Fishermen Welfare Department",
+    summary: "Official press release from the Tamil Nadu government regarding: Honble Chief Minister chaired review meeting on the schemes and activities of the Fisheries and Fishermen Welfare Department.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr140726p.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260714006,
+    dept: ["CMO"],
+    date: "July 14, 2026",
+    dateValue: "2026-07-14",
+    title: "Honble Chief Minister chaired review meeting on the schemes and activities of the Animal Husbandry and Dairy Development Department",
+    summary: "Official press release from the Tamil Nadu government regarding: Honble Chief Minister chaired review meeting on the schemes and activities of the Animal Husbandry and Dairy Development Department.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr140726o.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260714007,
+    dept: ["CMO"],
+    date: "July 14, 2026",
+    dateValue: "2026-07-14",
+    title: "Ambassador of the Republic of Kazakhstan to India called on the Honble Chief Minister",
+    summary: "Official press release from the Tamil Nadu government regarding: Ambassador of the Republic of Kazakhstan to India called on the Honble Chief Minister.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr140726m.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr140726n.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260714008,
+    dept: ["Education"],
+    date: "July 14, 2026",
+    dateValue: "2026-07-14",
+    title: "Honble Ministers for Public Works, Sports Development, School Education, Tamil Development, Information and Publicity distributed benches and desks to 18 schools under Hyundai Mobis CSR Initiative",
+    summary: "Official press release from the Tamil Nadu government regarding: Honble Ministers for Public Works, Sports Development, School Education, Tamil Development, Information and Publicity distributed benches and desks to 18 schools under Hyundai Mobis CSR Initiative.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr140726_sedu.JPG"],
+    pdfUrls: []
+  },
+  {
+    id: 20260714009,
+    dept: ["Water Resources"],
+    date: "July 14, 2026",
+    dateValue: "2026-07-14",
+    title: "Representatives of the Tamil Nadu Rural Development workers association called on the Honble Minister for Rural Development and Water Resources",
+    summary: "Official press release from the Tamil Nadu government regarding: Representatives of the Tamil Nadu Rural Development workers association called on the Honble Minister for Rural Development and Water Resources.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr140726_rd.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260714010,
+    dept: ["General"],
+    date: "July 14, 2026",
+    dateValue: "2026-07-14",
+    title: "Honble Minister for Commercial Taxes and Registration inaugurated the new administrative wing at the integrated commercial taxes and registration department complex, Nandanam, Chennai",
+    summary: "Official press release from the Tamil Nadu government regarding: Honble Minister for Commercial Taxes and Registration inaugurated the new administrative wing at the integrated commercial taxes and registration department complex, Nandanam, Chennai.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr140726_ctax.jpeg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260714011,
+    dept: ["Food and Civil Supplies"],
+    date: "July 14, 2026",
+    dateValue: "2026-07-14",
+    title: "Honble Minister for Food and Civil Supplies met the Honble Union Minister for Consumer Affairs, Food and Public Distribution and presented key proposals",
+    summary: "Official press release from the Tamil Nadu government regarding: Honble Minister for Food and Civil Supplies met the Honble Union Minister for Consumer Affairs, Food and Public Distribution and presented key proposals.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr140726_fcs.JPG"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr140726_398.pdf"]
+  },
+  {
+    id: 20260714012,
+    dept: ["General"],
+    date: "July 14, 2026",
+    dateValue: "2026-07-14",
+    title: "Release of water from Amaravathi Dam through the River Sluice for drinking water supply in Tiruppur district",
+    summary: "Official press release from the Tamil Nadu government regarding: Release of water from Amaravathi Dam through the River Sluice for drinking water supply in Tiruppur district.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr140726_397.pdf", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr140726_397.pdf"]
+  },
+  {
+    id: 20260714013,
+    dept: ["CMO"],
+    date: "July 14, 2026",
+    dateValue: "2026-07-14",
+    title: "Solatium from the Chief Minister’s Public Relief Fund to the families of the victim and the injured in the boiler explosion at a private factory in SIPCOT Industrial Estate, Gummidipoondi, Tiruvallur District",
+    summary: "Official press release from the Tamil Nadu government regarding: Solatium from the Chief Minister’s Public Relief Fund to the families of the victim and the injured in the boiler explosion at a private factory in SIPCOT Industrial Estate, Gummidipoondi, Tiruvallur District.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr140726_396.pdf", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr140726_396.pdf"]
+  },
+  {
+    id: 20260714014,
+    dept: ["General"],
+    date: "July 14, 2026",
+    dateValue: "2026-07-14",
+    title: "Presenceless Registration – Daily online consultation and process demonstration for the public",
+    summary: "Official press release from the Tamil Nadu government regarding: Presenceless Registration – Daily online consultation and process demonstration for the public.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr140726_395.pdf", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr140726_395.pdf"]
+  },
+  {
+    id: 20260714015,
+    dept: ["General"],
+    date: "July 14, 2026",
+    dateValue: "2026-07-14",
+    title: "Additional advance registration slots allocated at all Sub-Registrar offices on 16th July 2026 for public convenience",
+    summary: "Official press release from the Tamil Nadu government regarding: Additional advance registration slots allocated at all Sub-Registrar offices on 16th July 2026 for public convenience.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr140726_394.pdf", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr140726_394.pdf"]
+  },
+  {
+    id: 20260714016,
+    dept: ["General"],
+    date: "July 14, 2026",
+    dateValue: "2026-07-14",
+    title: "Honble Ministers to pay floral tributes to the statue of Thanithamizh Iyakkam Leader Maraimalai Adigal on 15th July 2026",
+    summary: "Official press release from the Tamil Nadu government regarding: Honble Ministers to pay floral tributes to the statue of Thanithamizh Iyakkam Leader Maraimalai Adigal on 15th July 2026.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr140726_393.pdf", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr140726_393.pdf"]
+  },
+  {
+    id: 20260714017,
+    dept: ["General"],
+    date: "July 14, 2026",
+    dateValue: "2026-07-14",
+    title: "Honble Ministers for Handlooms, Textiles, Khadi and Industries, Investment Promotion and Commerce visited and reviewed the modernised Co-optex Puduppaavu showroom in New Delhi",
+    summary: "Official press release from the Tamil Nadu government regarding: Honble Ministers for Handlooms, Textiles, Khadi and Industries, Investment Promotion and Commerce visited and reviewed the modernised Co-optex Puduppaavu showroom in New Delhi.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr140726_m1.jpg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr140726_392.pdf"]
+  },
+  {
+    id: 20260714018,
+    dept: ["General"],
+    date: "July 14, 2026",
+    dateValue: "2026-07-14",
+    title: "Honble Minister for Handlooms, Textiles and Khadi presented Memorandum to the Honble Union Minister for Textiles",
+    summary: "Official press release from the Tamil Nadu government regarding: Honble Minister for Handlooms, Textiles and Khadi presented Memorandum to the Honble Union Minister for Textiles.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr140726_hhtk.jpg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr140726_391.pdf"]
+  },
+  {
+    id: 20260714019,
+    dept: ["Education"],
+    date: "July 14, 2026",
+    dateValue: "2026-07-14",
+    title: "Directorate of Collegiate Education – Applications invited for general transfer counselling for non-teaching staff in Government Arts, Science and Education Colleges",
+    summary: "Official press release from the Tamil Nadu government regarding: Directorate of Collegiate Education – Applications invited for general transfer counselling for non-teaching staff in Government Arts, Science and Education Colleges.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr140726_390.pdf", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr140726_390.pdf"]
+  },
+  {
+    id: 20260714020,
+    dept: ["CMO"],
+    date: "July 14, 2026",
+    dateValue: "2026-07-14",
+    title: "Honble Chief Minister distributed appointment orders to Assistant Medical Officers and Health Inspectors (Grade II)",
+    summary: "Official press release from the Tamil Nadu government regarding: Honble Chief Minister distributed appointment orders to Assistant Medical Officers and Health Inspectors (Grade II).",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr140726h.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr140726i.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr140726k.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr140726l.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr140726j.jpg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr140726_389.pdf"]
+  },
+  {
+    id: 20260715001,
+    dept: ["CMO"],
+    date: "July 15, 2026",
+    dateValue: "2026-07-15",
+    title: "Honble Minister for Home Affairs, Kerala held discussions with the Honble Chief Minister on preventing drug trafficking between Tamil Nadu and Kerala",
+    summary: "The Minister for Home Affairs, Kerala held discussions with the The Chief Minister on preventing drug trafficking between Tamil Nadu and Kerala.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr150726f.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260715002,
+    dept: ["CMO"],
+    date: "July 15, 2026",
+    dateValue: "2026-07-15",
+    title: "Honble Chief Minister chaired review meeting on the schemes and activities of the Youth Welfare and Sports Development Department",
+    summary: "The Chief Minister chaired review meeting on the schemes and activities of the Youth Welfare and Sports Development Department.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr150726g.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260715003,
+    dept: ["CMO"],
+    date: "July 15, 2026",
+    dateValue: "2026-07-15",
+    title: "Honble Minister for Home Affairs, Kerala, called on the Honble Chief Minister",
+    summary: "The Minister for Home Affairs, Kerala, called on the The Chief Minister.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr150726e.JPG"],
+    pdfUrls: []
+  },
+  {
+    id: 20260715004,
+    dept: ["CMO"],
+    date: "July 15, 2026",
+    dateValue: "2026-07-15",
+    title: "State Secretary of the Communist Party of India called on the Honble Chief Minister",
+    summary: "State Secretary of the Communist Party of India called on the The Chief Minister.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr150726d.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260715005,
+    dept: ["CMO"],
+    date: "July 15, 2026",
+    dateValue: "2026-07-15",
+    title: "President, Managing Trustee and Representatives of Siruthuli Voluntary Organisation called on the Honble Chief Minister",
+    summary: "President, Managing Trustee and Representatives of Siruthuli Voluntary Organisation called on the The Chief Minister.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr150726c.JPG"],
+    pdfUrls: []
+  },
+  {
+    id: 20260715006,
+    dept: ["Govt of TN"],
+    date: "July 15, 2026",
+    dateValue: "2026-07-15",
+    title: "Honble Ministers for Handlooms, Textiles, Khadi and Industries, Investment Promotion and Commerce inaugurated Bharat Tex 2026 International Textile Exhibition and Conference along with the Honble Union Minister for Textiles",
+    summary: "The Ministers for Handlooms, Textiles, Khadi and Industries, Investment Promotion and Commerce inaugurated Bharat Tex 2026 International Textile Exhibition and Conference along with the The Union Minister for Textiles.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr150726_hhtk.jpg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr150726_403.pdf"]
+  },
+  {
+    id: 20260715007,
+    dept: ["CMO"],
+    date: "July 15, 2026",
+    dateValue: "2026-07-15",
+    title: "Social media post of the Honble Chief Minister on the occasion of the birth anniversary of the father of the Thanithamizh Movement, Maraimalai Adigal",
+    summary: "Social media post of the The Chief Minister on the occasion of the birth anniversary of the father of the Thanithamizh Movement, Maraimalai Adigal.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr150726_401.pdf"]
+  },
+  {
+    id: 20260715008,
+    dept: ["CMO"],
+    date: "July 15, 2026",
+    dateValue: "2026-07-15",
+    title: "Honble Chief Minister paid floral tributes to the statue of Perunthalaivar Kamarajar on his 124th birth anniversary",
+    summary: "The Chief Minister paid floral tributes to the statue of Perunthalaivar Kamarajar on his 124th birth anniversary.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr150726a.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr150726b.jpg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr150726_400.pdf"]
+  },
+  {
+    id: 20260715009,
+    dept: ["CMO"],
+    date: "July 15, 2026",
+    dateValue: "2026-07-15",
+    title: "Social media post of the Honble Chief Minister on the occasion of the birth anniversary of Perunthalaivar Kamarajar",
+    summary: "Social media post of the The Chief Minister on the occasion of the birth anniversary of Perunthalaivar Kamarajar.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr150726_399.pdf"]
+  },
+  {
+    id: 20260715010,
+    dept: ["Govt of TN"],
+    date: "July 15, 2026",
+    dateValue: "2026-07-15",
+    title: "Honble Ministers held pre-budget discussion with Officials and Representatives of various departments for the 2026–27 budget",
+    summary: "The Ministers held pre-budget discussion with Officials and Representatives of various departments for the 2026–27 budget.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr150726_m.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260715011,
+    dept: ["Food and Civil Supplies Dept"],
+    date: "July 15, 2026",
+    dateValue: "2026-07-15",
+    title: "Honble Minister for Food and Civil Supplies distributed new electronic family cards to 608 beneficiaries in Chennai North Zone",
+    summary: "The Minister for Food and Civil Supplies distributed new electronic family cards to 608 beneficiaries in Chennai North Zone.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr150726_fcs1.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr150726_fcs2.jpg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr150726_409.pdf"]
+  },
+  {
+    id: 20260715012,
+    dept: ["School Education Dept"],
+    date: "July 15, 2026",
+    dateValue: "2026-07-15",
+    title: "Department of Information and Public Relations to organise Celebrating Education competitions for students and the public on the birth anniversary of Perunthalaivar Kamarajar",
+    summary: "Department of Information and Public Relations to organise Celebrating Education competitions for students and the public on the birth anniversary of Perunthalaivar Kamarajar.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr150726_408.pdf"]
+  },
+  {
+    id: 20260715013,
+    dept: ["Water Resources Dept"],
+    date: "July 15, 2026",
+    dateValue: "2026-07-15",
+    title: "Release of water from Barur Periya Eri for irrigation in Pochampalli taluk, Krishnagiri district",
+    summary: "Release of water from Barur Periya Eri for irrigation in Pochampalli taluk, Krishnagiri district.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr150726_407.pdf"]
+  },
+  {
+    id: 20260715014,
+    dept: ["Water Resources Dept"],
+    date: "July 15, 2026",
+    dateValue: "2026-07-15",
+    title: "Release of water from Krishnagiri reservoir for irrigation in Krishnagiri district",
+    summary: "Release of water from Krishnagiri reservoir for irrigation in Krishnagiri district.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr150726_406.pdf"]
+  },
+  {
+    id: 20260715015,
+    dept: ["Water Resources Dept"],
+    date: "July 15, 2026",
+    dateValue: "2026-07-15",
+    title: "Release of water from Kodumudiyar reservoir for irrigation in Tirunelveli district",
+    summary: "Release of water from Kodumudiyar reservoir for irrigation in Tirunelveli district.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr150726_405.pdf"]
+  },
+  {
+    id: 20260715016,
+    dept: ["Govt of TN"],
+    date: "July 15, 2026",
+    dateValue: "2026-07-15",
+    title: "Honble Minister for Animal Husbandry inaugurated Girls’ Hostel buildings at Tirunelveli and Orathanadu, reviewed TANUVAS activities and paid floral tributes to Perunthalaivar Kamarajar - Tamil Version",
+    summary: "The Minister for Animal Husbandry inaugurated Girls’ Hostel buildings at Tirunelveli and Orathanadu, reviewed TANUVAS activities and paid floral tributes to Perunthalaivar Kamarajar - Tamil Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr150726_t_404.pdf"]
+  },
+  {
+    id: 20260715017,
+    dept: ["Govt of TN"],
+    date: "July 15, 2026",
+    dateValue: "2026-07-15",
+    title: "Honble Minister for Animal Husbandry inaugurated Girls’ Hostel buildings at Tirunelveli and Orathanadu, reviewed TANUVAS activities and paid floral tributes to Perunthalaivar Kamarajar - English Version",
+    summary: "The Minister for Animal Husbandry inaugurated Girls’ Hostel buildings at Tirunelveli and Orathanadu, reviewed TANUVAS activities and paid floral tributes to Perunthalaivar Kamarajar - English Version.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr150726_ah.jpg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr150726_e_404.pdf"]
+  },
+  {
+    id: 20260715018,
+    dept: ["Govt of TN"],
+    date: "July 15, 2026",
+    dateValue: "2026-07-15",
+    title: "Overseas Manpower Corporation Limited (OMCL) offers HRD attestation and Apostille services for students and overseas job seekers",
+    summary: "Overseas Manpower Corporation Limited (OMCL) offers HRD attestation and Apostille services for students and overseas job seekers.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr150726_402.pdf"]
+  },
+  {
+    id: 20260716001,
+    dept: ["Food and Civil Supplies Dept"],
+    date: "July 16, 2026",
+    dateValue: "2026-07-16",
+    title: "Honble Minister for Food and Civil Supplies distributed new electronic family cards to 967 beneficiaries in Chennai North Zone",
+    summary: "The Minister for Food and Civil Supplies distributed new electronic family cards to 967 beneficiaries in Chennai North Zone.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr160726_fcs.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260716002,
+    dept: ["School Education Dept"],
+    date: "July 16, 2026",
+    dateValue: "2026-07-16",
+    title: "Honble Minister for School Education, Tamil Development, Information and Publicity chaired a review meeting on the functioning of Tamil Development, Information and Publicity, Stationery and Printing Departments",
+    summary: "The Minister for School Education, Tamil Development, Information and Publicity chaired a review meeting on the functioning of Tamil Development, Information and Publicity, Stationery and Printing Departments.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr160726_sedu1.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260716003,
+    dept: ["School Education Dept"],
+    date: "July 16, 2026",
+    dateValue: "2026-07-16",
+    title: "Director of Art and Culture called on the Honble Minister for School Education, Tamil Development, Information and Publicity",
+    summary: "Director of Art and Culture called on the The Minister for School Education, Tamil Development, Information and Publicity.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr160726_sedu.JPG"],
+    pdfUrls: []
+  },
+  {
+    id: 20260716004,
+    dept: ["CMO"],
+    date: "July 16, 2026",
+    dateValue: "2026-07-16",
+    title: "Honble Chief Minister chaired review meeting of the Agriculture and Farmers Welfare Department",
+    summary: "The Chief Minister chaired review meeting of the Agriculture and Farmers Welfare Department.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr160726c.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260716005,
+    dept: ["CMO"],
+    date: "July 16, 2026",
+    dateValue: "2026-07-16",
+    title: "Honble Chief Minister chaired the second Cabinet Meeting at the Secretariat",
+    summary: "The Chief Minister chaired the second Cabinet Meeting at the Secretariat.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr160726a.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr160726b.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260716006,
+    dept: ["PWD"],
+    date: "July 16, 2026",
+    dateValue: "2026-07-16",
+    title: "Honble Minister for Public Works and Sports Development chaired review meeting on northeast monsoon preparedness in chennai and surrounding areas",
+    summary: "The Minister for Public Works and Sports Development chaired review meeting on northeast monsoon preparedness in chennai and surrounding areas.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr160726_pwsd.jpg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr160726_412.pdf"]
+  },
+  {
+    id: 20260716007,
+    dept: ["Govt of TN"],
+    date: "July 16, 2026",
+    dateValue: "2026-07-16",
+    title: "Government of Tamil Nadu announced auction of State Government securities to be conducted by the RBI on 21st July  2026 - English Version",
+    summary: "Government of Tamil Nadu announced auction of State Government securities to be conducted by the RBI on 21st July 2026 - English Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr160726_e_411.pdf"]
+  },
+  {
+    id: 20260716008,
+    dept: ["Govt of TN"],
+    date: "July 16, 2026",
+    dateValue: "2026-07-16",
+    title: "Government of Tamil Nadu announced auction of State Government securities to be conducted by the RBI on 21st July 2026 - Tamil Version",
+    summary: "Government of Tamil Nadu announced auction of State Government securities to be conducted by the RBI on 21st July 2026 - Tamil Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr160726_t_411.pdf"]
+  },
+  {
+    id: 20260716009,
+    dept: ["Govt of TN"],
+    date: "July 16, 2026",
+    dateValue: "2026-07-16",
+    title: "Tamil Nadu Government initiated measures to resolve fishing issues between Chennai and Andhra Pradesh fishermen",
+    summary: "Tamil Nadu Government initiated measures to resolve fishing issues between Chennai and Andhra Pradesh fishermen.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr160726_410.pdf"]
+  },
+  {
+    id: 20260717001,
+    dept: ["Food and Civil Supplies Dept"],
+    date: "July 17, 2026",
+    dateValue: "2026-07-17",
+    title: "Honble Minister for Food and Civil Supplies distributed new electronic family cards to beneficiaries in Teynampet and Velachery, Chennai",
+    summary: "The Minister for Food and Civil Supplies distributed new electronic family cards to beneficiaries in Teynampet and Velachery, Chennai.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr170726_fcs1.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr170726_fcs2.JPG"],
+    pdfUrls: []
+  },
+  {
+    id: 20260717002,
+    dept: ["CMO"],
+    date: "July 17, 2026",
+    dateValue: "2026-07-17",
+    title: "Honble Chief Minister conducted inspection at Social Justice Hostels in M.C. Raja and Thadandar Nagar, Chennai",
+    summary: "The Chief Minister conducted inspection at Social Justice Hostels in M.C. Raja and Thadandar Nagar, Chennai.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr170726g.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr170726h.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr170726i.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260717003,
+    dept: ["CMO"],
+    date: "July 17, 2026",
+    dateValue: "2026-07-17",
+    title: "Honble Minister for School Education, Tamil Development, Information and Publicity presented a book to the Honble Chief Minister",
+    summary: "The Minister for School Education, Tamil Development, Information and Publicity presented a book to the The Chief Minister.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr170726_sedu.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260717004,
+    dept: ["PWD"],
+    date: "July 17, 2026",
+    dateValue: "2026-07-17",
+    title: "Honble Minister for Public Works and Sports Development received CSR contribution from Larsen and Toubro for Tamil Nadu Champions Foundation",
+    summary: "The Minister for Public Works and Sports Development received CSR contribution from Larsen and Toubro for Tamil Nadu Champions Foundation.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr170726_pwsd.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260717005,
+    dept: ["CMO"],
+    date: "July 17, 2026",
+    dateValue: "2026-07-17",
+    title: "Honble Union Minister of State for Social Justice and Empowerment called on the Honble Chief Minister",
+    summary: "The Union Minister of State for Social Justice and Empowerment called on the The Chief Minister.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr170726f.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260717006,
+    dept: ["CMO"],
+    date: "July 17, 2026",
+    dateValue: "2026-07-17",
+    title: "Honble Chief Minister chaired review meeting of the Tamil Development and Information Department",
+    summary: "The Chief Minister chaired review meeting of the Tamil Development and Information Department.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr170726d.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260717007,
+    dept: ["CMO"],
+    date: "July 17, 2026",
+    dateValue: "2026-07-17",
+    title: "MDMK General Secretary called on the Honble Chief Minister",
+    summary: "MDMK General Secretary called on the The Chief Minister.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr170726e.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260717008,
+    dept: ["CMO"],
+    date: "July 17, 2026",
+    dateValue: "2026-07-17",
+    title: "Honble Chief Minister chaired review meeting of the Housing and Urban Development Department",
+    summary: "The Chief Minister chaired review meeting of the Housing and Urban Development Department.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr170726bc.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260717009,
+    dept: ["CMO"],
+    date: "July 17, 2026",
+    dateValue: "2026-07-17",
+    title: "Chairman and Regional Head of Delta Electronics India Private Limited called on the Honble Chief Minister",
+    summary: "Chairman and Regional Head of Delta Electronics India Private Limited called on the The Chief Minister.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr170726b.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260717010,
+    dept: ["CMO"],
+    date: "July 17, 2026",
+    dateValue: "2026-07-17",
+    title: "UNICEF India Representative called on the Honble Chief Minister",
+    summary: "UNICEF India Representative called on the The Chief Minister.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr170726a.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260717011,
+    dept: ["Govt of TN"],
+    date: "July 17, 2026",
+    dateValue: "2026-07-17",
+    title: "Public Grievance Portal launched for audit departments to enable prompt resolution of public grievances",
+    summary: "Public Grievance Portal launched for audit departments to enable prompt resolution of public grievances.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr170726_418.pdf"]
+  },
+  {
+    id: 20260717012,
+    dept: ["Govt of TN"],
+    date: "July 17, 2026",
+    dateValue: "2026-07-17",
+    title: "Government of Tamil Nadu announced the 2026 evaluation test for the UPSC preliminary examination incentive scheme",
+    summary: "Government of Tamil Nadu announced the 2026 evaluation test for the UPSC preliminary examination incentive scheme.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr170726_417.pdf"]
+  },
+  {
+    id: 20260717013,
+    dept: ["School Education Dept"],
+    date: "July 17, 2026",
+    dateValue: "2026-07-17",
+    title: "Honble Minister for Higher Education announced faster processing of collateral-free education loans through district-level facilitation officers",
+    summary: "The Minister for Higher Education announced faster processing of collateral-free education loans through district-level facilitation officers.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr170726_416.pdf"]
+  },
+  {
+    id: 20260717014,
+    dept: ["CMO"],
+    date: "July 17, 2026",
+    dateValue: "2026-07-17",
+    title: "Social media post of the Honble Chief Minister on online self-enumeration for the population census",
+    summary: "Social media post of the The Chief Minister on online self-enumeration for the population census.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr170726_415.pdf"]
+  },
+  {
+    id: 20260717015,
+    dept: ["Govt of TN"],
+    date: "July 17, 2026",
+    dateValue: "2026-07-17",
+    title: "Honble Ministers paid floral tributes to Martyrs Sankaralinganar, Arya (Bhashyam) and Senbagaraman on Martyrs’ Day",
+    summary: "The Ministers paid floral tributes to Martyrs Sankaralinganar, Arya (Bhashyam) and Senbagaraman on Martyrs’ Day.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr170726_m.jpg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr170726_414.pdf"]
+  },
+  {
+    id: 20260717016,
+    dept: ["CMO"],
+    date: "July 17, 2026",
+    dateValue: "2026-07-17",
+    title: "Social media post of the Honble Chief Minister on Martyrs’ Day",
+    summary: "Social media post of the The Chief Minister on Martyrs’ Day.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr170726_413.pdf"]
+  },
+  {
+    id: 20260718001,
+    dept: ["Govt of TN"],
+    date: "July 18, 2026",
+    dateValue: "2026-07-18",
+    title: "Statement of the Tamil Nadu Transport Department regarding the invitation of tenders for the procurement of paper rolls for printing tickets issued through electronic ticketing machines (ETMs) in Tamil Nadu State Transport Corporations",
+    summary: "Statement of the Tamil Nadu Transport Department regarding the invitation of tenders for the procurement of paper rolls for printing tickets issued through electronic ticketing machines (ETMs) in Tamil Nadu State Transport Corporations.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr180726_423.pdf"]
+  },
+  {
+    id: 20260718002,
+    dept: ["School Education Dept"],
+    date: "July 18, 2026",
+    dateValue: "2026-07-18",
+    title: "Honble Minister for School Education, Tamil Development, Information and Publicity inaugurated special film screening for children with autism and their parents",
+    summary: "The Minister for School Education, Tamil Development, Information and Publicity inaugurated special film screening for children with autism and their parents.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr180726_sedu3.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr180726_sedu4.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr180726_sedu5.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr180726_sedu6.jpg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr180726_422.pdf"]
+  },
+  {
+    id: 20260718003,
+    dept: ["School Education Dept"],
+    date: "July 18, 2026",
+    dateValue: "2026-07-18",
+    title: "Honble Minister for School Education, Tamil Development, Information and Publicity presided over Tamil Nadu Day celebrations and presented State-Level competition awards",
+    summary: "The Minister for School Education, Tamil Development, Information and Publicity presided over Tamil Nadu Day celebrations and presented State-Level competition awards.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr180726_sedu1.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr180726_sedu2.jpg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr180726_421.pdf"]
+  },
+  {
+    id: 20260718004,
+    dept: ["Govt of TN"],
+    date: "July 18, 2026",
+    dateValue: "2026-07-18",
+    title: "General note on affiliation norms for private Law Colleges affiliated to the Tamil Nadu Dr. Ambedkar Law University",
+    summary: "General note on affiliation norms for private Law Colleges affiliated to the Tamil Nadu Dr. Ambedkar Law University.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr180726_420.pdf"]
+  },
+  {
+    id: 20260718005,
+    dept: ["CMO"],
+    date: "July 18, 2026",
+    dateValue: "2026-07-18",
+    title: "Social media post of the Honble Chief Minister on Tamil Nadu Day",
+    summary: "Social media post of the The Chief Minister on Tamil Nadu Day.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr180726_419.pdf"]
+  },
+  {
+    id: 20260719001,
+    dept: ["CMO"],
+    date: "July 19, 2026",
+    dateValue: "2026-07-19",
+    title: "Honble Chief Minister congratulated National Film Award-winning Tamil cinema artists",
+    summary: "The Chief Minister congratulated National Film Award-winning Tamil cinema artists.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr190726_424.pdf"]
+  },
+  {
+    id: 20260720001,
+    dept: ["Co-operation Dept"],
+    date: "July 20, 2026",
+    dateValue: "2026-07-20",
+    title: "Additional Secretary, Ministry of Cooperation and Managing Director of National Cooperative Development Corporation called on the Honble Minister for Cooperation",
+    summary: "Additional Secretary, Ministry of Cooperation and Managing Director of National Cooperative Development Corporation called on the The Minister for Cooperation.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr200726_coop.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260720002,
+    dept: ["CMO"],
+    date: "July 20, 2026",
+    dateValue: "2026-07-20",
+    title: "Honble Chief Minister chaired review meeting on Mettur Reservoir water inflow and the Mekedatu Dam project",
+    summary: "The Chief Minister chaired review meeting on Mettur Reservoir water inflow and the Mekedatu Dam project.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr200726h.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260720003,
+    dept: ["CMO"],
+    date: "July 20, 2026",
+    dateValue: "2026-07-20",
+    title: "Honble Chief Minister chaired review meeting on the schemes and activities of the Water Resources Department",
+    summary: "The Chief Minister chaired review meeting on the schemes and activities of the Water Resources Department.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr200726g.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260720004,
+    dept: ["Food and Civil Supplies Dept"],
+    date: "July 20, 2026",
+    dateValue: "2026-07-20",
+    title: "Additional Secretary, Ministry of Cooperation and Managing Director of National Cooperative Development Corporation called on the Honble Minister for Food and Civil Supplies",
+    summary: "Additional Secretary, Ministry of Cooperation and Managing Director of National Cooperative Development Corporation called on the The Minister for Food and Civil Supplies.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr200726_fcs3.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260720005,
+    dept: ["CMO"],
+    date: "July 20, 2026",
+    dateValue: "2026-07-20",
+    title: "Chairman of the National Curriculum Framework Committee and Tamil Nadu Curriculum Framework Committee called on the Honble Chief Minister",
+    summary: "Chairman of the National Curriculum Framework Committee and Tamil Nadu Curriculum Framework Committee called on the The Chief Minister.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr200726_f.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260720006,
+    dept: ["Food and Civil Supplies Dept"],
+    date: "July 20, 2026",
+    dateValue: "2026-07-20",
+    title: "Managing Director of the Tamil Nadu Civil Supplies Corporation called on the Honble Minister for Food and Civil Supplies and reviewed Public Distribution System Operations",
+    summary: "Managing Director of the Tamil Nadu Civil Supplies Corporation called on the The Minister for Food and Civil Supplies and reviewed Public Distribution System Operations.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr200726_fcs1.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr200726_fcs2.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260720007,
+    dept: ["CMO"],
+    date: "July 20, 2026",
+    dateValue: "2026-07-20",
+    title: "Honble Chief Minister chaired review meeting on the schemes and activities of the Tourism, Culture and Special Initiatives Department",
+    summary: "The Chief Minister chaired review meeting on the schemes and activities of the Tourism, Culture and Special Initiatives Department.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr200726e.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260720008,
+    dept: ["CMO"],
+    date: "July 20, 2026",
+    dateValue: "2026-07-20",
+    title: "Representatives of Titagarh Rail Systems Limited called on the Honble Chief Minister",
+    summary: "Representatives of Titagarh Rail Systems Limited called on the The Chief Minister.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr200726d.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260720009,
+    dept: ["CMO"],
+    date: "July 20, 2026",
+    dateValue: "2026-07-20",
+    title: "Representatives of Kumudam Publications Private Limited called on the Honble Chief Minister",
+    summary: "Representatives of Kumudam Publications Private Limited called on the The Chief Minister.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr200726b.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr200726c.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260720010,
+    dept: ["Water Resources Dept"],
+    date: "July 20, 2026",
+    dateValue: "2026-07-20",
+    title: "Statement of the Principal Secretary to Government, Water Resources Department on the release of water from the Contour Canal for drinking water supply in Tiruppur and Coimbatore districts",
+    summary: "Statement of the Principal Secretary to Government, Water Resources Department on the release of water from the Contour Canal for drinking water supply in Tiruppur and Coimbatore districts.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr200726_430.pdf"]
+  },
+  {
+    id: 20260720011,
+    dept: ["Water Resources Dept"],
+    date: "July 20, 2026",
+    dateValue: "2026-07-20",
+    title: "Statement of the Principal Secretary to Government, Water Resources Department on the release of water from Amaravathi Dam for first crop irrigation in the old Raj canals of Tiruppur district",
+    summary: "Statement of the Principal Secretary to Government, Water Resources Department on the release of water from Amaravathi Dam for first crop irrigation in the old Raj canals of Tiruppur district.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr200726_429.pdf"]
+  },
+  {
+    id: 20260720012,
+    dept: ["Water Resources Dept"],
+    date: "July 20, 2026",
+    dateValue: "2026-07-20",
+    title: "Statement of the Principal Secretary to Government, Water Resources Department on the release of water from Amaravathi Dam for special irrigation and drinking water supply in Tiruppur district",
+    summary: "Statement of the Principal Secretary to Government, Water Resources Department on the release of water from Amaravathi Dam for special irrigation and drinking water supply in Tiruppur district.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr200726_428.pdf"]
+  },
+  {
+    id: 20260720013,
+    dept: ["CMO"],
+    date: "July 20, 2026",
+    dateValue: "2026-07-20",
+    title: "Honble Chief Minister inspected the Bio-CNG Plant and directed the Scientific Processing of Municipal Waste across Tamil Nadu",
+    summary: "The Chief Minister inspected the Bio-CNG Plant and directed the Scientific Processing of Municipal Waste across Tamil Nadu.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr200726_427.pdf"]
+  },
+  {
+    id: 20260720014,
+    dept: ["CMO"],
+    date: "July 20, 2026",
+    dateValue: "2026-07-20",
+    title: "Representatives of Ford Motor Company called on the Honble Chief Minister",
+    summary: "Representatives of Ford Motor Company called on the The Chief Minister.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr200726a.jpg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr200726_426.pdf"],
+    highlight: true
+  },
+  {
+    id: 20260720015,
+    dept: ["CMO"],
+    date: "July 20, 2026",
+    dateValue: "2026-07-20",
+    title: "Social media post of the Honble Chief Minister on World Chess Day",
+    summary: "Social media post of the The Chief Minister on World Chess Day.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr200726_425.pdf"]
+  },
+  {
+    id: 20260721001,
+    dept: ["Govt of TN"],
+    date: "July 21, 2026",
+    dateValue: "2026-07-21",
+    title: "Honble Minister for Backward Classes Welfare chaired review meeting on the Department’s Welfare Schemes with District Welfare Officers",
+    summary: "The Minister for Backward Classes Welfare chaired review meeting on the Department’s Welfare Schemes with District Welfare Officers.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr210726_bcw.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260721002,
+    dept: ["Govt of TN"],
+    date: "July 21, 2026",
+    dateValue: "2026-07-21",
+    title: "Honble Minister for Agriculture and Farmers Welfare addressed in NABARD’s 45th Foundation Day celebrations",
+    summary: "The Minister for Agriculture and Farmers Welfare addressed in NABARD’s 45th Foundation Day celebrations.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr210726_agri.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260721003,
+    dept: ["School Education Dept"],
+    date: "July 21, 2026",
+    dateValue: "2026-07-21",
+    title: "Honble Minister for School Education, Tamil Development, Information and Publicity chaired Curriculum Expert Committee meeting",
+    summary: "The Minister for School Education, Tamil Development, Information and Publicity chaired Curriculum Expert Committee meeting.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr210726_sedu.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260721004,
+    dept: ["CMO"],
+    date: "July 21, 2026",
+    dateValue: "2026-07-21",
+    title: "Honble Chief Minister chaired review meeting on the schemes and activities of the Human Resources Management Department",
+    summary: "The Chief Minister chaired review meeting on the schemes and activities of the Human Resources Management Department.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr210726b.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260721005,
+    dept: ["CMO"],
+    date: "July 21, 2026",
+    dateValue: "2026-07-21",
+    title: "Representatives of Times Network Group called on the Honble Chief Minister",
+    summary: "Representatives of Times Network Group called on the The Chief Minister.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr210726a.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260721006,
+    dept: ["CMO"],
+    date: "July 21, 2026",
+    dateValue: "2026-07-21",
+    title: "Representatives of Bennett Coleman and Company Limited (Times of India Group) called on the Honble Chief Minister",
+    summary: "Representatives of Bennett Coleman and Company Limited (Times of India Group) called on the The Chief Minister.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr210726c.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260721007,
+    dept: ["Govt of TN"],
+    date: "July 21, 2026",
+    dateValue: "2026-07-21",
+    title: "Meeting and demonstration session on presenceless registration under the chairmanship of the Honble Minister for Commercial Taxes and Registration - Tamil Version",
+    summary: "Meeting and demonstration session on presenceless registration under the chairmanship of the The Minister for Commercial Taxes and Registration - Tamil Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr210726_t_434.pdf"]
+  },
+  {
+    id: 20260721008,
+    dept: ["Govt of TN"],
+    date: "July 21, 2026",
+    dateValue: "2026-07-21",
+    title: "Meeting and demonstration session on presenceless registration under the chairmanship of the Honble Minister for Commercial Taxes and Registration - English Version",
+    summary: "Meeting and demonstration session on presenceless registration under the chairmanship of the The Minister for Commercial Taxes and Registration - English Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr210726_e_434.pdf"]
+  },
+  {
+    id: 20260721009,
+    dept: ["Govt of TN"],
+    date: "July 21, 2026",
+    dateValue: "2026-07-21",
+    title: "Tamil Nadu State Haj Committee extended the last date for submission of online applications for Haj 2027 to 24th July 2026",
+    summary: "Tamil Nadu State Haj Committee extended the last date for submission of online applications for Haj 2027 to 24th July 2026.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr210726_433.pdf"]
+  },
+  {
+    id: 20260721010,
+    dept: ["Govt of TN"],
+    date: "July 21, 2026",
+    dateValue: "2026-07-21",
+    title: "Entrepreneurship Development and Innovation Institute (EDII-TN) – Three-day training programme on Media Drone Operations  - English Version",
+    summary: "Entrepreneurship Development and Innovation Institute (EDII-TN) – Three-day training programme on Media Drone Operations - English Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr210726_e_432.pdf"]
+  },
+  {
+    id: 20260721011,
+    dept: ["Govt of TN"],
+    date: "July 21, 2026",
+    dateValue: "2026-07-21",
+    title: "Entrepreneurship Development and Innovation Institute (EDII-TN) – Three-day training programme on Media Drone Operations - Tamil Version",
+    summary: "Entrepreneurship Development and Innovation Institute (EDII-TN) – Three-day training programme on Media Drone Operations - Tamil Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr210726_t_432.pdf"]
+  },
+  {
+    id: 20260721012,
+    dept: ["CMO"],
+    date: "July 21, 2026",
+    dateValue: "2026-07-21",
+    title: "Birthday wishes of the Honble Chief Minister to Thiru Mallikarjun Kharge, President of the Indian National Congress",
+    summary: "Birthday wishes of the The Chief Minister to Thiru Mallikarjun Kharge, President of the Indian National Congress.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr210726_431.pdf"]
+  },
+  {
+    id: 20260722001,
+    dept: ["CMO"],
+    date: "July 22, 2026",
+    dateValue: "2026-07-22",
+    title: "Hon’ble Chief Minister Chaired Review Meeting on the Schemes and Activities of the Planning and Development Department",
+    summary: "Hon’ble Chief Minister Chaired Review Meeting on the Schemes and Activities of the Planning and Development Department.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr220726c.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260722002,
+    dept: ["Govt of TN"],
+    date: "July 22, 2026",
+    dateValue: "2026-07-22",
+    title: "Honble Minister for Minorities Welfare chaired review meeting on the activities of the minorities welfare department and TAMCO",
+    summary: "The Minister for Minorities Welfare chaired review meeting on the activities of the minorities welfare department and TAMCO.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr220726_mw.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260722003,
+    dept: ["CMO"],
+    date: "July 22, 2026",
+    dateValue: "2026-07-22",
+    title: "Representatives of the Tamil Nadu Private Bus Owners Federation called on the Honble Chief Minister",
+    summary: "Representatives of the Tamil Nadu Private Bus Owners Federation called on the The Chief Minister.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr220726b.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260722004,
+    dept: ["School Education Dept"],
+    date: "July 22, 2026",
+    dateValue: "2026-07-22",
+    title: "Honble Minister for School Education, Tamil Development, Information and Publicity launched the Neer Ezhil Palli scheme for water management in Government Schools",
+    summary: "The Minister for School Education, Tamil Development, Information and Publicity launched the Neer Ezhil Palli scheme for water management in Government Schools.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr220726_sedu1.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr220726_sedu2.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr220726_sedu3.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260722005,
+    dept: ["CMO"],
+    date: "July 22, 2026",
+    dateValue: "2026-07-22",
+    title: "Representatives of News18 Network called on the Honble Chief Minister",
+    summary: "Representatives of News18 Network called on the The Chief Minister.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr220726a.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260722006,
+    dept: ["Health Dept"],
+    date: "July 22, 2026",
+    dateValue: "2026-07-22",
+    title: "Honble Minister for Labour Welfare and Skill Development inspected safety facilities and chaired performance review meeting at the Directorate of Industrial Safety and Health",
+    summary: "The Minister for Labour Welfare and Skill Development inspected safety facilities and chaired performance review meeting at the Directorate of Industrial Safety and Health.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr220726_lwsd1.JPG", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr220726_lwsd2.JPG"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr220726_436.pdf"]
+  },
+  {
+    id: 20260722007,
+    dept: ["Govt of TN"],
+    date: "July 22, 2026",
+    dateValue: "2026-07-22",
+    title: "Registrations opened for India Skills Competition 2027 - Tamil Version",
+    summary: "Registrations opened for India Skills Competition 2027 - Tamil Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr220726_t_435.pdf"]
+  },
+  {
+    id: 20260722008,
+    dept: ["Govt of TN"],
+    date: "July 22, 2026",
+    dateValue: "2026-07-22",
+    title: "Registrations opened for India Skills Competition 2027 - English Version",
+    summary: "Registrations opened for India Skills Competition 2027 - English Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr220726_e_435.pdf"]
+  },
+  {
+    id: 20260723001,
+    dept: ["Govt of TN"],
+    date: "July 23, 2026",
+    dateValue: "2026-07-23",
+    title: "Honble Minister for Commercial Taxes and Registration chaired meeting and demo session on presenceless registration",
+    summary: "The Minister for Commercial Taxes and Registration chaired meeting and demo session on presenceless registration.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr230726c_ctax.jpeg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260723002,
+    dept: ["PWD"],
+    date: "July 23, 2026",
+    dateValue: "2026-07-23",
+    title: "Honble Minister for Public Works and Sports Development inaugurated the renovated Arignar Anna Swimming Pool",
+    summary: "The Minister for Public Works and Sports Development inaugurated the renovated Arignar Anna Swimming Pool.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr230726_pwsd1.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr230726_pwsd2.jpg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr230726_439.pdf"]
+  },
+  {
+    id: 20260723003,
+    dept: ["Govt of TN"],
+    date: "July 23, 2026",
+    dateValue: "2026-07-23",
+    title: "From Finance (Ways and Means-II) Department - Tamil Version",
+    summary: "From Finance (Ways and Means-II) Department - Tamil Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr230726_t_438.pdf"]
+  },
+  {
+    id: 20260723004,
+    dept: ["Govt of TN"],
+    date: "July 23, 2026",
+    dateValue: "2026-07-23",
+    title: "From Finance (Ways and Means-II) Department - English Version",
+    summary: "From Finance (Ways and Means-II) Department - English Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr230726_e_438.pdf"]
+  },
+  {
+    id: 20260723005,
+    dept: ["Govt of TN"],
+    date: "July 23, 2026",
+    dateValue: "2026-07-23",
+    title: "Finance Department – Government of Tamil Nadu announced redemption of 7.58 percent Tamil Nadu SDL, 2026 on 24th August 2026 – English Version",
+    summary: "Finance Department – Government of Tamil Nadu announced redemption of 7.58 percent Tamil Nadu SDL, 2026 on 24th August 2026 – English Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr230726_e_437.pdf"]
+  },
+  {
+    id: 20260723006,
+    dept: ["Govt of TN"],
+    date: "July 23, 2026",
+    dateValue: "2026-07-23",
+    title: "Finance Department – Government of Tamil Nadu Announced Redemption of 7.58 percent Tamil Nadu SDL, 2026 on 24th August 2026 - Tamil Version",
+    summary: "Finance Department – Government of Tamil Nadu Announced Redemption of 7.58 percent Tamil Nadu SDL, 2026 on 24th August 2026 - Tamil Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr230726_t_437.pdf"]
+  },
+  {
+    id: 20260724001,
+    dept: ["School Education Dept"],
+    date: "July 24, 2026",
+    dateValue: "2026-07-24",
+    title: "Honble Minister for School Education, Tamil Development, Information and Publicity issued promotion orders to faculty members of the State Council of Educational Research and Training (SCERT)",
+    summary: "The Minister for School Education, Tamil Development, Information and Publicity issued promotion orders to faculty members of the State Council of Educational Research and Training (SCERT).",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr240726_sedu1.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr240726_sedu2.jpeg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260724002,
+    dept: ["Govt of TN"],
+    date: "July 24, 2026",
+    dateValue: "2026-07-24",
+    title: "From the Director of Indian Medicine and Homoeopathy – Notification for admission to undergraduate AYUSH courses (BAMS, BSMS, BUMS, BHMS, BNYS) for the academic year 2026–2027 - Tamil Version",
+    summary: "From the Director of Indian Medicine and Homoeopathy – Notification for admission to undergraduate AYUSH courses (BAMS, BSMS, BUMS, BHMS, BNYS) for the academic year 2026–2027 - Tamil Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr240726_t_441.pdf"]
+  },
+  {
+    id: 20260724003,
+    dept: ["Govt of TN"],
+    date: "July 24, 2026",
+    dateValue: "2026-07-24",
+    title: "From the Director of Indian Medicine and Homoeopathy – Notification for admission to undergraduate AYUSH courses (BAMS, BSMS, BUMS, BHMS, BNYS) for the academic year 2026–2027 - English Version",
+    summary: "From the Director of Indian Medicine and Homoeopathy – Notification for admission to undergraduate AYUSH courses (BAMS, BSMS, BUMS, BHMS, BNYS) for the academic year 2026–2027 - English Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr240726_e_441.pdf"]
+  },
+  {
+    id: 20260724004,
+    dept: ["Water Resources Dept"],
+    date: "July 24, 2026",
+    dateValue: "2026-07-24",
+    title: "Statement of the Principal Secretary to Government, Water Resources Department on the release of water from Kelavarapalli Reservoir for irrigation in Hosur and Shoolagiri Taluks, Krishnagiri District",
+    summary: "Statement of the Principal Secretary to Government, Water Resources Department on the release of water from Kelavarapalli Reservoir for irrigation in Hosur and Shoolagiri Taluks, Krishnagiri District.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr240726_440.pdf"]
+  },
+  {
+    id: 20260725001,
+    dept: ["Food and Civil Supplies Dept"],
+    date: "July 25, 2026",
+    dateValue: "2026-07-25",
+    title: "Honble Minister for Food and Civil Supplies distributed allotment orders for Tamil Nadu Urban Habitat Development Board Tenements",
+    summary: "The Minister for Food and Civil Supplies distributed allotment orders for Tamil Nadu Urban Habitat Development Board Tenements.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr250726_fcs.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260725002,
+    dept: ["CMO"],
+    date: "July 25, 2026",
+    dateValue: "2026-07-25",
+    title: "As per the instructions of the Honble Chief Minister, the Honble Minister for Rural Development and Water Resources will inaugurate the desilting and maintenance works of waterbodies in Chennai and its suburban areas after conducting a field inspection",
+    summary: "As per the instructions of the The Chief Minister, the The Minister for Rural Development and Water Resources will inaugurate the desilting and maintenance works of waterbodies in Chennai and its suburban areas after conducting a field inspection.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr250726_444.pdf"]
+  },
+  {
+    id: 20260725003,
+    dept: ["Govt of TN"],
+    date: "July 25, 2026",
+    dateValue: "2026-07-25",
+    title: "Tamil Nadu Government M.G.R. Film and Television Training Institute invites applications for admission to Bachelor of Visual Arts degree courses for the academic year 2026–2027",
+    summary: "Tamil Nadu Government M.G.R. Film and Television Training Institute invites applications for admission to Bachelor of Visual Arts degree courses for the academic year 2026–2027.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr250726_443.pdf"]
+  },
+  {
+    id: 20260725004,
+    dept: ["CMO"],
+    date: "July 25, 2026",
+    dateValue: "2026-07-25",
+    title: "Birthday Greetings message of the Honble Chief Minister to Dr. S. Ramadoss, founder of the Pattali Makkal Katchi",
+    summary: "Birthday Greetings message of the The Chief Minister to Dr. S. Ramadoss, founder of the Pattali Makkal Katchi.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr250726_442.pdf"]
+  },
+  {
+    id: 20260727001,
+    dept: ["Govt of TN"],
+    date: "July 27, 2026",
+    dateValue: "2026-07-27",
+    title: "Honble Minister for Micro, Small and Medium Enterprises chaired departmental review meeting",
+    summary: "The Minister for Micro, Small and Medium Enterprises chaired departmental review meeting.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr270726_msme.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260727002,
+    dept: ["CMO"],
+    date: "July 27, 2026",
+    dateValue: "2026-07-27",
+    title: "A review meeting on the schemes and activities of the Home, Prohibition and Excise Department was held at the Secretariat under the chairmanship of the Honble Chief Minister",
+    summary: "A review meeting on the schemes and activities of the Home, Prohibition and Excise Department was held at the Secretariat under the chairmanship of the The Chief Minister.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr270726f.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260727003,
+    dept: ["CMO"],
+    date: "July 27, 2026",
+    dateValue: "2026-07-27",
+    title: "A review meeting on the schemes and activities of the Department of Natural Resources was held at the Secretariat under the chairmanship of the Honble Chief Minister",
+    summary: "A review meeting on the schemes and activities of the Department of Natural Resources was held at the Secretariat under the chairmanship of the The Chief Minister.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr270726_e.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260727004,
+    dept: ["CMO"],
+    date: "July 27, 2026",
+    dateValue: "2026-07-27",
+    title: "Representatives of Kauvery Group of Hospitals called on the Honble Chief Minister and presented a cheque for the “Nalam Tamil Nadu” scheme",
+    summary: "Representatives of Kauvery Group of Hospitals called on the The Chief Minister and presented a cheque for the “Nalam Tamil Nadu” scheme.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr270726d.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260727005,
+    dept: ["CMO"],
+    date: "July 27, 2026",
+    dateValue: "2026-07-27",
+    title: "Representatives of Panimalar Engineering College called on the Honble Chief Minister and presented a contribution to the “Nalam Tamil Nadu” scheme",
+    summary: "Representatives of Panimalar Engineering College called on the The Chief Minister and presented a contribution to the “Nalam Tamil Nadu” scheme.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr270726c.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260727006,
+    dept: ["CMO"],
+    date: "July 27, 2026",
+    dateValue: "2026-07-27",
+    title: "Representatives of the South Indian Organic Farmers Federation and the Tamil Nadu Banana Growers Federation called on the Honble Chief Minister",
+    summary: "Representatives of the South Indian Organic Farmers Federation and the Tamil Nadu Banana Growers Federation called on the The Chief Minister.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr270726b.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260727007,
+    dept: ["CMO"],
+    date: "July 27, 2026",
+    dateValue: "2026-07-27",
+    title: "Representatives of Dixon Technologies Limited called on the Honble Chief Minister",
+    summary: "Representatives of Dixon Technologies Limited called on the The Chief Minister.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr270726a.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260727008,
+    dept: ["Govt of TN"],
+    date: "July 27, 2026",
+    dateValue: "2026-07-27",
+    title: "Workshop on Checking and Verification of EVMs and VVPATs Conducted for Election Officials in Tamil Nadu - Tamil Version",
+    summary: "Workshop on Checking and Verification of EVMs and VVPATs Conducted for Election Officials in Tamil Nadu - Tamil Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr270726_t_451.pdf"]
+  },
+  {
+    id: 20260727009,
+    dept: ["Govt of TN"],
+    date: "July 27, 2026",
+    dateValue: "2026-07-27",
+    title: "Workshop on Checking and Verification of EVMs and VVPATs Conducted for Election Officials in Tamil Nadu - English Version",
+    summary: "Workshop on Checking and Verification of EVMs and VVPATs Conducted for Election Officials in Tamil Nadu - English Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr270726_e_451.pdf"]
+  },
+  {
+    id: 20260727010,
+    dept: ["School Education Dept"],
+    date: "July 27, 2026",
+    dateValue: "2026-07-27",
+    title: "State-Level consultation on the agriculture budget 2026–2027 held at Anna Centenary Library, Chennai",
+    summary: "State-Level consultation on the agriculture budget 2026–2027 held at Anna Centenary Library, Chennai.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr270726_agri.jpg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr270726_450.pdf"]
+  },
+  {
+    id: 20260727011,
+    dept: ["CMO"],
+    date: "July 27, 2026",
+    dateValue: "2026-07-27",
+    title: "Solatium from the Chief Minister’s Public Relief Fund to the families of the deceased in the fireworks factory explosion in Sivakasi Taluk, Virudhunagar District",
+    summary: "Solatium from the Chief Minister’s Public Relief Fund to the families of the deceased in the fireworks factory explosion in Sivakasi Taluk, Virudhunagar District.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr270726_449.pdf"]
+  },
+  {
+    id: 20260727012,
+    dept: ["School Education Dept"],
+    date: "July 27, 2026",
+    dateValue: "2026-07-27",
+    title: "From the Directorate of Technical Education, Chennai – Tamil Nadu Engineering Admissions (TNEA) 2026",
+    summary: "From the Directorate of Technical Education, Chennai – Tamil Nadu Engineering Admissions (TNEA) 2026.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr270726_448.pdf"]
+  },
+  {
+    id: 20260727013,
+    dept: ["Labour Dept"],
+    date: "July 27, 2026",
+    dateValue: "2026-07-27",
+    title: "Honble Minister for Labour Welfare and Skill Development inaugurated the one-day training workshop on social dialogue, workplace cooperation and grievance handling procedures",
+    summary: "The Minister for Labour Welfare and Skill Development inaugurated the one-day training workshop on social dialogue, workplace cooperation and grievance handling procedures.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr270726_lwsd.jpg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr270726_447.pdf"]
+  },
+  {
+    id: 20260727014,
+    dept: ["CMO"],
+    date: "July 27, 2026",
+    dateValue: "2026-07-27",
+    title: "As per the instructions of the Honble Chief Minister, the Honble Minister for Rural Development and Water Resources inaugurated and inspected the desilting and restoration works of the Cooum River near Padikuppam in Aminjikarai and Okkiyam Maduvu at Okkiyam Thoraipakkam, Chennai",
+    summary: "As per the instructions of the The Chief Minister, the The Minister for Rural Development and Water Resources inaugurated and inspected the desilting and restoration works of the Cooum River near Padikuppam in Aminjikarai and Okkiyam Maduvu at Okkiyam Thoraipakkam, Chennai.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr270726_rd.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr270726_rd1.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr270726_rd2.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr270726_rd3.jpg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr270726_446.pdf"]
+  },
+  {
+    id: 20260727015,
+    dept: ["CMO"],
+    date: "July 27, 2026",
+    dateValue: "2026-07-27",
+    title: "Social media post of the Honble Chief Minister congratulating Thiru Raja Muthupandi on winning the silver medal in the weightlifting event at the Commonwealth Games",
+    summary: "Social media post of the The Chief Minister congratulating Thiru Raja Muthupandi on winning the silver medal in the weightlifting event at the Commonwealth Games.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr270726_445.pdf"]
+  },
+  {
+    id: 20260728001,
+    dept: ["School Education Dept"],
+    date: "July 28, 2026",
+    dateValue: "2026-07-28",
+    title: "Honble Minister for School Education, Tamil Development, Information and Publicity chaired meeting with Teachers’ and Non-Teaching Staff Associations",
+    summary: "The Minister for School Education, Tamil Development, Information and Publicity chaired meeting with Teachers’ and Non-Teaching Staff Associations.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr280726_sedu.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260728002,
+    dept: ["CMO"],
+    date: "July 28, 2026",
+    dateValue: "2026-07-28",
+    title: "Representatives of VIT University called on the Honble Chief Minister",
+    summary: "Representatives of VIT University called on the The Chief Minister.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr280726c.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260728003,
+    dept: ["CMO"],
+    date: "July 28, 2026",
+    dateValue: "2026-07-28",
+    title: "Representatives of Christian Medical College (CMC), Vellore called on the Honble Chief Minister",
+    summary: "Representatives of Christian Medical College (CMC), Vellore called on the The Chief Minister.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr280726d.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260728004,
+    dept: ["CMO"],
+    date: "July 28, 2026",
+    dateValue: "2026-07-28",
+    title: "Representatives of NDTV called on the Honble Chief Minister",
+    summary: "Representatives of NDTV called on the The Chief Minister.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr280726a.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260728005,
+    dept: ["CMO"],
+    date: "July 28, 2026",
+    dateValue: "2026-07-28",
+    title: "Representatives of Hindustan Times called on the Honble Chief Minister",
+    summary: "Representatives of Hindustan Times called on the The Chief Minister.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr280726b.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260728006,
+    dept: ["CMO"],
+    date: "July 28, 2026",
+    dateValue: "2026-07-28",
+    title: "Text of the D.O. Letter of the Honble Chief Minister to the Honble Prime Minister urging the Union Government not to grant approval to the proposed Mekedatu Dam Project until compliance with the Cauvery Tribunal Award and Supreme Court judgment",
+    summary: "Text of the D.O. Letter of the The Chief Minister to the The Prime Minister urging the Union Government not to grant approval to the proposed Mekedatu Dam Project until compliance with the Cauvery Tribunal Award and Supreme Court judgment.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr280726_456.pdf"]
+  },
+  {
+    id: 20260728007,
+    dept: ["Water Resources Dept"],
+    date: "July 28, 2026",
+    dateValue: "2026-07-28",
+    title: "Statement of the Principal Secretary to Government, Water Resources Department on the release of water from Adavinainarkoil reservoir for irrigation in Sengottai and Kadayanallur Taluks, Tenkasi District",
+    summary: "Statement of the Principal Secretary to Government, Water Resources Department on the release of water from Adavinainarkoil reservoir for irrigation in Sengottai and Kadayanallur Taluks, Tenkasi District.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr280726_455.pdf"]
+  },
+  {
+    id: 20260728008,
+    dept: ["Revenue Dept"],
+    date: "July 28, 2026",
+    dateValue: "2026-07-28",
+    title: "Honble Minister for Revenue and Disaster Management inaugurated the heat risk management workshop and announced measures to strengthen disaster preparedness",
+    summary: "The Minister for Revenue and Disaster Management inaugurated the heat risk management workshop and announced measures to strengthen disaster preparedness.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr280726_rev.JPG"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr280726_454.pdf"]
+  },
+  {
+    id: 20260728009,
+    dept: ["Water Resources Dept"],
+    date: "July 28, 2026",
+    dateValue: "2026-07-28",
+    title: "Honble Minister for Rural Development and Water Resources flagged Off desilting and restoration works on the Adyar River and Buckingham Canal in Chennai",
+    summary: "The Minister for Rural Development and Water Resources flagged Off desilting and restoration works on the Adyar River and Buckingham Canal in Chennai.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr280726_rd1.JPG", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr280726_rd2.JPG"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr280726_453.pdf"]
+  },
+  {
+    id: 20260729001,
+    dept: ["Govt of TN"],
+    date: "July 29, 2026",
+    dateValue: "2026-07-29",
+    title: "Deputy Consul General of the United States Consulate General, Chennai called on the Honble Minister for Minorities Welfare",
+    summary: "Deputy Consul General of the United States Consulate General, Chennai called on the The Minister for Minorities Welfare.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr290726_mw.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260729002,
+    dept: ["Govt of TN"],
+    date: "July 29, 2026",
+    dateValue: "2026-07-29",
+    title: "Deputy Consul General of the United States Consulate General, Chennai called on the Honble Minister for Agriculture and Farmers’ Welfare",
+    summary: "Deputy Consul General of the United States Consulate General, Chennai called on the The Minister for Agriculture and Farmers’ Welfare.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr290726_agri.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260729003,
+    dept: ["CMO"],
+    date: "July 29, 2026",
+    dateValue: "2026-07-29",
+    title: "Representatives of the All Women’s Federation called on the Honble Chief Minister",
+    summary: "Representatives of the All Women’s Federation called on the The Chief Minister.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr290726c.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260729004,
+    dept: ["CMO"],
+    date: "July 29, 2026",
+    dateValue: "2026-07-29",
+    title: "Representatives of the Federation of Coimbatore Industrial Associations called on the Honble Chief Minister",
+    summary: "Representatives of the Federation of Coimbatore Industrial Associations called on the The Chief Minister.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr290726b.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260729005,
+    dept: ["CMO"],
+    date: "July 29, 2026",
+    dateValue: "2026-07-29",
+    title: "Honble Chief Minister chaired review meeting on the schemes and activities of the Law, Prisons and Correctional Services Departments",
+    summary: "The Chief Minister chaired review meeting on the schemes and activities of the Law, Prisons and Correctional Services Departments.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr290726a.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260729006,
+    dept: ["School Education Dept"],
+    date: "July 29, 2026",
+    dateValue: "2026-07-29",
+    title: "Honble Minister for School Education, Tamil Development, Information and Publicity chaired the second phase of discussions with Teachers’ and Non-Teaching Staff Associations",
+    summary: "The Minister for School Education, Tamil Development, Information and Publicity chaired the second phase of discussions with Teachers’ and Non-Teaching Staff Associations.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr290726_sedu.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260729007,
+    dept: ["Water Resources Dept"],
+    date: "July 29, 2026",
+    dateValue: "2026-07-29",
+    title: "Honble Minister for Rural Development and Water Resources chaired review meeting on the Water Resources Department 2026–2027 Policy Note and Legislative Assembly grant demand announcements",
+    summary: "The Minister for Rural Development and Water Resources chaired review meeting on the Water Resources Department 2026–2027 Policy Note and Legislative Assembly grant demand announcements.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr290726_rd5.jpg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr290726_463.pdf"]
+  },
+  {
+    id: 20260729008,
+    dept: ["CMO"],
+    date: "July 29, 2026",
+    dateValue: "2026-07-29",
+    title: "Honble Chief Minister inspected Chennai Metro Rail Project Works",
+    summary: "The Chief Minister inspected Chennai Metro Rail Project Works.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr290726_462.pdf"]
+  },
+  {
+    id: 20260729009,
+    dept: ["Govt of TN"],
+    date: "July 29, 2026",
+    dateValue: "2026-07-29",
+    title: "Overseas Manpower Corporation Limited (OMCL) offers HRD attestation and Apostille services for students and overseas job seekers",
+    summary: "Overseas Manpower Corporation Limited (OMCL) offers HRD attestation and Apostille services for students and overseas job seekers.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr290726_461.pdf"]
+  },
+  {
+    id: 20260729010,
+    dept: ["Govt of TN"],
+    date: "July 29, 2026",
+    dateValue: "2026-07-29",
+    title: "Transport Department fixed the charges for vehicle location tracking devices (VLTDs) for public transport and other applicable vehicles",
+    summary: "Transport Department fixed the charges for vehicle location tracking devices (VLTDs) for public transport and other applicable vehicles.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr290726_trpt.jpg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr290726_460.pdf"]
+  },
+  {
+    id: 20260729011,
+    dept: ["Housing Dept"],
+    date: "July 29, 2026",
+    dateValue: "2026-07-29",
+    title: "Housing and Urban Development Department extended the last date for online regularisation of unapproved layouts in plain areas to 30th June 2027 - Tamil Version",
+    summary: "Housing and Urban Development Department extended the last date for online regularisation of unapproved layouts in plain areas to 30th June 2027 - Tamil Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr290726_t_459.pdf"]
+  },
+  {
+    id: 20260729012,
+    dept: ["Housing Dept"],
+    date: "July 29, 2026",
+    dateValue: "2026-07-29",
+    title: "Housing and Urban Development Department extended the last date for online regularisation of unapproved layouts in plain areas to 30th June 2027 - English Version",
+    summary: "Housing and Urban Development Department extended the last date for online regularisation of unapproved layouts in plain areas to 30th June 2027 - English Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr290726_e_459.pdf"]
+  },
+  {
+    id: 20260729013,
+    dept: ["Water Resources Dept"],
+    date: "July 29, 2026",
+    dateValue: "2026-07-29",
+    title: "Honble Minister for Rural Development and Water Resources flagged Off desilting and restoration works at Narayanapuram and Velachery Lakes in Chennai",
+    summary: "The Minister for Rural Development and Water Resources flagged Off desilting and restoration works at Narayanapuram and Velachery Lakes in Chennai.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr290726_rd1.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr290726_rd2.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr290726_rd3.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr290726_rd4.jpg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr290726_458.pdf"]
+  },
+  {
+    id: 20260730001,
+    dept: ["Food and Civil Supplies Dept"],
+    date: "July 30, 2026",
+    dateValue: "2026-07-30",
+    title: "Honble Minister for Tourism inaugurated Quick Bites fast food outlet of Tamil Nadu Tourism Development Corporation (TTDC) at Secretariat",
+    summary: "The Minister for Tourism inaugurated Quick Bites fast food outlet of Tamil Nadu Tourism Development Corporation (TTDC) at Secretariat.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr300726_tour.JPG"],
+    pdfUrls: []
+  },
+  {
+    id: 20260730002,
+    dept: ["CMO"],
+    date: "July 30, 2026",
+    dateValue: "2026-07-30",
+    title: "Vice-Chancellor of Tamil Nadu Dr. J. Jayalalithaa Music and Fine Arts University called on the Honble Chief Minister",
+    summary: "Vice-Chancellor of Tamil Nadu Dr. J. Jayalalithaa Music and Fine Arts University called on the The Chief Minister.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr300726e.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260730003,
+    dept: ["CMO"],
+    date: "July 30, 2026",
+    dateValue: "2026-07-30",
+    title: "Consul General-Designate of India to Dubai called on the Honble Chief Minister",
+    summary: "Consul General-Designate of India to Dubai called on the The Chief Minister.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr300726f.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260730004,
+    dept: ["Water Resources Dept"],
+    date: "July 30, 2026",
+    dateValue: "2026-07-30",
+    title: "Honble Minister for Rural Development and Water Resources chaired State-Level review meeting of the Rural Development and Panchayat Raj Department",
+    summary: "The Minister for Rural Development and Water Resources chaired State-Level review meeting of the Rural Development and Panchayat Raj Department.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr300726_474.pdf"]
+  },
+  {
+    id: 20260730005,
+    dept: ["Govt of TN"],
+    date: "July 30, 2026",
+    dateValue: "2026-07-30",
+    title: "From Finance (Ways and Means-II) Department - Tamil Version",
+    summary: "From Finance (Ways and Means-II) Department - Tamil Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr300726_t_473.pdf"]
+  },
+  {
+    id: 20260730006,
+    dept: ["Govt of TN"],
+    date: "July 30, 2026",
+    dateValue: "2026-07-30",
+    title: "From Finance (Ways and Means-II) Department - English Version",
+    summary: "From Finance (Ways and Means-II) Department - English Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr300726_e_473.pdf"]
+  },
+  {
+    id: 20260730007,
+    dept: ["Govt of TN"],
+    date: "July 30, 2026",
+    dateValue: "2026-07-30",
+    title: "Directorate of Indian Medicine and Homoeopathy extended last date for online applications to undergraduate AYUSH courses for the academic year 2026–2027 - English Version",
+    summary: "Directorate of Indian Medicine and Homoeopathy extended last date for online applications to undergraduate AYUSH courses for the academic year 2026–2027 - English Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr300726_e_472.pdf"]
+  },
+  {
+    id: 20260730008,
+    dept: ["Govt of TN"],
+    date: "July 30, 2026",
+    dateValue: "2026-07-30",
+    title: "Directorate of Indian Medicine and Homoeopathy extended last date for online applications to undergraduate AYUSH courses for the academic year 2026–2027 - Tamil Version",
+    summary: "Directorate of Indian Medicine and Homoeopathy extended last date for online applications to undergraduate AYUSH courses for the academic year 2026–2027 - Tamil Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr300726_t_472.pdf"]
+  },
+  {
+    id: 20260730009,
+    dept: ["Govt of TN"],
+    date: "July 30, 2026",
+    dateValue: "2026-07-30",
+    title: "Entrepreneurship Development and Innovation Institute (EDII-TN) invited online applications for the certificate course on Entrepreneurship and Innovation - Tamil Version",
+    summary: "Entrepreneurship Development and Innovation Institute (EDII-TN) invited online applications for the certificate course on Entrepreneurship and Innovation - Tamil Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr300726_t_471.pdf"]
+  },
+  {
+    id: 20260730010,
+    dept: ["Govt of TN"],
+    date: "July 30, 2026",
+    dateValue: "2026-07-30",
+    title: "Entrepreneurship Development and Innovation Institute (EDII-TN) invited online applications for the certificate course on Entrepreneurship and Innovation - English Version",
+    summary: "Entrepreneurship Development and Innovation Institute (EDII-TN) invited online applications for the certificate course on Entrepreneurship and Innovation - English Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr300726_e_471.pdf"]
+  },
+  {
+    id: 20260730011,
+    dept: ["Govt of TN"],
+    date: "July 30, 2026",
+    dateValue: "2026-07-30",
+    title: "Entrepreneurship Development and Innovation Institute (EDII-TN) – Three-day training programme on Foundations of AI and Digital Marketing - Tamil Version",
+    summary: "Entrepreneurship Development and Innovation Institute (EDII-TN) – Three-day training programme on Foundations of AI and Digital Marketing - Tamil Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr300726_t_470.pdf"]
+  },
+  {
+    id: 20260730012,
+    dept: ["Govt of TN"],
+    date: "July 30, 2026",
+    dateValue: "2026-07-30",
+    title: "Entrepreneurship Development and Innovation Institute (EDII-TN) – Three-day training programme on Foundations of AI and Digital Marketing - English Version",
+    summary: "Entrepreneurship Development and Innovation Institute (EDII-TN) – Three-day training programme on Foundations of AI and Digital Marketing - English Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr300726_e_470.pdf"]
+  },
+  {
+    id: 20260730013,
+    dept: ["CMO"],
+    date: "July 30, 2026",
+    dateValue: "2026-07-30",
+    title: "Honble Chief Minister formed an Expert Advisory Committee on El Nino for Disaster Management",
+    summary: "The Chief Minister formed an Expert Advisory Committee on El Nino for Disaster Management.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr300726_469.pdf"]
+  },
+  {
+    id: 20260730014,
+    dept: ["Labour Dept"],
+    date: "July 30, 2026",
+    dateValue: "2026-07-30",
+    title: "Honble Minister for Labour Welfare and Skill Development presented promotion orders to Government Industrial Training Institute (ITI) Instructors",
+    summary: "The Minister for Labour Welfare and Skill Development presented promotion orders to Government Industrial Training Institute (ITI) Instructors.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr300726_lwsd.JPG"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr300726_468.pdf"]
+  },
+  {
+    id: 20260730015,
+    dept: ["PWD"],
+    date: "July 30, 2026",
+    dateValue: "2026-07-30",
+    title: "Honble Minister for Public Works and Sports Development presented pension orders to former sportspersons and family pension beneficiaries",
+    summary: "The Minister for Public Works and Sports Development presented pension orders to former sportspersons and family pension beneficiaries.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr300726_pwsd1.JPG", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr300726_pwsd2.JPG"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr300726_467.pdf"]
+  },
+  {
+    id: 20260730016,
+    dept: ["Govt of TN"],
+    date: "July 30, 2026",
+    dateValue: "2026-07-30",
+    title: "Honble Minister for Animal Husbandry released the Provisional Rank List for TANUVAS Undergraduate Admissions 2026–2027 - English Version",
+    summary: "The Minister for Animal Husbandry released the Provisional Rank List for TANUVAS Undergraduate Admissions 2026–2027 - English Version.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr300726_ah.jpg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr300726_e_466.pdf"]
+  },
+  {
+    id: 20260730017,
+    dept: ["CMO"],
+    date: "July 30, 2026",
+    dateValue: "2026-07-30",
+    title: "Honble Chief Minister witnessed the signing of MoUs with leading Global Companies for Global Capability Centres, R and D Centres, Manufacturing Projects and Tamil Nadu’s First International University Campus",
+    summary: "The Chief Minister witnessed the signing of MoUs with leading Global Companies for Global Capability Centres, R and D Centres, Manufacturing Projects and Tamil Nadu’s First International University Campus.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr300726a.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr300726b.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr300726c.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr300726d.jpg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr300726_465.pdf"],
+    highlight: true
+  },
+  {
+    id: 20260730018,
+    dept: ["CMO"],
+    date: "July 30, 2026",
+    dateValue: "2026-07-30",
+    title: "Social media post of the Honble Chief Minister on the birth anniversary of Dr. Muthulakshmi Reddy",
+    summary: "Social media post of the The Chief Minister on the birth anniversary of Dr. Muthulakshmi Reddy.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr300726_464.pdf"]
+  },
+  {
+    id: 20260731001,
+    dept: ["CMO"],
+    date: "July 31, 2026",
+    dateValue: "2026-07-31",
+    title: "Representatives of Mathrubhumi Printing and Publishing Company called on the Honble Chief Minister",
+    summary: "Representatives of Mathrubhumi Printing and Publishing Company called on the The Chief Minister.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr310726c.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260731002,
+    dept: ["CMO"],
+    date: "July 31, 2026",
+    dateValue: "2026-07-31",
+    title: "Representatives of the Malayala Manorama Group called on the Honble Chief Minister",
+    summary: "Representatives of the Malayala Manorama Group called on the The Chief Minister.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr310726a.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr310726b.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260731003,
+    dept: ["Revenue Dept"],
+    date: "July 31, 2026",
+    dateValue: "2026-07-31",
+    title: "Finance Department – Revenue Augmentation Committee held Its first meeting - Tamil Version",
+    summary: "Finance Department – Revenue Augmentation Committee held Its first meeting - Tamil Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr310726_t_479.pdf"]
+  },
+  {
+    id: 20260731004,
+    dept: ["Revenue Dept"],
+    date: "July 31, 2026",
+    dateValue: "2026-07-31",
+    title: "Finance Department – Revenue Augmentation Committee held Its first meeting - English Version",
+    summary: "Finance Department – Revenue Augmentation Committee held Its first meeting - English Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr310726_e_479.pdf"]
+  },
+  {
+    id: 20260731005,
+    dept: ["Labour Dept"],
+    date: "July 31, 2026",
+    dateValue: "2026-07-31",
+    title: "Department of Employment and Training Extended the Last Date for Direct Admissions to Industrial Training Institutes (ITIs) up to 14th August 2026",
+    summary: "Department of Employment and Training Extended the Last Date for Direct Admissions to Industrial Training Institutes (ITIs) up to 14th August 2026.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr310726_478.pdf"]
+  },
+  {
+    id: 20260731006,
+    dept: ["Food and Civil Supplies Dept"],
+    date: "July 31, 2026",
+    dateValue: "2026-07-31",
+    title: "Honble Minister for Food and Civil Supplies issued appointment orders to computer managers in the Food and Consumer Protection Department",
+    summary: "The Minister for Food and Civil Supplies issued appointment orders to computer managers in the Food and Consumer Protection Department.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr310726_fcs.jpg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr310726_477.pdf"]
+  },
+  {
+    id: 20260731007,
+    dept: ["CMO"],
+    date: "July 31, 2026",
+    dateValue: "2026-07-31",
+    title: "Honble Chief Minister presented President’s, Union Home Minister’s and Chief Minister’s medals and flagged off new patrol vehicles for the Coastal Security Group",
+    summary: "The Chief Minister presented President’s, Union Home Minister’s and Chief Minister’s medals and flagged off new patrol vehicles for the Coastal Security Group.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr310726e.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr310726f.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr310726g.jpg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr310726_476.pdf"]
+  },
+  {
+    id: 20260731008,
+    dept: ["CMO"],
+    date: "July 31, 2026",
+    dateValue: "2026-07-31",
+    title: "Honble Chief Minister reviewed southwest monsoon rainfall, drinking water supply and agricultural crop cultivation and ordered allocation of funds for essential works",
+    summary: "The Chief Minister reviewed southwest monsoon rainfall, drinking water supply and agricultural crop cultivation and ordered allocation of funds for essential works.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr310726d.jpg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr310726_475.pdf"]
+  },
+  {
+    id: 20260801001,
+    dept: ["Govt of TN"],
+    date: "August 1, 2026",
+    dateValue: "2026-08-01",
+    title: "Honble Speaker inaugurated upgraded Gymnasium and Pharmacy at the legislators’ residential quarters",
+    summary: "The Speaker inaugurated upgraded Gymnasium and Pharmacy at the legislators’ residential quarters.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr010826_spkr1.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr010826_spkr2.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr010826_spkr3.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr010826_spkr4.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260801002,
+    dept: ["School Education Dept"],
+    date: "August 1, 2026",
+    dateValue: "2026-08-01",
+    title: "Honble Minister for School Education, Tamil Development, Information and Publicity chaired review meeting of District Public Relations Officers",
+    summary: "The Minister for School Education, Tamil Development, Information and Publicity chaired review meeting of District Public Relations Officers.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr010826_sedu1.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr010826_sedu2.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr010826_sedu3.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260801003,
+    dept: ["CMO"],
+    date: "August 1, 2026",
+    dateValue: "2026-08-01",
+    title: "Honble Chief Minister congratulated Thiru Praveen Chithravel and Thiru Selva Prabhu on winning medals in the triple jump event at the Commonwealth Games",
+    summary: "The Chief Minister congratulated Thiru Praveen Chithravel and Thiru Selva Prabhu on winning medals in the triple jump event at the Commonwealth Games.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr010826_481.pdf"]
+  },
+  {
+    id: 20260801004,
+    dept: ["Govt of TN"],
+    date: "August 1, 2026",
+    dateValue: "2026-08-01",
+    title: "Special e-KYC fingerprint registration camp to be conducted at fair price shops in Chennai District",
+    summary: "Special e-KYC fingerprint registration camp to be conducted at fair price shops in Chennai District.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr010826_480.pdf"]
+  },
+  {
+    id: 20260802001,
+    dept: ["Co-operation Dept"],
+    date: "August 2, 2026",
+    dateValue: "2026-08-02",
+    title: "Cooperation Department – Public distribution system commodities to be distributed at homes for senior citizens and persons with disabilities on 4th, 5th and 6th August",
+    summary: "Cooperation Department – Public distribution system commodities to be distributed at homes for senior citizens and persons with disabilities on 4th, 5th and 6th August.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr020826_483.pdf"]
+  },
+  {
+    id: 20260802002,
+    dept: ["CMO"],
+    date: "August 2, 2026",
+    dateValue: "2026-08-02",
+    title: "Condolence message of the Honble Chief Minister on the sad demise of Dr. K.M.K. Khalilur Rahman",
+    summary: "Condolence message of the The Chief Minister on the sad demise of Dr. K.M.K. Khalilur Rahman.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr020826_482.pdf"]
+  },
+  {
+    id: 20260803001,
+    dept: ["Health Dept"],
+    date: "August 3, 2026",
+    dateValue: "2026-08-03",
+    title: "Honble Union Minister of State for Health and Family Welfare, Chemicals and Fertilizers presented the Best State Award for organ donation to Honble Minister for Health, Medical Education and Family Welfare",
+    summary: "The Union Minister of State for Health and Family Welfare, Chemicals and Fertilizers presented the Best State Award for organ donation to The Minister for Health, Medical Education and Family Welfare.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr030826_hfw.JPG"],
+    pdfUrls: []
+  },
+  {
+    id: 20260803002,
+    dept: ["CMO"],
+    date: "August 3, 2026",
+    dateValue: "2026-08-03",
+    title: "Honble Chief Minister inspected the SIPCOT Industrial Park project office and visited the Renault car manufacturing plant at Oragadam, Kanchipuram District",
+    summary: "The Chief Minister inspected the SIPCOT Industrial Park project office and visited the Renault car manufacturing plant at Oragadam, Kanchipuram District.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr030826a.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr030826b.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr030826c.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr030826d.jpg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr030826_488.pdf"]
+  },
+  {
+    id: 20260803003,
+    dept: ["CMO"],
+    date: "August 3, 2026",
+    dateValue: "2026-08-03",
+    title: "Solatium from the Chief Minister’s Public Relief Fund to the families of the deceased and the injured in the LPG cylinder explosion in Thiruvonam, Thanjavur District",
+    summary: "Solatium from the Chief Minister’s Public Relief Fund to the families of the deceased and the injured in the LPG cylinder explosion in Thiruvonam, Thanjavur District.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr030826_487.pdf"]
+  },
+  {
+    id: 20260803004,
+    dept: ["CMO"],
+    date: "August 3, 2026",
+    dateValue: "2026-08-03",
+    title: "Press Release of the Honble Chief Minister on Cauvery Water Distribution",
+    summary: "Press Release of the The Chief Minister on Cauvery Water Distribution.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr030826_486.pdf"]
+  },
+  {
+    id: 20260803005,
+    dept: ["Govt of TN"],
+    date: "August 3, 2026",
+    dateValue: "2026-08-03",
+    title: "Honble Ministers paid floral tributes to freedom fighter Dheeran Chinnamalai on his memorial day",
+    summary: "The Ministers paid floral tributes to freedom fighter Dheeran Chinnamalai on his memorial day.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr030826_rd.jpg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr030826_485.pdf"]
+  },
+  {
+    id: 20260803006,
+    dept: ["CMO"],
+    date: "August 3, 2026",
+    dateValue: "2026-08-03",
+    title: "Social media post of the Honble Chief Minister on the memorial day of freedom fighter Dheeran Chinnamalai",
+    summary: "Social media post of the The Chief Minister on the memorial day of freedom fighter Dheeran Chinnamalai.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr030826_484.pdf"]
+  },
+  {
+    id: 20260804001,
+    dept: ["Govt of TN"],
+    date: "August 4, 2026",
+    dateValue: "2026-08-04",
+    title: "Secretary to Government, Transport Department chaired a meeting with bus manufacturers at the Metropolitan Transport Corporation Headquarters",
+    summary: "Secretary to Government, Transport Department chaired a meeting with bus manufacturers at the Metropolitan Transport Corporation Headquarters.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr040826_trpt.jpg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr040826_499.pdf"]
+  },
+  {
+    id: 20260804002,
+    dept: ["Govt of TN"],
+    date: "August 4, 2026",
+    dateValue: "2026-08-04",
+    title: "Special eKYC camp to be conducted at all fair price shops in Tamil Nadu on 8th and 9th August 2026",
+    summary: "Special eKYC camp to be conducted at all fair price shops in Tamil Nadu on 8th and 9th August 2026.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr040826_498.pdf"]
+  },
+  {
+    id: 20260804003,
+    dept: ["Revenue Dept"],
+    date: "August 4, 2026",
+    dateValue: "2026-08-04",
+    title: "Honble Minister for Revenue and Disaster Management chaired the first meeting of the expert committee on El Nino preparedness",
+    summary: "The Minister for Revenue and Disaster Management chaired the first meeting of the expert committee on El Nino preparedness.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr040826_rev.jpg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr040826_497.pdf"]
+  },
+  {
+    id: 20260804004,
+    dept: ["Govt of TN"],
+    date: "August 4, 2026",
+    dateValue: "2026-08-04",
+    title: "Entrepreneurship Development and Innovation Institute (EDII-TN) – Three-Day Training Programme on Create Your Own YouTube Channel - Tamil Version",
+    summary: "Entrepreneurship Development and Innovation Institute (EDII-TN) – Three-Day Training Programme on Create Your Own YouTube Channel - Tamil Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr040826_t_496.pdf"]
+  },
+  {
+    id: 20260804005,
+    dept: ["Govt of TN"],
+    date: "August 4, 2026",
+    dateValue: "2026-08-04",
+    title: "Entrepreneurship Development and Innovation Institute (EDII-TN) – Three-Day Training Programme on Create Your Own YouTube Channel - English Version",
+    summary: "Entrepreneurship Development and Innovation Institute (EDII-TN) – Three-Day Training Programme on Create Your Own YouTube Channel - English Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr040826_e_496.pdf"]
+  },
+  {
+    id: 20260804006,
+    dept: ["CMO"],
+    date: "August 4, 2026",
+    dateValue: "2026-08-04",
+    title: "Honble Chief Minister chaired the State Council Meeting on the development action plan for scheduled castes and scheduled tribes",
+    summary: "The Chief Minister chaired the State Council Meeting on the development action plan for scheduled castes and scheduled tribes.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr040826f.jpg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr040826_495.pdf"]
+  },
+  {
+    id: 20260804007,
+    dept: ["CMO"],
+    date: "August 4, 2026",
+    dateValue: "2026-08-04",
+    title: "Honble Chief Minister announced financial assistance for hosting the 2026 Chennai Open International Women’s Tennis Championship (WTA 250)",
+    summary: "The Chief Minister announced financial assistance for hosting the 2026 Chennai Open International Women’s Tennis Championship (WTA 250).",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr040826e.jpg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr040826_494.pdf"]
+  },
+  {
+    id: 20260804008,
+    dept: ["CMO"],
+    date: "August 4, 2026",
+    dateValue: "2026-08-04",
+    title: "Birthday greetings from the Honble Chief Minister to the Honble Chief Minister of Puducherry",
+    summary: "Birthday greetings from the The Chief Minister to the The Chief Minister of Puducherry.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr040826_493.pdf"]
+  },
+  {
+    id: 20260804009,
+    dept: ["CMO"],
+    date: "August 4, 2026",
+    dateValue: "2026-08-04",
+    title: "Honble Chief Minister inaugurated academic buildings of the Higher Education Department",
+    summary: "The Chief Minister inaugurated academic buildings of the Higher Education Department.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr040826c.jpg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr040826_492.pdf"]
+  },
+  {
+    id: 20260804010,
+    dept: ["CMO"],
+    date: "August 4, 2026",
+    dateValue: "2026-08-04",
+    title: "Honble Chief Minister inaugurated completed projects and laid the foundation stone for new projects of the Municipal Administration and Water Supply Department",
+    summary: "The Chief Minister inaugurated completed projects and laid the foundation stone for new projects of the Municipal Administration and Water Supply Department.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr040826a.jpg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr040826_491.pdf"]
+  },
+  {
+    id: 20260804011,
+    dept: ["CMO"],
+    date: "August 4, 2026",
+    dateValue: "2026-08-04",
+    title: "Honble Chief Minister inaugurated tenements of the Tamil Nadu Urban Habitat Development Board and an air-conditioned bus terminus at Dr. Ambedkar College, Perambur",
+    summary: "The Chief Minister inaugurated tenements of the Tamil Nadu Urban Habitat Development Board and an air-conditioned bus terminus at Dr. Ambedkar College, Perambur.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr040826d.jpg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr040826_490.pdf"]
+  },
+  {
+    id: 20260804012,
+    dept: ["CMO"],
+    date: "August 4, 2026",
+    dateValue: "2026-08-04",
+    title: "Honble Chief Minister inaugurated medical buildings and healthcare facilities across Tamil Nadu and launched modern medical equipment",
+    summary: "The Chief Minister inaugurated medical buildings and healthcare facilities across Tamil Nadu and launched modern medical equipment.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr040826b.jpg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr040826_489.pdf"]
+  },
+  {
+    id: 20260805001,
+    dept: ["CMO"],
+    date: "August 5, 2026",
+    dateValue: "2026-08-05",
+    title: "Honble Minister for Finance, Planning and Development called on the Honble Chief Minister before presenting the revised budget estimates for the year 2026–2027",
+    summary: "The Minister for Finance, Planning and Development called on the The Chief Minister before presenting the revised budget estimates for the year 2026–2027.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr050826a.jpg"],
+    pdfUrls: [],
+    highlight: true
+  },
+  {
+    id: 20260805002,
+    dept: ["Govt of TN"],
+    date: "August 5, 2026",
+    dateValue: "2026-08-05",
+    title: "Honble Minister for Finance, Planning and Development presented the revised budget estimates for the year 2026–2027 in the Tamil Nadu Legislative Assembly",
+    summary: "The Minister for Finance, Planning and Development presented the revised budget estimates for the year 2026–2027 in the Tamil Nadu Legislative Assembly.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr050826b.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr050826c.jpg"],
+    pdfUrls: [],
+    highlight: true
+  },
+  {
+    id: 20260805003,
+    dept: ["Govt of TN"],
+    date: "August 5, 2026",
+    dateValue: "2026-08-05",
+    title: "Public Distribution System grievance redressal camp to be held in 19 zones of Chennai on 8th August 2026",
+    summary: "Public Distribution System grievance redressal camp to be held in 19 zones of Chennai on 8th August 2026.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr050826_501.pdf"]
+  },
+  {
+    id: 20260805004,
+    dept: ["CMO"],
+    date: "August 5, 2026",
+    dateValue: "2026-08-05",
+    title: "Honble Chief Minister presented incentive cheques to Tamil Nadu Medal Winners of the Commonwealth Games 2026",
+    summary: "The Chief Minister presented incentive cheques to Tamil Nadu Medal Winners of the Commonwealth Games 2026.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr050826d.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr050826e.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr050826f.jpg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr050826_500.pdf"]
+  },
+  {
+    id: 20260806001,
+    dept: ["CMO"],
+    date: "August 6, 2026",
+    dateValue: "2026-08-06",
+    title: "Newly appointed chairman of the Tamil Nadu State Minorities Commission called on the Honble Chief Minister",
+    summary: "Newly appointed chairman of the Tamil Nadu State Minorities Commission called on the The Chief Minister.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr060826d.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260806002,
+    dept: ["CMO"],
+    date: "August 6, 2026",
+    dateValue: "2026-08-06",
+    title: "Newly appointed chairman of the Tamil Nadu Minorities Economic Development Corporation called on the Honble Chief Minister",
+    summary: "Newly appointed chairman of the Tamil Nadu Minorities Economic Development Corporation called on the The Chief Minister.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr060826e.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260806003,
+    dept: ["Food and Civil Supplies Dept"],
+    date: "August 6, 2026",
+    dateValue: "2026-08-06",
+    title: "Honble Minister for Food and Civil Supplies chaired a review meeting on policy notes and budget demand announcements",
+    summary: "The Minister for Food and Civil Supplies chaired a review meeting on policy notes and budget demand announcements.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr060826_fcs.JPG"],
+    pdfUrls: []
+  },
+  {
+    id: 20260806004,
+    dept: ["Govt of TN"],
+    date: "August 6, 2026",
+    dateValue: "2026-08-06",
+    title: "Honble Minister for Agriculture and Farmers’ Welfare presented the Agriculture Budget for the year 2026–2027 in the Tamil Nadu Legislative Assembly",
+    summary: "The Minister for Agriculture and Farmers’ Welfare presented the Agriculture Budget for the year 2026–2027 in the Tamil Nadu Legislative Assembly.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr060826b.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr060826c.jpg"],
+    pdfUrls: [],
+    highlight: true
+  },
+  {
+    id: 20260806005,
+    dept: ["CMO"],
+    date: "August 6, 2026",
+    dateValue: "2026-08-06",
+    title: "Honble Minister for Agriculture and Farmers’ Welfare called on the Honble Chief Minister before presenting the Agriculture Budget for the year 2026–2027",
+    summary: "The Minister for Agriculture and Farmers’ Welfare called on the The Chief Minister before presenting the Agriculture Budget for the year 2026–2027.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr060826a.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260806006,
+    dept: ["School Education Dept"],
+    date: "August 6, 2026",
+    dateValue: "2026-08-06",
+    title: "Honble Minister for Higher Education chaired a review meeting on the Higher Education Department budget demand for the year 2026–2027",
+    summary: "The Minister for Higher Education chaired a review meeting on the Higher Education Department budget demand for the year 2026–2027.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr060826_509.pdf"]
+  },
+  {
+    id: 20260806007,
+    dept: ["Revenue Dept"],
+    date: "August 6, 2026",
+    dateValue: "2026-08-06",
+    title: "Statement of the Additional Chief Secretary to Government, Finance Department – Revenue Augmentation Committee invites public views and suggestions to enhance the State’s Revenue - Tamil Version",
+    summary: "Statement of the Additional Chief Secretary to Government, Finance Department – Revenue Augmentation Committee invites public views and suggestions to enhance the State’s Revenue - Tamil Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr060826_t_508.pdf"]
+  },
+  {
+    id: 20260806008,
+    dept: ["Revenue Dept"],
+    date: "August 6, 2026",
+    dateValue: "2026-08-06",
+    title: "Statement of the Additional Chief Secretary to Government, Finance Department – Revenue Augmentation Committee invites public views and suggestions to enhance the State’s Revenue - English Version",
+    summary: "Statement of the Additional Chief Secretary to Government, Finance Department – Revenue Augmentation Committee invites public views and suggestions to enhance the State’s Revenue - English Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr060826_e_508.pdf"]
+  },
+  {
+    id: 20260806009,
+    dept: ["CMO"],
+    date: "August 6, 2026",
+    dateValue: "2026-08-06",
+    title: "Honble Chief Minister’s message on the 12th National Handloom Day",
+    summary: "The Chief Minister’s message on the 12th National Handloom Day.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr060826_507.pdf"]
+  },
+  {
+    id: 20260806010,
+    dept: ["CMO"],
+    date: "August 6, 2026",
+    dateValue: "2026-08-06",
+    title: "Text of the D.O. Letter of the Honble Chief Minister to the Honble Union Minister of External Affairs urging the release of 11 Indian Fishermen arrested by the Sri Lankan Navy",
+    summary: "Text of the D.O. Letter of the The Chief Minister to the The Union Minister of External Affairs urging the release of 11 Indian Fishermen arrested by the Sri Lankan Navy.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr060826_506.pdf"]
+  },
+  {
+    id: 20260806011,
+    dept: ["CMO"],
+    date: "August 6, 2026",
+    dateValue: "2026-08-06",
+    title: "Honble Chief Minister to chair a meeting of Members of Parliament on the proposed Delimitation Exercise by the Union Government on 8th August 2026",
+    summary: "The Chief Minister to chair a meeting of Members of Parliament on the proposed Delimitation Exercise by the Union Government on 8th August 2026.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr060826_505.pdf"]
+  },
+  {
+    id: 20260806012,
+    dept: ["CMO"],
+    date: "August 6, 2026",
+    dateValue: "2026-08-06",
+    title: "Text of the D.O. Letter of the Honble Chief Minister to the Honble Prime Minister urging expeditious implementation of the Godavari–Cauvery–Gundar River linking project",
+    summary: "Text of the D.O. Letter of the The Chief Minister to the The Prime Minister urging expeditious implementation of the Godavari–Cauvery–Gundar River linking project.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr060826_504.pdf"]
+  },
+  {
+    id: 20260806013,
+    dept: ["CMO"],
+    date: "August 6, 2026",
+    dateValue: "2026-08-06",
+    title: "Chief Minister’s Trophy 2026 Sports Competitions – Online registration invited from 6th August 2026",
+    summary: "Chief Minister’s Trophy 2026 Sports Competitions – Online registration invited from 6th August 2026.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr060826_503.pdf"]
+  },
+  {
+    id: 20260806014,
+    dept: ["CMO"],
+    date: "August 6, 2026",
+    dateValue: "2026-08-06",
+    title: "Social media post of Honble Chief Minister congratulating the Honble Minister for Finance, Planning and Development and the Honble Minister for Agriculture and Farmers’ Welfare on presenting the 2026–2027 Budgets",
+    summary: "Social media post of The Chief Minister congratulating the The Minister for Finance, Planning and Development and the The Minister for Agriculture and Farmers’ Welfare on presenting the 2026–2027 Budgets.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr060826_502.pdf"]
+  },
+  {
+    id: 20260807001,
+    dept: ["Govt of TN"],
+    date: "August 7, 2026",
+    dateValue: "2026-08-07",
+    title: "Honble Ministers held a discussion meeting with representatives of Farmers’ Associations on various demands, including agricultural loan waiver",
+    summary: "The Ministers held a discussion meeting with representatives of Farmers’ Associations on various demands, including agricultural loan waiver.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr070826_m.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260807002,
+    dept: ["CMO"],
+    date: "August 7, 2026",
+    dateValue: "2026-08-07",
+    title: "Honble Chief Minister addressed the special calling attention motion in the Tamil Nadu Legislative Assembly on the Mekedatu Dam Project and Kuruvai Cultivation in the Cauvery Delta",
+    summary: "The Chief Minister addressed the special calling attention motion in the Tamil Nadu Legislative Assembly on the Mekedatu Dam Project and Kuruvai Cultivation in the Cauvery Delta.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr070826b.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260807003,
+    dept: ["Govt of TN"],
+    date: "August 7, 2026",
+    dateValue: "2026-08-07",
+    title: "Obituary reference, condolence resolutions and silent tribute in the Tamil Nadu Legislative Assembly for Former MLA Thiru M. Surulivel and Eminent Personalities",
+    summary: "Obituary reference, condolence resolutions and silent tribute in the Tamil Nadu Legislative Assembly for Former MLA Thiru M. Surulivel and Eminent Personalities.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr070826a.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260807004,
+    dept: ["CMO"],
+    date: "August 7, 2026",
+    dateValue: "2026-08-07",
+    title: "Social media post of the Honble Chief Minister congratulating Thiru R. Praggnanandhaa on winning the St. Louis Rapid and Blitz Chess Championship",
+    summary: "Social media post of the The Chief Minister congratulating Thiru R. Praggnanandhaa on winning the St. Louis Rapid and Blitz Chess Championship.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr070826_515.pdf"]
+  },
+  {
+    id: 20260807005,
+    dept: ["Adi Dravidar and Tribal Welfare Dept"],
+    date: "August 7, 2026",
+    dateValue: "2026-08-07",
+    title: "TAHDCO to facilitate entrepreneurship opportunities for Adi Dravidar and Tribal Communities in Erode and Tiruppur Districts",
+    summary: "TAHDCO to facilitate entrepreneurship opportunities for Adi Dravidar and Tribal Communities in Erode and Tiruppur Districts.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr070826_514.pdf"]
+  },
+  {
+    id: 20260807006,
+    dept: ["CMO"],
+    date: "August 7, 2026",
+    dateValue: "2026-08-07",
+    title: "Honble Chief Minister inaugurated the Handtex 2026 Handloom Exhibition,  Vetri Thari outlet and E-Commerce portal and presented best weaver and designer awards at the 12th National Handloom Day celebration",
+    summary: "The Chief Minister inaugurated the Handtex 2026 Handloom Exhibition, Vetri Thari outlet and E-Commerce portal and presented best weaver and designer awards at the 12th National Handloom Day celebration.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr070826_513.pdf"]
+  },
+  {
+    id: 20260807007,
+    dept: ["Water Resources Dept"],
+    date: "August 7, 2026",
+    dateValue: "2026-08-07",
+    title: "Statement of the Secretary to Government, Water Resources Department on the release of water from the Periyar dam for irrigation and drinking water needs in Theni district and Madurai corporation",
+    summary: "Statement of the Secretary to Government, Water Resources Department on the release of water from the Periyar dam for irrigation and drinking water needs in Theni district and Madurai corporation.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr070826_512.pdf"]
+  },
+  {
+    id: 20260807008,
+    dept: ["Labour Dept"],
+    date: "August 7, 2026",
+    dateValue: "2026-08-07",
+    title: "Honble Minister for Labour Welfare and Skill Development witnessed the signing of a tripartite MoU to facilitate the employment of skilled graduates in Japan",
+    summary: "The Minister for Labour Welfare and Skill Development witnessed the signing of a tripartite MoU to facilitate the employment of skilled graduates in Japan.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr070826_lwsd.jpg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr070826_511.pdf"]
+  },
+  {
+    id: 20260807009,
+    dept: ["CMO"],
+    date: "August 7, 2026",
+    dateValue: "2026-08-07",
+    title: "Text of the D.O. Letter of the Honble Chief Minister to the Honble Prime Minister on admission criteria for the BVSc and AH degree programme",
+    summary: "Text of the D.O. Letter of the The Chief Minister to the The Prime Minister on admission criteria for the BVSc and AH degree programme.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr070826_510.pdf"]
+  },
+  {
+    id: 20260808001,
+    dept: ["CMO"],
+    date: "August 8, 2026",
+    dateValue: "2026-08-08",
+    title: "Honble Chief Minister chaired a meeting of Tamil Nadu Members of Parliament on Constituency Reorganisation",
+    summary: "The Chief Minister chaired a meeting of Tamil Nadu Members of Parliament on Constituency Reorganisation.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr080826a.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr080826b.JPG"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr080826_517.pdf"]
+  },
+  {
+    id: 20260808002,
+    dept: ["CMO"],
+    date: "August 8, 2026",
+    dateValue: "2026-08-08",
+    title: "Social media post of the Honble Chief Minister congratulating the newly appointed Judges and Additional Judges of the Madras High Court",
+    summary: "Social media post of the The Chief Minister congratulating the newly appointed Judges and Additional Judges of the Madras High Court.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr080826_516.pdf"]
+  },
+  {
+    id: 20260809001,
+    dept: ["Govt of TN"],
+    date: "August 9, 2026",
+    dateValue: "2026-08-09",
+    title: "Tamil Nadu Engineering Admissions 2026 - Provisional and permanent allotment orders issued in the second round",
+    summary: "Tamil Nadu Engineering Admissions 2026 - Provisional and permanent allotment orders issued in the second round.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr090826_518.pdf"]
+  },
+  {
+    id: 20260810001,
+    dept: ["Govt of TN"],
+    date: "August 10, 2026",
+    dateValue: "2026-08-10",
+    title: "Honble Minister for Social Welfare and Women Empowerment chaired a meeting on policy notes and legislative announcements for the  budget demand for the year 2026–2027",
+    summary: "The Minister for Social Welfare and Women Empowerment chaired a meeting on policy notes and legislative announcements for the budget demand for the year 2026–2027.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr100826_swwe.JPG"],
+    pdfUrls: []
+  },
+  {
+    id: 20260810002,
+    dept: ["Govt of TN"],
+    date: "August 10, 2026",
+    dateValue: "2026-08-10",
+    title: "Honble Minister for Handlooms, Textiles and Khadi visited the Handloom Apparel Showcase organised by Co-optex on the occasion of the 12th National Handloom Day",
+    summary: "The Minister for Handlooms, Textiles and Khadi visited the Handloom Apparel Showcase organised by Co-optex on the occasion of the 12th National Handloom Day.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr100826_hhtk.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260810003,
+    dept: ["CMO"],
+    date: "August 10, 2026",
+    dateValue: "2026-08-10",
+    title: "Representatives of Christian and Muslim Organisations called on the Honble Chief Minister in the presence of the Chairman of the Tamil Nadu State Minorities Commission",
+    summary: "Representatives of Christian and Muslim Organisations called on the The Chief Minister in the presence of the Chairman of the Tamil Nadu State Minorities Commission.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr100826e.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260810004,
+    dept: ["CMO"],
+    date: "August 10, 2026",
+    dateValue: "2026-08-10",
+    title: "Indian Economist and Former Chief Economic Adviser to the Government of India called on the Honble Chief Minister",
+    summary: "Indian Economist and Former Chief Economic Adviser to the Government of India called on the The Chief Minister.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr100826d.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260810005,
+    dept: ["Health Dept"],
+    date: "August 10, 2026",
+    dateValue: "2026-08-10",
+    title: "Honble Minister for Health, Medical Education and Family Welfare inaugurated the National Deworming Day special camp and distributed deworming tablets to students in Chennai",
+    summary: "The Minister for Health, Medical Education and Family Welfare inaugurated the National Deworming Day special camp and distributed deworming tablets to students in Chennai.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr100826_hfw1.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr100826_hfw2.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260810006,
+    dept: ["Govt of TN"],
+    date: "August 10, 2026",
+    dateValue: "2026-08-10",
+    title: "Obituary reference and silent tribute in the Tamil Nadu Legislative Assembly to Thiru M. Subramanian, Former MLA",
+    summary: "Obituary reference and silent tribute in the Tamil Nadu Legislative Assembly to Thiru M. Subramanian, Former MLA.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr100826b.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260810007,
+    dept: ["CMO"],
+    date: "August 10, 2026",
+    dateValue: "2026-08-10",
+    title: "Honble Chief Minister proposed a Government Resolution in the Tamil Nadu Legislative Assembly to mandatorily sing “Tamil Thai Vazhthu” at the beginning of all public events in Tamil Nadu",
+    summary: "The Chief Minister proposed a Government Resolution in the Tamil Nadu Legislative Assembly to mandatorily sing “Tamil Thai Vazhthu” at the beginning of all public events in Tamil Nadu.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr100826a.jpg"],
+    pdfUrls: [],
+    highlight: true
+  },
+  {
+    id: 20260810008,
+    dept: ["CMO"],
+    date: "August 10, 2026",
+    dateValue: "2026-08-10",
+    title: "As per the directions of the Honble Chief Minister, free Wi-Fi service restored at 32 locations along Marina and Besant Nagar Beaches in Chennai from 10th August 2026",
+    summary: "As per the directions of the The Chief Minister, free Wi-Fi service restored at 32 locations along Marina and Besant Nagar Beaches in Chennai from 10th August 2026.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr100826_522.pdf"]
+  },
+  {
+    id: 20260810009,
+    dept: ["School Education Dept"],
+    date: "August 10, 2026",
+    dateValue: "2026-08-10",
+    title: "Honble Minister for Higher Education announced the commencement of online applications for M.Ed. admissions in Government Colleges of Education from 11th August 2026",
+    summary: "The Minister for Higher Education announced the commencement of online applications for M.Ed. admissions in Government Colleges of Education from 11th August 2026.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr100826_521.pdf"]
+  },
+  {
+    id: 20260810010,
+    dept: ["Health Dept"],
+    date: "August 10, 2026",
+    dateValue: "2026-08-10",
+    title: "Honble Minister for Health, Medical Education and Family Welfare released the rank list for undergraduate Medical, Dental and Allied Health Science Courses for 2026–2027",
+    summary: "The Minister for Health, Medical Education and Family Welfare released the rank list for undergraduate Medical, Dental and Allied Health Science Courses for 2026–2027.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr100826_hfw3.jpeg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr100826_520.pdf"]
+  },
+  {
+    id: 20260810011,
+    dept: ["CMO"],
+    date: "August 10, 2026",
+    dateValue: "2026-08-10",
+    title: "Social media post of the Honble Chief Minister thanking all parties for unanimously adopting the resolution on singing Tamil Thai Vazhthu before all events in Tamil Nadu",
+    summary: "Social media post of the The Chief Minister thanking all parties for unanimously adopting the resolution on singing Tamil Thai Vazhthu before all events in Tamil Nadu.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr100826_519.pdf"]
+  },
+  {
+    id: 20260810012,
+    dept: ["CMO"],
+    date: "August 10, 2026",
+    dateValue: "2026-08-10",
+    title: "Honble Chief Minister announced state incentives for paddy and sugarcane under rule 110 in the Tamil Nadu Legislative Assembly",
+    summary: "The Chief Minister announced state incentives for paddy and sugarcane under rule 110 in the Tamil Nadu Legislative Assembly.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr100826c.jpg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr100826_TNLA_07.pdf"]
+  },
+  {
+    id: 20260811001,
+    dept: ["Water Resources Dept"],
+    date: "August 11, 2026",
+    dateValue: "2026-08-11",
+    title: "Honble Minister for Rural Development and Water Resources chaired a review meeting on precautionary and preventive measures for the Northeast Monsoon",
+    summary: "The Minister for Rural Development and Water Resources chaired a review meeting on precautionary and preventive measures for the Northeast Monsoon.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr110826_rd.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260811002,
+    dept: ["CMO"],
+    date: "August 11, 2026",
+    dateValue: "2026-08-11",
+    title: "Honble Chief Minister presented cash prizes, certificates of appreciation and trophies to the Best Anti-Drug Initiatives and Volunteer Teams of Schools and Colleges at the Drug-Free Tamil Nadu Event",
+    summary: "The Chief Minister presented cash prizes, certificates of appreciation and trophies to the Best Anti-Drug Initiatives and Volunteer Teams of Schools and Colleges at the Drug-Free Tamil Nadu Event.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr110826e.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr110826f.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr110826g.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr110826h.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260811003,
+    dept: ["Govt of TN"],
+    date: "August 11, 2026",
+    dateValue: "2026-08-11",
+    title: "TNPCB to organise webinar on Advancing End-of-Life Vehicle (ELV) Recycling and Resource Recovery on 13th August 2026",
+    summary: "TNPCB to organise webinar on Advancing End-of-Life Vehicle (ELV) Recycling and Resource Recovery on 13th August 2026.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr110826_524.pdf"]
+  },
+  {
+    id: 20260811004,
+    dept: ["CMO"],
+    date: "August 11, 2026",
+    dateValue: "2026-08-11",
+    title: "Honble Chief Minister led the State-Level mass pledge under Drug-Free Tamil Nadu, launched the Drug- and Tobacco-Free Campus awareness campaign and presented awards to Police Personnel for outstanding work in preventing drug production and illegal trafficking",
+    summary: "The Chief Minister led the State-Level mass pledge under Drug-Free Tamil Nadu, launched the Drug- and Tobacco-Free Campus awareness campaign and presented awards to Police Personnel for outstanding work in preventing drug production and illegal trafficking.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr110826a.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr110826b.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr110826c.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr110826d.jpg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr110826_523.pdf"]
+  },
+  {
+    id: 20260812001,
+    dept: ["Tamil Development & Info Dept"],
+    date: "August 12, 2026",
+    dateValue: "2026-08-12",
+    title: "Honble Minister for Artificial Intelligence, Information Technology and Digital Services chaired a meeting on the preparation of the department’s budget demand",
+    summary: "The Minister for Artificial Intelligence, Information Technology and Digital Services chaired a meeting on the preparation of the department’s budget demand.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr120826_it.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260812002,
+    dept: ["Health Dept"],
+    date: "August 12, 2026",
+    dateValue: "2026-08-12",
+    title: "Australian Consul-General called on the Honble Minister for Health, Medical Education and Family Welfare",
+    summary: "Australian Consul-General called on the The Minister for Health, Medical Education and Family Welfare.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr120826_hfw.jpeg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260812003,
+    dept: ["Food and Civil Supplies Dept"],
+    date: "August 12, 2026",
+    dateValue: "2026-08-12",
+    title: "Honble Speaker of the Tamil Nadu Legislative Assembly distributed allotment orders for houses to beneficiaries of Dr. Thomas road project area in the presence of the Honble Minister for Food and Civil Supplies",
+    summary: "The Speaker of the Tamil Nadu Legislative Assembly distributed allotment orders for houses to beneficiaries of Dr. Thomas road project area in the presence of the The Minister for Food and Civil Supplies.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr120826_fcs.jpeg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260812004,
+    dept: ["CMO"],
+    date: "August 12, 2026",
+    dateValue: "2026-08-12",
+    title: "Honble Chief Minister proposed a Government Resolution in the Tamil Nadu Legislative Assembly urging the Union Government to retain 543 Lok Sabha seats, existing State-Wise Representation and One-Third Reservation for Women",
+    summary: "The Chief Minister proposed a Government Resolution in the Tamil Nadu Legislative Assembly urging the Union Government to retain 543 Lok Sabha seats, existing State-Wise Representation and One-Third Reservation for Women.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr120826a.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260812005,
+    dept: ["Housing Dept"],
+    date: "August 12, 2026",
+    dateValue: "2026-08-12",
+    title: "Honble Minister for Housing and Urban Development launched the online allotment portal for the sale of Tamil Nadu housing board houses and plots",
+    summary: "The Minister for Housing and Urban Development launched the online allotment portal for the sale of Tamil Nadu housing board houses and plots.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr120826_hud.jpg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr120826_527.pdf"]
+  },
+  {
+    id: 20260812006,
+    dept: ["CMO"],
+    date: "August 12, 2026",
+    dateValue: "2026-08-12",
+    title: "Social media post of the Honble Chief Minister on the occasion of International Youth Day",
+    summary: "Social media post of the The Chief Minister on the occasion of International Youth Day.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr120826_526.pdf"]
+  },
+  {
+    id: 20260812007,
+    dept: ["Forests Dept"],
+    date: "August 12, 2026",
+    dateValue: "2026-08-12",
+    title: "Statement of the Honble Minister for Forests on World Elephant Day - Tamil Version",
+    summary: "Statement of the The Minister for Forests on World Elephant Day - Tamil Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr120826_t_525.pdf"]
+  },
+  {
+    id: 20260812008,
+    dept: ["Forests Dept"],
+    date: "August 12, 2026",
+    dateValue: "2026-08-12",
+    title: "Statement of the Honble Minister for Forests on World Elephant Day - English Version",
+    summary: "Statement of the The Minister for Forests on World Elephant Day - English Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr120826_e_525.pdf"]
+  },
+  {
+    id: 20260813001,
+    dept: ["CMO"],
+    date: "August 13, 2026",
+    dateValue: "2026-08-13",
+    title: "Honble Chief Minister distributed appointment orders to candidates selec ted for various positions in companies at the Vetri Tamil Nadu Investors Conclave in Chennai",
+    summary: "The Chief Minister distributed appointment orders to candidates selec ted for various positions in companies at the Vetri Tamil Nadu Investors Conclave in Chennai.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr130826i.jpg"],
+    pdfUrls: [],
+    highlight: true
+  },
+  {
+    id: 20260813002,
+    dept: ["CMO"],
+    date: "August 13, 2026",
+    dateValue: "2026-08-13",
+    title: "Honble Chief Minister inaugurated completed projects and laid foundation stones for new projects at the Vetri Tamil Nadu Investors Conclave in Chennai",
+    summary: "The Chief Minister inaugurated completed projects and laid foundation stones for new projects at the Vetri Tamil Nadu Investors Conclave in Chennai.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr130826j.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr130826f.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr130826g.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr130826h.jpg"],
+    pdfUrls: [],
+    highlight: true
+  },
+  {
+    id: 20260813003,
+    dept: ["CMO"],
+    date: "August 13, 2026",
+    dateValue: "2026-08-13",
+    title: "Honble Chief Minister facilitated investments worth ₹1 Lakh Crore in the first 100 days of the Government",
+    summary: "The Chief Minister facilitated investments worth ₹1 Lakh Crore in the first 100 days of the Government.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr130826a.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr130826b.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr130826c.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr130826d.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr130826e.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20260813004,
+    dept: ["CMO"],
+    date: "August 13, 2026",
+    dateValue: "2026-08-13",
+    title: "Solatium and Financial Assistance from the Chief Minister’s Public Relief Fund to the family of a boy from Periyakulam, Theni District, who passed away despite treatment",
+    summary: "Solatium and Financial Assistance from the Chief Minister’s Public Relief Fund to the family of a boy from Periyakulam, Theni District, who passed away despite treatment.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr130826_530.pdf"]
+  },
+  {
+    id: 20260813005,
+    dept: ["PWD"],
+    date: "August 13, 2026",
+    dateValue: "2026-08-13",
+    title: "Honble Minister for Public Works and Sports Development inaugurated the renovated synthetic athletic track at the Jawaharlal Nehru Indoor Stadium Sports Complex in Chennai",
+    summary: "The Minister for Public Works and Sports Development inaugurated the renovated synthetic athletic track at the Jawaharlal Nehru Indoor Stadium Sports Complex in Chennai.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr130826_pwsd.jpeg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr130826_528.pdf"]
+  },
 ];
