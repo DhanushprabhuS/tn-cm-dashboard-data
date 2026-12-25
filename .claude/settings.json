@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(python -m pip install -r c:\\\\PROJECT\\\\others\\\\data\\\\scraping\\\\requirements.txt --quiet)",
+      "PowerShell(python --version)",
+      "PowerShell(python \"C:\\\\Users\\\\DHANUS~1\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\c--PROJECT-others-data\\\\303ad349-ed39-4a80-95e7-76385e4c396e\\\\scratchpad\\\\check_state.py\")",
+      "PowerShell(python -c \"p=r'C:\\\\Users\\\\DHANUS~1\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\c--PROJECT-others-data\\\\303ad349-ed39-4a80-95e7-76385e4c396e\\\\scratchpad\\\\verify_state.py'; s=open\\(p,encoding='utf-8'\\).read\\(\\); s=s.replace\\('.replace\\(\\\\\" \\\\\", \\\\\" \\\\\"\\)', '.replace\\(\\\\\"�\\\\\".encode\\(\\).decode\\(\\), \\\\\" \\\\\"\\)'\\) if chr\\(160\\) not in s else s; open\\(p,'w',encoding='utf-8'\\).write\\(s\\); print\\('nbsp present:', chr\\(160\\) in s\\)\")",
+      "PowerShell(python -c \"s=open\\(r'C:\\\\Users\\\\DHANUS~1\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\c--PROJECT-others-data\\\\303ad349-ed39-4a80-95e7-76385e4c396e\\\\scratchpad\\\\verify_state.py',encoding='utf-8'\\).read\\(\\); import re; m=re.search\\(r'replace\\\\\\(\\(.+?\\)\\\\\\)', s\\); print\\(repr\\(m.group\\(1\\)\\)\\)\")",
+      "PowerShell(python \"C:\\\\Users\\\\DHANUS~1\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\c--PROJECT-others-data\\\\303ad349-ed39-4a80-95e7-76385e4c396e\\\\scratchpad\\\\verify_state.py\")"
+    ]
+  }
+}

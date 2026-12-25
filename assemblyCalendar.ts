@@ -19,13 +19,6 @@ export interface CalendarItem {
 
 export const assemblyCalendar: CalendarItem[] = [
   {
-    id: 20260701001,
-    icon: "📜",
-    date: "Expected: Q3 2026",
-    title: "Legislative Bills — First Session",
-    desc: "TVK manifesto bills expected: women's monthly aid scheme, crop loan waiver legislation, OPS (Old Pension Scheme) for govt employees, drug-free TN statutory framework.",
-  },
-  {
     id: 20260510005,
     icon: "📄",
     date: "Published: June 16, 2026",
@@ -35,16 +28,16 @@ export const assemblyCalendar: CalendarItem[] = [
   {
     id: 20260800001,
     icon: "🏥",
-    date: "Expected: 2026",
-    title: "Health Insurance Bill — ₹25L Coverage",
-    desc: "Legislative backing for the proposed ₹25 lakh family health insurance scheme. Will require Assembly approval and budget allocation.",
+    date: "Announced: Aug 19, 2026 · Rollout pending",
+    title: "₹25 Lakh Health Insurance — Rollout Pending",
+    desc: "CM Vijay announced under Rule 110 on August 19, 2026 that the CM's Comprehensive Health Insurance cover rises from ₹5 lakh to ₹25 lakh a year. Per the October 2026 insurer tender, the insurer covers up to ₹5 lakh and a state corpus fund pays the rest. Being implemented through the scheme — no separate bill introduced; rollout date not announced as of December 12, 2026.",
   },
   {
     id: 20260513002,
     icon: "⚖️",
-    date: "Watch: Madras HC Order",
+    date: "Watch: Supreme Court appeal",
     title: "Tiruppattur Constituency Case",
-    desc: "Madras HC restrained TVK MLA Seenivasa Sethupathi from participating in floor motions over a disputed postal vote. Case ongoing.",
+    desc: "The Supreme Court stayed the Madras HC restraint on TVK MLA Seenivasa Sethupathi on May 13, 2026. On September 28 the High Court rejected DMK's K.R. Periakaruppan's election petition, upholding the one-vote win (83,375 vs 83,374); on November 6 the Supreme Court admitted his appeal and ordered the election records preserved. Pending.",
     borderColor: "rgba(255,71,87,0.2)",
   },
   {
@@ -53,5 +46,19 @@ export const assemblyCalendar: CalendarItem[] = [
     date: "Closed: June 23, 2026",
     title: "First Session Closed — 13 Days, 13 Bills",
     desc: "The First Session of the 17th Tamil Nadu Legislative Assembly concluded on June 23, 2026 after 13 sitting days (May 11 – June 23). Key milestones: Trust Vote passed (Day 3), unanimous Mekedatu resolution (June 19), CM Vijay's maiden full floor speech (June 23). 13 bills introduced · 629 questions listed · 245 papers laid · 228 members participated.",
+  },
+  {
+    id: 20261119001,
+    icon: "🗳️",
+    date: "Due: by May 2027",
+    title: "Kolathur By-election",
+    desc: "Kolathur fell vacant when TVK MLA V.S. Babu — who defeated M.K. Stalin in May 2026 — died on November 19, 2026. A by-election must be held within six months of the vacancy.",
+  },
+  {
+    id: 20270101001,
+    icon: "🏛️",
+    date: "Expected: January 2027",
+    title: "Next Assembly Session — Governor's Address",
+    desc: "No sitting since the Budget Session was adjourned sine die on September 8, 2026. A January 2027 session opening with the Governor's address is expected to take up ratification of the 132nd Constitutional Amendment (delimitation); dates not yet notified. The House must be convened by March 2027.",
   },
 ];

@@ -613,5 +613,348 @@ export const newsFeed: FeedItem[] = [
     source: "Source: ANI / The Tribune / ThePrint",
     color: "#00C9A7",
     highlight: true
-  }
+  },
+  {
+    id: 20260817001,
+    date: "August 17, 2026",
+    dateValue: "2026-08-17",
+    text: "Day 100 of the government: CM Vijay enhances the cooperative crop-loan waiver under Rule 110 — loans up to ₹75,000 are now fully waived (₹953.06 crore additional cost), taking the total waiver to about ₹6,220 crore for ~13.34 lakh farmers. He also makes 'presenceless' online registration mandatory for first-sale documents of plots and flats, and releases the '100-Day Achievements' souvenir.",
+    source: "Source: CMO Press Release / The News Minute",
+    color: "#FFB800"
+  },
+  {
+    id: 20260819001,
+    date: "August 19, 2026",
+    dateValue: "2026-08-19",
+    text: "Rule 110 in the Assembly: CM's Comprehensive Health Insurance cover raised from ₹5 lakh to ₹25 lakh a year (a manifesto promise); ₹300 crore, 400-bed super-speciality hospital at Perambur; ₹673.44 crore CM's Cancer Care Mission; milk procurement price raised from ₹38 to ₹41 per litre for 3.16 lakh+ producers; vehicles and allowances for MLAs.",
+    source: "Source: CMO Press Release / DT Next",
+    color: "#1A73E8"
+  },
+  {
+    id: 20260820001,
+    date: "August 20, 2026",
+    dateValue: "2026-08-20",
+    text: "CM Vijay hosts the 31st Southern Zonal Council meeting at Mahabalipuram, chaired by Union Home Minister Amit Shah, with the Chief Ministers of Andhra Pradesh, Karnataka and Kerala, Telangana's Deputy CM and the Lt. Governors of Puducherry and Andaman & Nicobar.",
+    source: "Source: CMO Press Release",
+    color: "#FF6B00"
+  },
+  {
+    id: 20260824001,
+    date: "August 24, 2026",
+    dateValue: "2026-08-24",
+    text: "Rule 110: 'Annapoorani Super Six' — cost of 3 LPG cylinders a year reimbursed to women family heads' bank accounts, for ~1.30 crore families with annual income up to ₹2.5 lakh, from Pongal 2027 (~₹4,000 crore/yr; the manifesto pledged 6). Also 'Vettri Payanam': women's free bus travel extended to Express, LSS, Deluxe and mofussil government buses from October 2 (~₹6,000 crore/yr).",
+    source: "Source: CMO Press Release / DT Next",
+    color: "#FF6B00"
+  },
+  {
+    id: 20260824002,
+    date: "August 24, 2026",
+    dateValue: "2026-08-24",
+    text: "CM Vijay withdraws the Parandur greenfield airport project opposed by villagers of the 12 affected villages; alternative sites avoiding farmland and homes will be studied, and a new Terminal-5 (20 million passengers/yr) is planned at Chennai airport with AAI. Parandur protest committee members and farmers thank the CM the next day.",
+    source: "Source: CMO Press Release / DT Next",
+    color: "#00C9A7"
+  },
+  {
+    id: 20260831001,
+    date: "August 31, 2026",
+    dateValue: "2026-08-31",
+    text: "Rule 110: ₹33,066 crore Transmission Improvement Scheme (196 new substations, 15,000 km of lines); ₹20,800 crore, 1,600 MW supercritical thermal plant at Thoothukudi under PPP; ₹175 crore SIPCOT Semiconductor & Electronics Park at Mathuramangalam, Kancheepuram (~₹2,000 crore investment and ~5,000 jobs expected); ₹400 crore Coimbatore FinTech Hub.",
+    source: "Source: CMO Press Release",
+    color: "#1A73E8"
+  },
+  {
+    id: 20260902001,
+    date: "September 2, 2026",
+    dateValue: "2026-09-02",
+    text: "Rule 110: ₹4,800 crore drinking-water package including a 400 MLD desalination plant at Minjur and 24-hour supply in Avadi; cases against farmers and teachers over peaceful protests (May 2021 – April 2026) to be withdrawn; driving licences and vehicle RCs made digitally downloadable.",
+    source: "Source: CMO Press Release / Open Magazine",
+    color: "#1A73E8"
+  },
+  {
+    id: 20260903001,
+    date: "September 3, 2026",
+    dateValue: "2026-09-03",
+    text: "CM Vijay moves a Government Resolution urging the Union Government to recognise Tamil as the primary court language of the Madras High Court. Under Rule 110 he also announces a world-class 'Tamil Nadu Olympic City' in Chennai, a 'Motor Sports City', and a new Legislative Assembly–Secretariat complex.",
+    source: "Source: CMO Press Release",
+    color: "#1A73E8"
+  },
+  {
+    id: 20260908001,
+    date: "September 8, 2026",
+    dateValue: "2026-09-08",
+    text: "Budget Session adjourned sine die after 21 sittings (Aug 5 – Sep 8): 13 Bills taken up, including the Private Universities (Amendment) Bill passed on the final day despite objections from the CPI(M), CPI and PMK; CM Vijay made 17 Rule 110 statements. On the last day DMK MLAs were evicted by marshals after the Speaker refused to expunge the CM's remarks.",
+    source: "Source: Deccan Chronicle / PTI / NewsToday",
+    color: "#1A73E8"
+  },
+  {
+    id: 20260914001,
+    date: "September 14, 2026",
+    dateValue: "2026-09-14",
+    text: "CM Vijay's UK investment visit: in London, MoUs and an LoI worth over ₹15,300 crore and 10,000+ jobs are signed via Guidance Tamil Nadu — Samvardhana Motherson (~₹11,000 crore, ~7,000 jobs), Wilson Power Solutions (₹300 crore, Tiruvallur), Sigma Technology and EY GCCs, and a ₹3,000 crore LoI from a European auto-components maker. Ashok Leyland's Dheeraj Hinduja and Finolex's Prakash Chhabria also call on the CM.",
+    source: "Source: CMO Press Release / National Herald",
+    color: "#00C9A7",
+    highlight: true
+  },
+  {
+    id: 20260918001,
+    date: "September 18, 2026",
+    dateValue: "2026-09-18",
+    text: "Walgreens India signs an MoU in CM Vijay's presence for its first Global Capability Centre in India, at DLF Downtown Taramani on Chennai's OMR GCC corridor — 250 high-value jobs in year one, with expansion planned.",
+    source: "Source: CMO Press Release",
+    color: "#00C9A7",
+    highlight: true
+  },
+  {
+    id: 20260921001,
+    date: "September 21, 2026",
+    dateValue: "2026-09-21",
+    text: "Starbucks signs an MoU with Guidance Tamil Nadu in CM Vijay's presence to set up its first Global Capability Centre in India, in Chennai, employing 800 tech professionals.",
+    source: "Source: CMO Press Release",
+    color: "#00C9A7",
+    highlight: true
+  },
+  {
+    id: 20260922001,
+    date: "September 22, 2026",
+    dateValue: "2026-09-22",
+    text: "CM Vijay extends the Perunthalaivar Kamarajar Breakfast Scheme to classes 6–8 at Thiruvanmiyur — adding ~15.30 lakh students in 7,537 government and aided schools (₹217.63 crore this year); the scheme now covers ~34.64 lakh students of classes 1–8 in 44,984 schools.",
+    source: "Source: CMO Press Release",
+    color: "#FF6B00"
+  },
+  {
+    id: 20260928001,
+    date: "September 28, 2026",
+    dateValue: "2026-09-28",
+    text: "CM Vijay launches the Thaimaman Thanga Mothiram scheme at Government Rajaji Hospital, Madurai — a 1-gram gold ring for every baby born in a government hospital since June 22, 2026 (~1.07 lakh babies so far, ~4.41 lakh a year; ₹755.83 crore allocated).",
+    source: "Source: CMO Press Release",
+    color: "#FFB800"
+  },
+  {
+    id: 20260928002,
+    date: "September 28, 2026",
+    dateValue: "2026-09-28",
+    text: "Madras High Court rejects DMK's K.R. Periakaruppan's election petition and upholds TVK MLA Seenivasa Sethupathi's one-vote win in Tiruppattur (83,375 vs 83,374). The Supreme Court admits his appeal on November 6 and orders the election records preserved.",
+    source: "Source: The News Minute / LiveLaw",
+    color: "#1A73E8"
+  },
+  {
+    id: 20261002001,
+    date: "October 2, 2026",
+    dateValue: "2026-10-02",
+    text: "'Vettri Payanam' launched on Gandhi Jayanti — CM Vijay rides an MTC bus to kick off expanded free travel for women on about 12,690 government buses, including Express, Deluxe and mofussil services.",
+    source: "Source: DT Next",
+    color: "#FF6B00"
+  },
+  {
+    id: 20261009001,
+    date: "October 9, 2026",
+    dateValue: "2026-10-09",
+    text: "TVK wins both Assembly by-elections held on October 6, with the DMK second in each: P. Sathyabama in Dharapuram (margin 9,471) and K. Maragatham Kumaravel in Madurantakam. Both had resigned as AIADMK MLAs in May to join TVK; TVK's strength rises to 110. The new MLAs call on the CM on October 12.",
+    source: "Source: All India Radio / The News Minute",
+    color: "#1A73E8"
+  },
+  {
+    id: 20261011001,
+    date: "October 11, 2026",
+    dateValue: "2026-10-11",
+    text: "CM Vijay receives Prime Minister Narendra Modi at Chennai Airport and sees him off after his visit to Chennai.",
+    source: "Source: CMO Press Release",
+    color: "#FF6B00"
+  },
+  {
+    id: 20261012001,
+    date: "October 12, 2026",
+    dateValue: "2026-10-12",
+    text: "Rajendra Vishwanath Arlekar — holding Tamil Nadu as additional charge since March 2026 — is appointed full-time Governor of Tamil Nadu; he formally assumes charge at Lok Bhavan, Chennai on October 15 and meets CM Vijay the same day.",
+    source: "Source: DT Next / UNI",
+    color: "#64a8ff"
+  },
+  {
+    id: 20261013001,
+    date: "October 13, 2026",
+    dateValue: "2026-10-13",
+    text: "CM Vijay visits Vijayawada for talks with Andhra Pradesh CM N. Chandrababu Naidu on the Godavari–Cauvery link project and the release of additional Krishna water for Chennai. Separately, the Madras High Court upholds the Speaker's acceptance of six AIADMK MLAs' resignations and gives him two months to decide the related disqualification petitions.",
+    source: "Source: CMO Press Release / DT Next",
+    color: "#1A73E8"
+  },
+  {
+    id: 20261015001,
+    date: "October 15, 2026",
+    dateValue: "2026-10-15",
+    text: "Investment day in Chennai: CM Vijay holds bilateral talks with a Singapore delegation led by Deputy PM Gan Kim Yong, inaugurates CapitaLand Data Centre Chennai 01 at Ambattur, releases the Tamil Nadu Semiconductor Ecosystem Plan (state incentives on top of India Semiconductor Mission support), and meets JSW Group chairman Sajjan Jindal.",
+    source: "Source: CMO Press Release",
+    color: "#00C9A7",
+    highlight: true
+  },
+  {
+    id: 20261016001,
+    date: "October 16, 2026",
+    dateValue: "2026-10-16",
+    text: "In Coimbatore, CM Vijay inaugurates the ₹301.71 crore 'Periyar Arivulagam' mega library and science centre and 89 completed projects worth ₹408.25 crore, and distributes ₹34.72 crore of welfare assistance to 9,343 beneficiaries.",
+    source: "Source: CMO Press Release",
+    color: "#FF6B00"
+  },
+  {
+    id: 20261026001,
+    date: "October 26, 2026",
+    dateValue: "2026-10-26",
+    text: "Former DMK minister Anbil Mahesh is arrested by Chennai police after the Madras High Court denies him anticipatory bail, in a case over the alleged collection of more than ₹100 crore from private schools.",
+    source: "Source: The News Minute",
+    color: "#FF4757"
+  },
+  {
+    id: 20261027001,
+    date: "October 27, 2026",
+    dateValue: "2026-10-27",
+    text: "Bonus and ex gratia of up to 20% ordered for Category C and D employees of state PSUs for 2025-26 — ₹367.20 crore for 2,60,497 workers (₹8,400–₹16,800 each).",
+    source: "Source: CMO Press Release",
+    color: "#FFB800"
+  },
+  {
+    id: 20261031001,
+    date: "October 31, 2026",
+    dateValue: "2026-10-31",
+    text: "Dearness Allowance raised from 60% to 63% with effect from July 1, 2026 for ~16 lakh government employees, teachers and pensioners (₹1,858 crore a year). The government also orders withdrawal of 65 criminal cases against ~1,800 anti-NEET protesters.",
+    source: "Source: CMO Press Release",
+    color: "#FFB800"
+  },
+  {
+    id: 20261031002,
+    date: "October 31, 2026",
+    dateValue: "2026-10-31",
+    text: "After 17 prisoners escaped Theni District Jail on October 26 (all recaptured), the deputy jailor is suspended and a superintendent transferred; on November 2 the CM constitutes a high-level committee under former DGP J.K. Tripathy to review prison security statewide.",
+    source: "Source: CMO Press Release",
+    color: "#FF4757"
+  },
+  {
+    id: 20261101001,
+    date: "November 1, 2026",
+    dateValue: "2026-11-01",
+    text: "GOs issued for 26 new POCSO special courts (₹46.59 crore; 52 in total) and 4 new NDPS Act special courts under the Drug-Free Tamil Nadu drive.",
+    source: "Source: CMO Press Release",
+    color: "#FF6B00"
+  },
+  {
+    id: 20261107001,
+    date: "November 7, 2026",
+    dateValue: "2026-11-07",
+    text: "CM Vijay orders implementation of the ₹2,000 crore Vetri Laptop Scheme for first- and second-year students of government and aided colleges, polytechnics and ITIs, and writes to the PM opposing any Union inspection or clearance for Karnataka's Mekedatu dam.",
+    source: "Source: CMO Press Release",
+    color: "#FF6B00"
+  },
+  {
+    id: 20261109001,
+    date: "November 9, 2026",
+    dateValue: "2026-11-09",
+    text: "1,000 new air-conditioned electric buses ordered for Chennai MTC under the gross-cost-contract model, with ₹500 crore for depot infrastructure; ₹17.99 crore approved for vehicle tracking and panic buttons in state transport buses.",
+    source: "Source: CMO Press Release",
+    color: "#FF6B00"
+  },
+  {
+    id: 20261112001,
+    date: "November 12, 2026",
+    dateValue: "2026-11-12",
+    text: "CM Vijay approves 6,157 apartments in 9 TNUHDB project areas across Chennai at ₹1,401.75 crore, replacing dilapidated tenements and adding EWS housing.",
+    source: "Source: CMO Press Release",
+    color: "#FF6B00"
+  },
+  {
+    id: 20261116001,
+    date: "November 16, 2026",
+    dateValue: "2026-11-16",
+    text: "Following the CM's September 2 Rule 110 announcement, 600 cases filed between May 2021 and April 2026 over peaceful protests are withdrawn, discharging over 92,000 farmers and teachers.",
+    source: "Source: CMO Press Release",
+    color: "#00C9A7"
+  },
+  {
+    id: 20261117001,
+    date: "November 17, 2026",
+    dateValue: "2026-11-17",
+    text: "Guidelines issued for the ₹812 crore 'Annan Seer' scheme for brides: bride's family income up to ₹2.5 lakh a year and name on a PDS ration card; applications via e-Sevai centres from 60 days before the wedding.",
+    source: "Source: CMO Press Release",
+    color: "#FFB800"
+  },
+  {
+    id: 20261119001,
+    date: "November 19, 2026",
+    dateValue: "2026-11-19",
+    text: "Renault Group CEO François Provost and delegation call on CM Vijay at the Secretariat; the CM urges Renault to keep increasing its investment in Tamil Nadu.",
+    source: "Source: CMO Press Release",
+    color: "#00C9A7",
+    highlight: true
+  },
+  {
+    id: 20261119002,
+    date: "November 19, 2026",
+    dateValue: "2026-11-19",
+    text: "TVK MLA V.S. Babu of Kolathur — who defeated M.K. Stalin in May — passes away after illness; the Kolathur seat falls vacant.",
+    source: "Source: The News Minute",
+    color: "#FFB800"
+  },
+  {
+    id: 20261125001,
+    date: "November 25, 2026",
+    dateValue: "2026-11-25",
+    text: "Second Vetri Tamil Nadu investment conclave: 78 MoUs worth ₹58,214 crore projected to create 65,786 jobs, plus foundation stones for 15 projects (₹7,925 crore) and 6 projects opened. Government's 200-day total: ~₹1.73 lakh crore across 190 MoUs, 1,98,557 jobs projected (MoU commitments, not jobs created).",
+    source: "Source: CMO Press Release / DT Next",
+    color: "#00C9A7",
+    highlight: true
+  },
+  {
+    id: 20261126001,
+    date: "November 26, 2026",
+    dateValue: "2026-11-26",
+    text: "For the first time, 15 days' paternity leave for male Tamil Nadu government employees — GO issued.",
+    source: "Source: CMO Press Release",
+    color: "#FF6B00"
+  },
+  {
+    id: 20261127001,
+    date: "November 27, 2026",
+    dateValue: "2026-11-27",
+    text: "CM reviews a below-normal North East monsoon: rainfall 20% below normal, deficits in 22 districts, dam storage at 32.9%. Crop-loss enumeration (relief where loss exceeds 33%), minister teams to affected districts and a summer-2027 drinking-water plan ordered.",
+    source: "Source: CMO Press Release",
+    color: "#FF4757"
+  },
+  {
+    id: 20261128001,
+    date: "November 28, 2026",
+    dateValue: "2026-11-28",
+    text: "Thiruparankundram row: after the Supreme Court issued contempt notices to the Chief Secretary, DGP and HR&CE officials on November 27, the Karthigai Deepam is lit at the hill's Deepathoon pillar under CRPF security; the state had sought a review of the court's order.",
+    source: "Source: The Federal / Business Today",
+    color: "#FF4757"
+  },
+  {
+    id: 20261130001,
+    date: "November 30, 2026",
+    dateValue: "2026-11-30",
+    text: "Intuitive signs an MoU in CM Vijay's presence for its first India manufacturing facility at SIPCOT Medical Devices Park, Oragadam — over ₹820 crore over five years, initially making da Vinci 5 robotic surgical systems.",
+    source: "Source: CMO Press Release",
+    color: "#00C9A7",
+    highlight: true
+  },
+  {
+    id: 20261201001,
+    date: "December 1, 2026",
+    dateValue: "2026-12-01",
+    text: "CM Vijay launches the Chief Minister's Elderly Health Insurance Scheme at Tiruchirappalli — cashless treatment for ~38 lakh people aged 70+ with no income ceiling, covering 2,054 procedures at 2,168 hospitals. He also inaugurates 55 projects worth ₹224.65 crore in the city.",
+    source: "Source: CMO Press Release",
+    color: "#00C9A7"
+  },
+  {
+    id: 20261207001,
+    date: "December 7, 2026",
+    dateValue: "2026-12-07",
+    text: "CM Vijay issues appointment orders to 1,061 people across departments, including 341 surveyors, 142 teachers, 358 compassionate appointees and 15 sportspersons under the 3% sports quota.",
+    source: "Source: CMO Press Release",
+    color: "#FF6B00"
+  },
+  {
+    id: 20261208001,
+    date: "December 8, 2026",
+    dateValue: "2026-12-08",
+    text: "CM Vijay arrives in Norway as a special guest of the Norwegian Nobel Committee for the 2026 Nobel Peace Prize ceremony honouring Tamil Nadu-origin Navanethem Pillay; he visits the Norwegian Parliament (Storting) on December 9.",
+    source: "Source: CMO Press Release",
+    color: "#64a8ff"
+  },
 ];
