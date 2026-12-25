@@ -18,6 +18,7 @@ This is a data-only repository and does not include a traditional build or test 
   ```cmd
   python .\scraping\press_release_script.py
   ```
+- **Daily Press Release Sync** (automated): `.github/workflows/daily-scrape.yml` runs `scraping/daily_pipeline.py` at 7 PM IST. It re-checks today and the previous 3 days and writes new releases to both Firestore and `pressReleases.ts`. Run it by hand with `--dry-run`, `--date YYYY-MM-DD` or `--start/--end`. Backfills from a saved scrape use `python .\scraping\sync_press_releases.py --results <file>`.
 
 ## Data Conventions & Rules
 

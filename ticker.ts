@@ -82,4 +82,10 @@ export const tickerItems: TickerItem[] = [
   { id: 20261130001, tag: "INVESTMENT", tagIcon: "🤖", text: "Intuitive to make da Vinci 5 surgical robots at Oragadam — ₹820 cr, first India plant" },
   { id: 20261201001, tag: "HEALTH",    tagIcon: "👴", text: "CM Elderly Health Insurance launched — cashless care for ~38 lakh people aged 70+" },
   { id: 20261208001, tag: "GLOBAL",    tagIcon: "🕊️", text: "CM Vijay in Oslo as special guest at Nobel Peace Prize ceremony for Navi Pillay" },
+  { id: 20261212002, tag: "ASSEMBLY",  tagIcon: "🏛️", text: "Speaker rejects AIADMK plea to disqualify 4 ex-AIADMK MLAs who joined TVK" },
+  { id: 20261215001, tag: "COURT",     tagIcon: "⚖️", text: "Thiruparankundram contempt: SC orders Chief Secretary & DGP to appear in person on Jan 11" },
+  { id: 20261219001, tag: "METRO",     tagIcon: "🚇", text: "Chennai Metro Phase II: TBM 'Peacock' breaks through at Boat Club — 31st tunnel breakthrough" },
+  { id: 20261221001, tag: "CAUVERY",   tagIcon: "💧", text: "Mekedatu: CM asks PM to cancel wildlife-board clearance for Karnataka survey; all-party meet Dec 28" },
+  { id: 20261223001, tag: "DROUGHT",   tagIcon: "🌾", text: "24 districts declared drought-affected — ₹1,000 cr first-phase relief released" },
+  { id: 20261224001, tag: "INVESTMENT", tagIcon: "🏭", text: "Cabinet clears 17 industrial projects worth ₹97,060 cr, 40,335 jobs" },
 ];

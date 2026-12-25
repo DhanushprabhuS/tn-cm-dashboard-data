@@ -362,4 +362,14 @@ export const schemes: Scheme[] = [
   dateValue: "2026-12-01",
   color: "#00C9A7"
 },
+{
+  id: 20261212001,
+  tag: "ORDER · DEC 12",
+  name: "🏠 Vetri Veedu — ₹5 Lakh Rural Housing",
+  status: "ACTIVE", statusClass: "",
+  desc: "Unit cost under the Vetri Veedu housing scheme raised to ₹5 lakh per house on the Chief Minister's orders, with a target of 70,000 houses at ₹3,500 crore in 2026-27. A GO amending the scheme rules allows eligible families left out of earlier surveys to be included. Complaints of bribery can be lodged at police stations or Collectorates. House-construction work orders were handed out in the Nilgiris on December 18, 2026.",
+  date: "Order: December 12, 2026 · Rural Development Department",
+  dateValue: "2026-12-12",
+  color: "#FF6B00"
+},
 ];

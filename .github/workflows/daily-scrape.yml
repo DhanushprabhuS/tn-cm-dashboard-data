@@ -1,20 +1,40 @@
 name: Daily TN Press Release Scrape
 
+# Scrapes tn.gov.in press releases and syncs them to Firestore `pressReleases` and
+# pressReleases.ts (committed back to the repo). Each run re-checks the previous 3 days,
+# so a missed or failed run is caught up by the next one. The daily commit also keeps
+# the repo active, so GitHub does not auto-disable this schedule after 60 idle days.
+
 on:
   schedule:
-    # 6:00 PM IST = 12:30 PM UTC — catches all press releases published during the day
-    - cron: "30 12 * * *"
+    # 7:00 PM IST (13:30 UTC), after the day's releases are posted.
+    - cron: "30 13 * * *"
   workflow_dispatch:
-    # Also allows manual trigger from GitHub Actions tab
     inputs:
-      date:
-        description: "Date to scrape (YYYY-MM-DD). Leave blank for today."
+      start:
+        description: "Start date YYYY-MM-DD (blank = 3 days before end)"
         required: false
         default: ""
+      end:
+        description: "End date YYYY-MM-DD (blank = today, IST)"
+        required: false
+        default: ""
+      dry_run:
+        description: "Preview only, write nothing"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-scrape
+  cancel-in-progress: false
 
 jobs:
-  scrape-and-upload:
+  scrape-and-sync:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
 
     steps:
       - name: Checkout repo
@@ -30,12 +50,34 @@ jobs:
       - name: Install dependencies
         run: pip install -r scraping/requirements.txt
 
-      - name: Run pipeline
+      - name: Scrape tn.gov.in and sync Firestore + pressReleases.ts
         env:
           FIREBASE_SA_KEY: ${{ secrets.FIREBASE_SA_KEY }}
+          START: ${{ inputs.start }}
+          END: ${{ inputs.end }}
+          DRY_RUN: ${{ inputs.dry_run }}
         run: |
-          if [ -n "${{ github.event.inputs.date }}" ]; then
-            python scraping/daily_pipeline.py --date "${{ github.event.inputs.date }}"
-          else
-            python scraping/daily_pipeline.py
+          args=()
+          if [ -n "$START" ]; then args+=(--start "$START"); fi
+          if [ -n "$END" ]; then args+=(--end "$END"); fi
+          if [ "$DRY_RUN" = "true" ]; then args+=(--dry-run); fi
+          python scraping/daily_pipeline.py "${args[@]}"
+
+      # Runs even if the scrape step partly failed: whatever reached Firestore must also
+      # land in pressReleases.ts so the two stay in step.
+      - name: Commit pressReleases.ts
+        if: ${{ !cancelled() }}
+        run: |
+          if git diff --quiet -- pressReleases.ts; then
+            echo "pressReleases.ts unchanged."
+            exit 0
           fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add pressReleases.ts
+          git commit -m "data: daily press releases sync $(TZ=Asia/Kolkata date +%Y-%m-%d)"
+          for attempt in 1 2 3; do
+            git pull --rebase && git push && exit 0
+            sleep 10
+          done
+          exit 1

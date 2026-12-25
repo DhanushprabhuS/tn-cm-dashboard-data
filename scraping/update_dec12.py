@@ -184,7 +184,11 @@ MANIFESTO_UPDATE = {
 # entries were labelled Day 16 / 17; they are corrected to Day 17 / 18 below (ids unchanged).
 # ══════════════════════════════════════════════════════════════════════════════
 def _sitting(dv, day, title, highlights):
+    """highlights are HTML (&apos;/&amp; entities); titles are plain text like the
+    hand-written entries ("Speaker & Deputy Speaker Election"), so unescape them."""
+    import html
     from datetime import datetime
+    title = html.unescape(title)
     d = datetime.strptime(dv, "%Y-%m-%d")
     return dict(id=int(d.strftime("%Y%m%d") + "001"), date=f"{d.strftime('%B')} {d.day}, {d.year}",
                 dateValue=dv, dayNum=d.day, month=f"{d.strftime('%B')} {d.year}",

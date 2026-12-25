@@ -15303,4 +15303,896 @@ export const pressReleases: PressRelease[] = [
     imageUrls: [],
     pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr111226_1213.pdf"]
   },
+  {
+    id: 20261212001,
+    dept: ["Water Resources Dept"],
+    date: "December 12, 2026",
+    dateValue: "2026-12-12",
+    title: "Regarding the Vetri Veedu scheme, the  Hon’ble Minister for Rural Development and Water Resources has stated",
+    summary: "Rural Development and Water Resources Minister N. Anand said the Vetri Veedu housing unit cost has been raised to ₹5 lakh per house on the Chief Minister's orders, with a target of 70,000 houses at ₹3,500 crore this financial year. A G.O. amending scheme rules now lets eligible families missed in earlier surveys be included; bribery complaints can go to police stations or Collector offices.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr121226_1223.pdf"]
+  },
+  {
+    id: 20261213001,
+    dept: ["Govt of TN"],
+    date: "December 13, 2026",
+    dateValue: "2026-12-13",
+    title: "Special sports events for transgender persons Plan to conduct regional and state-level competitions at a cost of Rs. 2.50 crore",
+    summary: "Special sports events for transgender persons Plan to conduct regional and state-level competitions at a cost of Rs. 2.50 crore.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr131226_1224.pdf"]
+  },
+  {
+    id: 20261214001,
+    dept: ["CMO"],
+    date: "December 14, 2026",
+    dateValue: "2026-12-14",
+    title: "As per the directive of the Hon’ble  Chief Minister of Tamil Nadu, the Hon’ble Minister for Public Works and Sports Development inaugurated the operation of 5 additional buses in the Villivakkam Assembly constituency today.",
+    summary: "As per the directive of the Chief Minister of Tamil Nadu, the Minister for Public Works and Sports Development inaugurated the operation of 5 additional buses in the Villivakkam Assembly constituency today.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr141226_5.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr141226_6.jpeg"],
+    pdfUrls: []
+  },
+  {
+    id: 20261214002,
+    dept: ["CMO"],
+    date: "December 14, 2026",
+    dateValue: "2026-12-14",
+    title: "The Hon’ble Minister for Forests, met the Hon’ble Chief Minister of Tamil Nadu at the Secretariat today. They briefed him on the safe capture of the tiger that had escaped from the Arignar Anna Zoological Park in Vandalur.",
+    summary: "The Minister for Forests, met the Chief Minister of Tamil Nadu at the Secretariat today. They briefed him on the safe capture of the tiger that had escaped from the Arignar Anna Zoological Park in Vandalur.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr141226_2.jpeg"],
+    pdfUrls: []
+  },
+  {
+    id: 20261214003,
+    dept: ["CMO"],
+    date: "December 14, 2026",
+    dateValue: "2026-12-14",
+    title: "Mr. Suresh Kumar Sikkala, IOFS, Director of the Kalakshetra Foundation, along with his wife Mrs. Priya and Theatre Manager Mrs. Anita Suresh, met with the Hon’ble Chief Minister of Tamil Nadu at the Secretariat today.",
+    summary: "Mr. Suresh Kumar Sikkala, IOFS, Director of the Kalakshetra Foundation, along with his wife Mrs. Priya and Theatre Manager Mrs. Anita Suresh, met with the Chief Minister of Tamil Nadu at the Secretariat today.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr141226_1.jpeg"],
+    pdfUrls: []
+  },
+  {
+    id: 20261214004,
+    dept: ["Food and Civil Supplies Dept"],
+    date: "December 14, 2026",
+    dateValue: "2026-12-14",
+    title: "The Hon’ble Minister for Food and Civil Supplies launched an inspection app for monitoring officers, aimed at improving the functioning of the Public Distribution System.",
+    summary: "The Minister for Food and Civil Supplies launched an inspection app for monitoring officers, aimed at improving the functioning of the Public Distribution System.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr141226_3.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr141226_4.jpeg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr141226_1227.pdf"]
+  },
+  {
+    id: 20261214005,
+    dept: ["CMO"],
+    date: "December 14, 2026",
+    dateValue: "2026-12-14",
+    title: "In accordance with the directive of the Hon’ble Chief Minister of Tamil Nadu, the Government has ordered the release of water from the Bhavanisagar Dam in Erode District.",
+    summary: "In accordance with the directive of the Chief Minister of Tamil Nadu, the Government has ordered the release of water from the Bhavanisagar Dam in Erode District.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr141226_1226.pdf"]
+  },
+  {
+    id: 20261214006,
+    dept: ["Govt of TN"],
+    date: "December 14, 2026",
+    dateValue: "2026-12-14",
+    title: "Union Budget 2027-28 Pre-Budget Consultation Meeting with Finance Ministers of States and Union Territories.",
+    summary: "Union Budget 2027-28 Pre-Budget Consultation Meeting with Finance Ministers of States and Union Territories.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr141226_1225.pdf"]
+  },
+  {
+    id: 20261215001,
+    dept: ["Govt of TN"],
+    date: "December 15, 2026",
+    dateValue: "2026-12-15",
+    title: "A review meeting of the Government Assurances Committee of the Tamil Nadu Legislative Assembly was held today, chaired by the Committee’s Chairperson, at the Legislators’ Residential Complex in the Omandurar Government Estate, Chennai.",
+    summary: "A review meeting of the Government Assurances Committee of the Tamil Nadu Legislative Assembly was held today, chaired by the Committee’s Chairperson, at the Legislators’ Residential Complex in the Omandurar Government Estate, Chennai.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr151226_18.jpeg"],
+    pdfUrls: []
+  },
+  {
+    id: 20261215002,
+    dept: ["Health Dept"],
+    date: "December 15, 2026",
+    dateValue: "2026-12-15",
+    title: "A coordination meeting with officials from various departments was held today at the Secretariat in Chennai, chaired by the Hon’ble Minister for Rural Development and Water Resources, and in the presence of the Hon’ble Minister for Medical, Medical Education, and Public Health, to address the prevention of the spread of dengue and other infectious diseases, and to intensify disease prevention and control measures.",
+    summary: "A coordination meeting with officials from various departments was held today at the Secretariat in Chennai, chaired by the Minister for Rural Development and Water Resources, and in the presence of the Minister for Medical, Medical Education, and Public Health, to address the prevention of the spread of dengue and other infectious diseases, and to intensify disease prevention and control measures.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr151226_17.jpeg"],
+    pdfUrls: []
+  },
+  {
+    id: 20261215003,
+    dept: ["CMO"],
+    date: "December 15, 2026",
+    dateValue: "2026-12-15",
+    title: "The Hon’ble Chief Minister of Tamil Nadu inaugurated the 100th annual conference and music concert of the Music Academy in Chennai today.",
+    summary: "On December 15, 2026, Chief Minister C. Joseph Vijay inaugurated the 100th annual conference and concerts of the Music Academy, Chennai, and presented The Hindu group's shield and cheque to veena artist Dr. Jayanthi Kumaresh, recommended for the Sangita Kalanidhi M.S. Subbulakshmi award. Academy president N. Murali and past awardees T.M. Krishna and R.K. Shriramkumar attended.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr151226_13.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr151226_14.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr151226_15.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr151226_16.jpeg"],
+    pdfUrls: []
+  },
+  {
+    id: 20261215004,
+    dept: ["CMO"],
+    date: "December 15, 2026",
+    dateValue: "2026-12-15",
+    title: "A consultative meeting regarding the redevelopment of old bus stands through a public-private partnership (PPP) model—organized by the Municipal Administration and Water Supply Department—was held today at the Secretariat, under the leadership of the Hon’ble Chief Minister of Tamil Nadu.",
+    summary: "A consultative meeting regarding the redevelopment of old bus stands through a public-private partnership (PPP) model—organized by the Municipal Administration and Water Supply Department—was held today at the Secretariat, under the leadership of the Chief Minister of Tamil Nadu.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr151226_12.jpeg"],
+    pdfUrls: []
+  },
+  {
+    id: 20261215005,
+    dept: ["CMO"],
+    date: "December 15, 2026",
+    dateValue: "2026-12-15",
+    title: "In accordance with the directive of the Hon’ble Chief Minister of Tamil Nadu, the Government of Tamil Nadu has ordered the release of water from the Ramanadhi Reservoir, located in Tenkasi Taluk, Tenkasi District.",
+    summary: "In accordance with the directive of the Chief Minister of Tamil Nadu, the Government of Tamil Nadu has ordered the release of water from the Ramanadhi Reservoir, located in Tenkasi Taluk, Tenkasi District.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr151226_1235.pdf"]
+  },
+  {
+    id: 20261215006,
+    dept: ["CMO"],
+    date: "December 15, 2026",
+    dateValue: "2026-12-15",
+    title: "In accordance with the directive of the Hon’ble Chief Minister of Tamil Nadu, the Government of Tamil Nadu has ordered the release of water from the Kadana Reservoir, located in Dharmapuram Madam and Sivasailam villages of Tenkasi Taluk, Tenkasi District.",
+    summary: "In accordance with the directive of the Chief Minister of Tamil Nadu, the Government of Tamil Nadu has ordered the release of water from the Kadana Reservoir, located in Dharmapuram Madam and Sivasailam villages of Tenkasi Taluk, Tenkasi District.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr151226_1234.pdf"]
+  },
+  {
+    id: 20261215007,
+    dept: ["CMO"],
+    date: "December 15, 2026",
+    dateValue: "2026-12-15",
+    title: "In accordance with the instructions of the Hon’ble Chief Minister of Tamil Nadu, the Government of Tamil Nadu has ordered the release of water from the Vaigai Dam.",
+    summary: "In accordance with the instructions of the Chief Minister of Tamil Nadu, the Government of Tamil Nadu has ordered the release of water from the Vaigai Dam.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr151226_1233.pdf"]
+  },
+  {
+    id: 20261215008,
+    dept: ["Govt of TN"],
+    date: "December 15, 2026",
+    dateValue: "2026-12-15",
+    title: "Applications are invited for the receipt of financial assistance for elderly Tamil scholars for the year 2026–2027.",
+    summary: "Applications are invited for the receipt of financial assistance for elderly Tamil scholars for the year 2026–2027.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr151226_1232.pdf"]
+  },
+  {
+    id: 20261215009,
+    dept: ["School Education Dept"],
+    date: "December 15, 2026",
+    dateValue: "2026-12-15",
+    title: "Applications are invited for educational stipends from students belonging to the Adi Dravidar, Scheduled Tribe, and Adi Dravidar-converted-to-Christianity communities who are pursuing full-time doctoral (Ph.D.) programs for the 2026-2027 academic year.",
+    summary: "Applications are invited for educational stipends from students belonging to the Adi Dravidar, Scheduled Tribe, and Adi Dravidar-converted-to-Christianity communities who are pursuing full-time doctoral (Ph.D.) programs for the 2026-2027 academic year.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr151226_1231.pdf"]
+  },
+  {
+    id: 20261215010,
+    dept: ["PWD"],
+    date: "December 15, 2026",
+    dateValue: "2026-12-15",
+    title: "For the first time in Tamil Nadu, the Hon’ble Minister for Public Works and Sports Development launched a registration website for sports competitions dedicated to transgender women and transgender men.",
+    summary: "For the first time in Tamil Nadu, the Minister for Public Works and Sports Development launched a registration website for sports competitions dedicated to transgender women and transgender men.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr151226_11.jpeg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr151226_1230.pdf"]
+  },
+  {
+    id: 20261215011,
+    dept: ["Govt of TN"],
+    date: "December 15, 2026",
+    dateValue: "2026-12-15",
+    title: "Are you interested in starting a business in scuba diving, surfing, kayaking, snorkelling activities! Join the one-day entrepreneurship programme conducted by the Entrepreneurship Development and Innovation Institute, Tamil Nadu (EDII-TN).-Tamil version",
+    summary: "Are you interested in starting a business in scuba diving, surfing, kayaking, snorkelling activities! Join the one-day entrepreneurship programme conducted by the Entrepreneurship Development and Innovation Institute, Tamil Nadu (EDII-TN).-Tamil version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr151226_t_1229.pdf"]
+  },
+  {
+    id: 20261215012,
+    dept: ["Govt of TN"],
+    date: "December 15, 2026",
+    dateValue: "2026-12-15",
+    title: "Are you interested in starting a business in scuba diving, surfing, kayaking, snorkelling activities! Join the one-day entrepreneurship programme conducted by the Entrepreneurship Development and Innovation Institute, Tamil Nadu (EDII-TN).-English version",
+    summary: "Are you interested in starting a business in scuba diving, surfing, kayaking, snorkelling activities! Join the one-day entrepreneurship programme conducted by the Entrepreneurship Development and Innovation Institute, Tamil Nadu (EDII-TN).-English version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr151226_e_1229.pdf"]
+  },
+  {
+    id: 20261215013,
+    dept: ["CMO"],
+    date: "December 15, 2026",
+    dateValue: "2026-12-15",
+    title: "Special medical camp for full-body health check-ups for Secretariat staff and media personnel – visited by the Hon’ble Chief Minister of Tamil Nadu.",
+    summary: "Special medical camp for full-body health check-ups for Secretariat staff and media personnel – visited by the Chief Minister of Tamil Nadu.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr151226_1.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr151226_2.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr151226_3.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr151226_4.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr151226_5.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr151226_6.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr151226_7.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr151226_8.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr151226_9.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr151226_10.jpeg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr151226_1228.pdf"]
+  },
+  {
+    id: 20261216001,
+    dept: ["CMO"],
+    date: "December 16, 2026",
+    dateValue: "2026-12-16",
+    title: "The Hon’ble President of India, who arrived in Tamil Nadu to participate in various events, was welcomed today at the Chennai Airport by the Hon’ble Chief Minister of Tamil Nadu, who presented him with a shawl and a basket of flowers. The Hon’ble Governor of Tamil Nadu was also present.",
+    summary: "On December 16, 2026, Chief Minister C. Joseph Vijay received President Droupadi Murmu at Chennai Airport with a ponnadai (ceremonial shawl) and a flower basket as she arrived in Tamil Nadu for various events. Governor Rajendra Vishwanath Arlekar was present.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr161226_7.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr161226_8.jpeg"],
+    pdfUrls: []
+  },
+  {
+    id: 20261216002,
+    dept: ["Govt of TN"],
+    date: "December 16, 2026",
+    dateValue: "2026-12-16",
+    title: "The Hon’ble Minister for Social Justice, at the Secretariat today, handed over appointment orders to the legal heirs of individuals in Chennai district who had been victims of atrocities.",
+    summary: "The Minister for Social Justice, at the Secretariat today, handed over appointment orders to the legal heirs of individuals in Chennai district who had been victims of atrocities.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr161226_4.jpeg"],
+    pdfUrls: []
+  },
+  {
+    id: 20261216003,
+    dept: ["Govt of TN"],
+    date: "December 16, 2026",
+    dateValue: "2026-12-16",
+    title: "Hon’ble Minister for Commercial Taxes and Registration handed over appointment orders to 11 individuals in the Registration Department, on compassionate grounds.",
+    summary: "The Minister for Commercial Taxes and Registration handed over appointment orders to 11 individuals in the Registration Department, on compassionate grounds.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr161226_3.jpeg"],
+    pdfUrls: []
+  },
+  {
+    id: 20261216004,
+    dept: ["CMO"],
+    date: "December 16, 2026",
+    dateValue: "2026-12-16",
+    title: "Hon’ble Chief Minister of Tamil Nadu Reviews his Dashboard Which Consisting Datas of Various Departments at Secretariat.",
+    summary: "On December 16, 2026, the Chief Minister reviewed data from various government departments on the Chief Minister's Dashboard at the Secretariat and gave directions to improve it and the system for monitoring the performance of departments and schemes. Finance Additional Chief Secretary M.A. Siddique and TN e-Governance Agency advisor P.W.C. Davidar (IAS, retd.) attended.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr161226_2.jpeg"],
+    pdfUrls: []
+  },
+  {
+    id: 20261216005,
+    dept: ["Food and Civil Supplies Dept"],
+    date: "December 16, 2026",
+    dateValue: "2026-12-16",
+    title: "The Hon’ble Minister for Micro, Small and Medium Enterprises (MSME) conducted a review with officials regarding the operations of the MSME Facilitation Centre (FaMe TN) and the Tamil Nadu Food Processing and Agri-Export Promotion Corporation (TNAPEx).",
+    summary: "The Minister for Micro, Small and Medium Enterprises (MSME) conducted a review with officials regarding the operations of the MSME Facilitation Centre (FaMe TN) and the Tamil Nadu Food Processing and Agri-Export Promotion Corporation (TNAPEx).",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr161226_5.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr161226_6.jpeg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/PR161226_1239.pdf"]
+  },
+  {
+    id: 20261216006,
+    dept: ["Food and Civil Supplies Dept"],
+    date: "December 16, 2026",
+    dateValue: "2026-12-16",
+    title: "Tamil Nadu Steps are being taken to integrate the Tamil Nadu Civil Supplies Corporation’s (TNCSC) paddy and finger millet (ragi) procurement portal with the Farmers’ Registry, which is maintained by the Department of Agriculture and Farmers’ Welfare.",
+    summary: "Tamil Nadu Steps are being taken to integrate the Tamil Nadu Civil Supplies Corporation’s (TNCSC) paddy and finger millet (ragi) procurement portal with the Farmers’ Registry, which is maintained by the Department of Agriculture and Farmers’ Welfare.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/PR161226_1238.pdf"]
+  },
+  {
+    id: 20261216007,
+    dept: ["CMO"],
+    date: "December 16, 2026",
+    dateValue: "2026-12-16",
+    title: "The Hon’ble Chief Minister of Tamil Nadu inaugurated an additional 30 services under the ’SimpleGov’ (Simplified Governance) initiative—implemented by the Human Resources Management Department—aimed at making Government of Tamil Nadu services simpler, faster, and more easily accessible to the public.",
+    summary: "On December 16, 2026, the Chief Minister launched 30 more simplified services under the Human Resources Management Department's SimpleGov initiative: 12 SIPCOT NOCs (Industries), 6 Legal Metrology Act licences (Labour), 3 fertiliser licences (Agriculture), 4 clinical/mental-health establishment registrations (Health), 2 disability-welfare services, and 3 pension schemes for destitute widows, deserted women and unmarried women (Revenue). Video guides are on YouTube 'TN SimpleGov'.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr161226_1.jpeg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/PR161226_1237.pdf"]
+  },
+  {
+    id: 20261216008,
+    dept: ["Govt of TN"],
+    date: "December 16, 2026",
+    dateValue: "2026-12-16",
+    title: "A high-level committee, comprising Hon’ble Ministers and senior government officials, is conducting a field inspection in the Cauvery Delta and the southern districts—regions affected by a deficit in rainfall—to assess the condition of agricultural crops, hear the grievances of farmers, and determine the necessary relief and precautionary measures to be undertaken.",
+    summary: "After a Chief Minister-chaired review of below-normal northeast monsoon rainfall, a high-level committee of ministers (Water Resources, Public Works, Revenue, Cooperation, Agriculture and district in-charge ministers) and senior officials was ordered to inspect crops: December 19–20 in Tiruchirappalli, Thanjavur, Tiruvarur, Nagapattinam, Mayiladuthurai and Cuddalore; December 28–30 in Pudukkottai, Sivaganga, Madurai, Ramanathapuram, Virudhunagar and Tirunelveli, then recommend relief measures.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/PR161226_1236.pdf"]
+  },
+  {
+    id: 20261217001,
+    dept: ["Water Resources Dept"],
+    date: "December 17, 2026",
+    dateValue: "2026-12-17",
+    title: "To meet the growing demand for fruits, vegetables, flowers, hill crops, and medicinal plants, the Department of Horticulture and Hill Crops continues to implement various welfare schemes—such as providing quality planting materials, promoting micro-irrigation systems, advancing organic farming, and establishing post-harvest management facilities.",
+    summary: "To meet the growing demand for fruits, vegetables, flowers, hill crops, and medicinal plants, the Department of Horticulture and Hill Crops continues to implement various welfare schemes—such as providing quality planting materials, promoting micro-irrigation systems, advancing organic farming, and establishing post-harvest management facilities.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr171226_1248.pdf"]
+  },
+  {
+    id: 20261217002,
+    dept: ["CMO"],
+    date: "December 17, 2026",
+    dateValue: "2026-12-17",
+    title: "Today, at the Kalaivanar Arangam in Chennai, the Hon’ble Chief Minister of Tamil Nadu inaugurated a special photographic exhibition held as part of the centenary celebrations of ‘Nallinakka Nayagar’ Sirajul Millath A.K.A. Abdus Samad—an event organized by the Government of Tamil Nadu. On this occasion, the Chief Minister also released a commemorative centenary souvenir dedicated to Sirajul Millath A.K.A. Abdus Samad, produced by ‘Tamil Arasu’ under the Department of Information and Public Relations.",
+    summary: "Today, at the Kalaivanar Arangam in Chennai, the Chief Minister of Tamil Nadu inaugurated a special photographic exhibition held as part of the centenary celebrations of ‘Nallinakka Nayagar’ Sirajul Millath A.K.A. Abdus Samad—an event organized by the Government of Tamil Nadu. On this occasion, the Chief Minister also released a commemorative centenary souvenir dedicated to Sirajul Millath A.K.A. Abdus Samad, produced by ‘Tamil Arasu’ under the Department of Information and Public Relations.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr171226_14.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr171226_15.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr171226_16.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr171226_17.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr171226_18.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr171226_19.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr171226_20.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr171226_21.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr171226_22.jpeg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr171226_1247.pdf"]
+  },
+  {
+    id: 20261217003,
+    dept: ["CMO"],
+    date: "December 17, 2026",
+    dateValue: "2026-12-17",
+    title: "The Hon’ble Chief Minister of Tamil Nadu has ordered the establishment of two additional homes for individuals with spinal cord injuries, to be operated by voluntary organizations with government financial support, at an allocated cost of Rs. 0.49 crore.",
+    summary: "The Chief Minister ordered two more government-aided homes for persons with spinal cord injuries, run by NGOs registered under the RPwD Act 2016, at ₹0.49 crore in Salem and Theni districts, housing 25 residents each (50 total) with shelter, food, medical care and rehabilitation training. Three such homes already operate; the homes were announced in the 2026–27 Differently Abled Welfare demand.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr171226_1246.pdf"]
+  },
+  {
+    id: 20261217004,
+    dept: ["Forests Dept"],
+    date: "December 17, 2026",
+    dateValue: "2026-12-17",
+    title: "All packaged drinking water manufacturing industries operating in Tamil Nadu are hereby advised to obtain the necessary consent from TNPCB so as to ensure compliance with the applicable environmental norms.-English Version",
+    summary: "All packaged drinking water manufacturing industries operating in Tamil Nadu are hereby advised to obtain the necessary consent from TNPCB so as to ensure compliance with the applicable environmental norms.-English Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr171226_e_1245.pdf"]
+  },
+  {
+    id: 20261217005,
+    dept: ["Forests Dept"],
+    date: "December 17, 2026",
+    dateValue: "2026-12-17",
+    title: "All packaged drinking water manufacturing industries operating in Tamil Nadu are hereby advised to obtain the necessary consent from TNPCB so as to ensure compliance with the applicable environmental norms.-Tamil Version",
+    summary: "All packaged drinking water manufacturing industries operating in Tamil Nadu are hereby advised to obtain the necessary consent from TNPCB so as to ensure compliance with the applicable environmental norms.-Tamil Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr171226_t_1245.pdf"]
+  },
+  {
+    id: 20261217006,
+    dept: ["CMO"],
+    date: "December 17, 2026",
+    dateValue: "2026-12-17",
+    title: "The Hon’ble Chief Minister of Tamil Nadu has ordered the establishment of 6 additional early-intervention training centers—catered to children with intellectual disabilities, children with developmental, cognitive impairments, and children with hearing impairments—to be operated through voluntary organizations, with an allocated budget of Rs. 0.97 crore.",
+    summary: "The Chief Minister ordered six more NGO-run early-intervention centres at ₹0.97 crore for children aged 0–6: three for intellectual disabilities (Vellore, Tiruvallur, Dharmapuri), two for autism (Chengalpattu, Tirupattur) and one for hearing impairment (Ranipet), adding to 95 existing centres. They will provide early screening, therapy and parent training; announced in the 2026–27 departmental demand.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr171226_1244.pdf"]
+  },
+  {
+    id: 20261217007,
+    dept: ["Water Resources Dept"],
+    date: "December 17, 2026",
+    dateValue: "2026-12-17",
+    title: "The Hon’ble Minister for Rural Development and Water Resources participated in and addressed a review meeting—chaired by the Hon’ble Union Minister for Jal Shakti—regarding the progress of actions taken on the decisions reached during a seminar concerning the water resources sector.",
+    summary: "The Minister for Rural Development and Water Resources participated in and addressed a review meeting—chaired by the Union Minister for Jal Shakti—regarding the progress of actions taken on the decisions reached during a seminar concerning the water resources sector.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr171226_13.jpeg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr171226_1243.pdf"]
+  },
+  {
+    id: 20261217008,
+    dept: ["Govt of TN"],
+    date: "December 17, 2026",
+    dateValue: "2026-12-17",
+    title: "Appointment of the Chairperson for the Fee Fixation Committee for Private Schools.",
+    summary: "Appointment of the Chairperson for the Fee Fixation Committee for Private Schools.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr171226_1242.pdf"]
+  },
+  {
+    id: 20261217009,
+    dept: ["CMO"],
+    date: "December 17, 2026",
+    dateValue: "2026-12-17",
+    title: "Letter from the Hon’ble Chief Minister of Tamil Nadu to the Hon’ble Union Minister for Road Transport and Highways regarding the expeditious restoration of the Mettupalayam–Coonoor mountain road (NH-181)",
+    summary: "Letter from the Chief Minister of Tamil Nadu to the Union Minister for Road Transport and Highways regarding the expeditious restoration of the Mettupalayam–Coonoor mountain road (NH-181).",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr171226_1241.pdf"]
+  },
+  {
+    id: 20261217010,
+    dept: ["CMO"],
+    date: "December 17, 2026",
+    dateValue: "2026-12-17",
+    title: "The Hon’ble Chief Minister of Tamil Nadu handed over four-wheeled vehicles, provided by the government for use within their respective constituencies, to those Members of the Legislative Assembly who had expressed a desire to receive them.",
+    summary: "On December 17, 2026, at a Secretariat event chaired by Speaker J.C.D. Prabhakar, the Chief Minister handed over keys of government four-wheelers to 75 MLAs, out of 123 who opted to receive them for constituency work. This implements his August 19, 2026 announcement under Rule 110 in the Assembly.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr171226_1.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr171226_2.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr171226_3.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr171226_4.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr171226_5.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr171226_6.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr171226_7.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr171226_8.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr171226_9.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr171226_10.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr171226_11.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr171226_12.jpeg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr171226_1240.pdf"]
+  },
+  {
+    id: 20261218001,
+    dept: ["School Education Dept"],
+    date: "December 18, 2026",
+    dateValue: "2026-12-18",
+    title: "Hon’ble Minister for School Education, Tamil Development, Information and Publicity Bids Farewell to Hon’ble President of India Smt. Droupadi Murmu at Chennai Airport",
+    summary: "The Minister for School Education, Tamil Development, Information and Publicity Bids Farewell to the President of India Smt. Droupadi Murmu at Chennai Airport.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr181126_31.jpeg"],
+    pdfUrls: []
+  },
+  {
+    id: 20261218002,
+    dept: ["Govt of TN"],
+    date: "December 18, 2026",
+    dateValue: "2026-12-18",
+    title: "Hon’ble Speaker Distributes Government Welfare Assistance to Beneficiaries at National Minorities Rights Day Event in Tambaram",
+    summary: "The Speaker Distributes Government Welfare Assistance to Beneficiaries at National Minorities Rights Day Event in Tambaram.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr181126_30.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr181126_32.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr181126_33.jpeg"],
+    pdfUrls: []
+  },
+  {
+    id: 20261218003,
+    dept: ["CMO"],
+    date: "December 18, 2026",
+    dateValue: "2026-12-18",
+    title: "Hon’ble Chief Minister of Tamil Nadu attends the wedding reception of Mettupalayam MLA’s son in Udhagamandalam",
+    summary: "The Chief Minister of Tamil Nadu attends the wedding reception of Mettupalayam MLA’s son in Udhagamandalam.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr180126_1.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr180126_2.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20261218004,
+    dept: ["CMO"],
+    date: "December 18, 2026",
+    dateValue: "2026-12-18",
+    title: "Hon’ble Chief Minister of Tamil Nadu Visits Sundapatti in the Nilgiris and Distributes House Construction Work Orders and Welfare Assistance to Irular Community",
+    summary: "On December 18, 2026, the Chief Minister visited Sundapatti, an Irular hamlet in Kunjappanai panchayat, Kotagiri union, Nilgiris, and gave Vetri Veedu house-construction work orders to 10 beneficiaries, a nutrition kit to a pregnant woman, wheelchairs to two persons with disabilities, a water purifier for the anganwadi, sports equipment, educational materials and raincoats.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr181226_22.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr181226_23.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr181226_24.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr181226_25.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr181226_26.jpg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr181226_1256.pdf"]
+  },
+  {
+    id: 20261218005,
+    dept: ["PWD"],
+    date: "December 18, 2026",
+    dateValue: "2026-12-18",
+    title: "Hon’ble Minister for Public Works and Sports Development Inaugurates Asian Junior Fencing Cup 2026",
+    summary: "The Minister for Public Works and Sports Development Inaugurates Asian Junior Fencing Cup 2026.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr181226_34.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr181226_35.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr181226_36.jpeg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr181226_1255.pdf"]
+  },
+  {
+    id: 20261218006,
+    dept: ["Health Dept"],
+    date: "December 18, 2026",
+    dateValue: "2026-12-18",
+    title: "Tamil Nadu Government Issues Notification for Stray Vacancy Round Admissions to Diploma (DIP\\DNT) AYUSH Paramedical Courses for Academic Year 2026–2027 - English Version",
+    summary: "Tamil Nadu Government Issues Notification for Stray Vacancy Round Admissions to Diploma (DIP\\DNT) AYUSH Paramedical Courses for Academic Year 2026–2027 - English Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr181226_e_1254.pdf"]
+  },
+  {
+    id: 20261218007,
+    dept: ["Health Dept"],
+    date: "December 18, 2026",
+    dateValue: "2026-12-18",
+    title: "Tamil Nadu Government Issues Notification for Stray Vacancy Round Admissions to Diploma (DIP\\DNT) AYUSH Paramedical Courses for Academic Year 2026–2027  - Tamil Version",
+    summary: "Tamil Nadu Government Issues Notification for Stray Vacancy Round Admissions to Diploma (DIP\\DNT) AYUSH Paramedical Courses for Academic Year 2026–2027 - Tamil Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr181226_t_1254.pdf"]
+  },
+  {
+    id: 20261218008,
+    dept: ["CMO"],
+    date: "December 18, 2026",
+    dateValue: "2026-12-18",
+    title: "Hon’ble Minister for School Education, Tamil Development, Information and Publicity Presents Chief Minister’s Computer Tamil Award 2024 and Bharathidasan Young Writer Award 2025 in Chennai",
+    summary: "The Minister for School Education, Tamil Development, Information and Publicity Presents Chief Minister’s Computer Tamil Award 2024 and Bharathidasan Young Writer Award 2025 in Chennai.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr181126_27.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr181126_28.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr181126_29.jpeg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr181226_1253.pdf"]
+  },
+  {
+    id: 20261218009,
+    dept: ["Govt of TN"],
+    date: "December 18, 2026",
+    dateValue: "2026-12-18",
+    title: "Tamil Nadu Government Announces Auction of State Government Securities Worth ₹10,350 Crore - English Version",
+    summary: "Tamil Nadu Government Announces Auction of State Government Securities Worth ₹10,350 Crore - English Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr181226_e_1252.pdf"]
+  },
+  {
+    id: 20261218010,
+    dept: ["Govt of TN"],
+    date: "December 18, 2026",
+    dateValue: "2026-12-18",
+    title: "Tamil Nadu Government Announces Auction of State Government Securities Worth ₹10,350 Crore - Tamil Version",
+    summary: "Tamil Nadu Government Announces Auction of State Government Securities Worth ₹10,350 Crore - Tamil Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr181226_t_1252.pdf"]
+  },
+  {
+    id: 20261218011,
+    dept: ["Govt of TN"],
+    date: "December 18, 2026",
+    dateValue: "2026-12-18",
+    title: "Appointment of Social Worker Member to the Juvenile Justice Board under the Tamil Nadu Juvenile Justice Rules, 2017 - Tamil Version",
+    summary: "Appointment of Social Worker Member to the Juvenile Justice Board under the Tamil Nadu Juvenile Justice Rules, 2017 - Tamil Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr181226_t_1251.pdf"]
+  },
+  {
+    id: 20261218012,
+    dept: ["Govt of TN"],
+    date: "December 18, 2026",
+    dateValue: "2026-12-18",
+    title: "Appointment of Social Worker Member to the Juvenile Justice Board under the Tamil Nadu Juvenile Justice Rules, 2017 - English Version",
+    summary: "Appointment of Social Worker Member to the Juvenile Justice Board under the Tamil Nadu Juvenile Justice Rules, 2017 - English Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr181226_e_1251.pdf"]
+  },
+  {
+    id: 20261218013,
+    dept: ["Govt of TN"],
+    date: "December 18, 2026",
+    dateValue: "2026-12-18",
+    title: "Appointment of Chairperson and Member to the Child Welfare Committee under the Tamil Nadu Juvenile Justice Rules, 2017 - English Version",
+    summary: "Appointment of Chairperson and Member to the Child Welfare Committee under the Tamil Nadu Juvenile Justice Rules, 2017 - English Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr181226_e_1250.pdf"]
+  },
+  {
+    id: 20261218014,
+    dept: ["Govt of TN"],
+    date: "December 18, 2026",
+    dateValue: "2026-12-18",
+    title: "Appointment of Chairperson and Member to the Child Welfare Committee under the Tamil Nadu Juvenile Justice Rules, 2017 - Tamil Version",
+    summary: "Appointment of Chairperson and Member to the Child Welfare Committee under the Tamil Nadu Juvenile Justice Rules, 2017 - Tamil Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr181226_t_1250.pdf"]
+  },
+  {
+    id: 20261218015,
+    dept: ["CMO"],
+    date: "December 18, 2026",
+    dateValue: "2026-12-18",
+    title: "Hon’ble Chief Minister of Tamil Nadu Inaugurates 20 Projects Worth ₹49.72 Crore, Lays Foundation for 40 Projects Worth ₹62.35 Crore and Distributes Welfare Assistance to 2,760 Beneficiaries in the Nilgiris",
+    summary: "At a government function at Tamilagam Guest House, Nilgiris, on December 18, 2026, the Chief Minister opened 20 works worth ₹49.72 crore, laid foundations for 40 works worth ₹62.35 crore and gave ₹55.87 crore aid to 2,760 beneficiaries. Highlights: ₹27.25 crore 0.79 MLD water supply for Udhagamandalam Government Medical College Hospital, ₹43.61 crore police camp office and quarters at Pudumandhu, 500 Vetri Veedu work orders.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr180126_3.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr180126_4.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr180126_5.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr180126_6.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr180126_7.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr180126_8.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr180126_9.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr180126_10.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr180126_11.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr180126_12.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr180126_13.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr180126_14.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr180126_15.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr180126_16.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr180126_17.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr180126_18.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr180126_19.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr180126_20.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr180126_21.jpg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr181226_1249.pdf"]
+  },
+  {
+    id: 20261219001,
+    dept: ["Health Dept"],
+    date: "December 19, 2026",
+    dateValue: "2026-12-19",
+    title: "Hon’ble Minister for School Education, Tamil Development, Information and Publicity Inspects Special Medical Camp for Media Personnel at Secretariat in Chennai",
+    summary: "The Minister for School Education, Tamil Development, Information and Publicity Inspects Special Medical Camp for Media Personnel at Secretariat in Chennai.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr191226_1.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr191226_2.JPG", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr191226_3.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20261219002,
+    dept: ["CMO"],
+    date: "December 19, 2026",
+    dateValue: "2026-12-19",
+    title: "Hon’ble Chief Minister of Tamil Nadu allocates Tamil Nadu Urban Habitat Development Board housing units to residents of Bharat Rajiv Gandhi Nagar in Kolathur",
+    summary: "The Chief Minister of Tamil Nadu allocates Tamil Nadu Urban Habitat Development Board housing units to residents of Bharat Rajiv Gandhi Nagar in Kolathur.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr191226_1259.pdf"]
+  },
+  {
+    id: 20261219003,
+    dept: ["CMO"],
+    date: "December 19, 2026",
+    dateValue: "2026-12-19",
+    title: "Hon’ble Chief Minister of Tamil Nadu Inspects Breakthrough of TBM ‘PEACOCK’ After Completing 1,898-Metre Tunnel Stretch in Chennai Metro Rail Project Phase II",
+    summary: "On December 19, 2026, the Chief Minister inspected the breakthrough of TBM 'PEACOCK' (S-1074B) at Boat Club after a 1,898 m tunnel drive from Panagal Park, T. Nagar, on Corridor 4 of Chennai Metro Phase II, passing under Nandanam station and the operational metro line. Run by CemIndia Projects Ltd (contract UG-02), it is Phase II's 31st TBM breakthrough; Phase II spans 118.9 km.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr191226_1258.pdf"]
+  },
+  {
+    id: 20261219004,
+    dept: ["Water Resources Dept"],
+    date: "December 19, 2026",
+    dateValue: "2026-12-19",
+    title: "Hon’ble Minister for Rural Development and Water Resources Writes to Union Minister Seeking Timely Payment of Wages to Rural Workers",
+    summary: "The Minister for Rural Development and Water Resources Writes to Union Minister Seeking Timely Payment of Wages to Rural Workers.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr191226_1257.pdf"]
+  },
+  {
+    id: 20261220001,
+    dept: ["Water Resources Dept"],
+    date: "December 20, 2026",
+    dateValue: "2026-12-20",
+    title: "Water Resources Department Officials Visit Tirupati to Secure Tamil Nadu’s Due Share of 12 TMC of Water Under the Krishna Water Supply Project",
+    summary: "Water Resources Department Officials Visit Tirupati to Secure Tamil Nadu’s Due Share of 12 TMC of Water Under the Krishna Water Supply Project.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr201226_1260.pdf"]
+  },
+  {
+    id: 20261221001,
+    dept: ["CMO"],
+    date: "December 21, 2026",
+    dateValue: "2026-12-21",
+    title: "Hon’ble Chief Minister of Tamil Nadu Chairs Review Meeting to Assess Progress and Expenditure of Key Schemes Announced by 15 Government Departments",
+    summary: "On December 21, 2026, the Chief Minister chaired a Secretariat review of the current status and expenditure of key schemes announced by 15 government departments, attended by Chief Secretary M. Saikumar and senior officials.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr211226_8.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20261221002,
+    dept: ["CMO"],
+    date: "December 21, 2026",
+    dateValue: "2026-12-21",
+    title: "Naruvi Hospitals Chairman and Managing Director Dr. G.V. Sampath Calls on Hon’ble Chief Minister of Tamil Nadu at the Secretariat",
+    summary: "Naruvi Hospitals Chairman and Managing Director Dr. G.V. Sampath Calls on the Chief Minister of Tamil Nadu at the Secretariat.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr211226_6.jpg"],
+    pdfUrls: [],
+    highlight: true
+  },
+  {
+    id: 20261221003,
+    dept: ["CMO"],
+    date: "December 21, 2026",
+    dateValue: "2026-12-21",
+    title: "Hon’ble Chief Minister of Tamil Nadu Meets Representatives of Booksellers and Publishers Association of South India (BAPASI) at the Secretariat",
+    summary: "The Chief Minister of Tamil Nadu Meets Representatives of Booksellers and Publishers Association of South India (BAPASI) at the Secretariat.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr211226_7.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20261221004,
+    dept: ["Govt of TN"],
+    date: "December 21, 2026",
+    dateValue: "2026-12-21",
+    title: "Tamil Nadu Government Orders Release of Water from Kuthiraiyaru Dam for Drinking Water Needs of People and Livestock",
+    summary: "Tamil Nadu Government Orders Release of Water from Kuthiraiyaru Dam for Drinking Water Needs of People and Livestock.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr211226_1267.pdf"]
+  },
+  {
+    id: 20261221005,
+    dept: ["CMO"],
+    date: "December 21, 2026",
+    dateValue: "2026-12-21",
+    title: "Hon’ble Chief Minister of Tamil Nadu Writes to Prime Minister Seeking Cancellation of Conditional Wildlife Clearance Recommendations for Karnataka’s Mekedatu Project",
+    summary: "On December 21, 2026, Chief Minister C. Joseph Vijay wrote to PM Narendra Modi objecting to the NBWL Standing Committee's conditional clearance for survey, investigation and borehole drilling at Karnataka's proposed Mekedatu dam site. Citing the Cauvery Tribunal Final Award (Clause XI) and the Supreme Court's 16.02.2018 judgment, he urged the PM to have MoEF&CC cancel it and advise Karnataka not to drill without Tamil Nadu's consent.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr211226_1266.pdf"]
+  },
+  {
+    id: 20261221006,
+    dept: ["CMO"],
+    date: "December 21, 2026",
+    dateValue: "2026-12-21",
+    title: "Hon’ble Chief Minister of Tamil Nadu to Chair All-Party Meeting on Mekedatu Dam Issue on December 28, 2026",
+    summary: "The Chief Minister will chair a consultative meeting of leaders/representatives of all legislature parties on the Mekedatu dam issue on December 28, 2026, at 11 a.m. at Kalaivanar Arangam, Chennai, after the National Board for Wildlife recommended allowing Karnataka to conduct borehole surveys at Mekedatu across the Cauvery.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr211226_1265.pdf"]
+  },
+  {
+    id: 20261221007,
+    dept: ["Govt of TN"],
+    date: "December 21, 2026",
+    dateValue: "2026-12-21",
+    title: "Tamil Nadu Government Implements Sanitation Workers Development Scheme to Ensure Safety, Dignity and Zero Fatality - English Version",
+    summary: "The Municipal Administration and Water Supply Department said it is implementing the Sanitation Workers Development Scheme (2022) and the Centre's NAMASTE scheme: mechanised cleaning, PPE, training, emergency response units, health and social security cover. It prohibited manual entry into sewers/septic tanks, promoted helpline 14420, and warned 2013 Manual Scavengers Act violations carry up to 2 years' jail or ₹2 lakh fine (5 years/₹5 lakh for repeat offences).",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr211226_e_1264.pdf"]
+  },
+  {
+    id: 20261221008,
+    dept: ["Govt of TN"],
+    date: "December 21, 2026",
+    dateValue: "2026-12-21",
+    title: "Tamil Nadu Government Implements Sanitation Workers Development Scheme to Ensure Safety, Dignity and Zero Fatality - Tamil Version",
+    summary: "Tamil Nadu Government Implements Sanitation Workers Development Scheme to Ensure Safety, Dignity and Zero Fatality - Tamil Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr211226_t_1264.pdf"]
+  },
+  {
+    id: 20261221009,
+    dept: ["CMO"],
+    date: "December 21, 2026",
+    dateValue: "2026-12-21",
+    title: "Hon’ble Chief Minister of Tamil Nadu Shares Social Media Post on Archaeological Excavations at Karivalamvandanallur–Malaiyadipatti in Tenkasi District",
+    summary: "The Chief Minister of Tamil Nadu Shares Social Media Post on Archaeological Excavations at Karivalamvandanallur–Malaiyadipatti in Tenkasi District.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr211226_1263.pdf"]
+  },
+  {
+    id: 20261221010,
+    dept: ["School Education Dept"],
+    date: "December 21, 2026",
+    dateValue: "2026-12-21",
+    title: "Hon’ble Minister for Higher Education Announces General Counselling for Transfer of Non-Teaching Staff in Government Colleges",
+    summary: "The Minister for Higher Education Announces General Counselling for Transfer of Non-Teaching Staff in Government Colleges.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr211226_1262.pdf"]
+  },
+  {
+    id: 20261221011,
+    dept: ["CMO"],
+    date: "December 21, 2026",
+    dateValue: "2026-12-21",
+    title: "Hon’ble Chief Minister of Tamil Nadu Sanctions ₹12.34 Crore to 64 Beneficiaries Under TANSEED and Tamil Nadu Space Tech Funds",
+    summary: "On December 21, 2026, at a TANSIM event at CMRL's Nandanam complex, the Chief Minister issued sanction orders totalling ₹12.34 crore to 64 startups: ₹7 crore to 51 under TANSEED's 8th edition (selected from 926 applicants; from 17 districts; 20 women-led) and ₹5.34 crore to 13 under the TN Space Tech Fund, including Agnikul Cosmos, Big Bang Boom Solutions, Hather Rockets and OrbitAid Aerospace.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr211226_1.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr211226_2.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr211226_3.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr211226_4.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr211226_5.jpg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr211226_1261.pdf"]
+  },
+  {
+    id: 20261222001,
+    dept: ["Govt of TN"],
+    date: "December 22, 2026",
+    dateValue: "2026-12-22",
+    title: "Tamil Nadu Government to Disburse ₹4.52 Crore as Monsoon Maintenance Allowance to 9,049 Potters for 2026–2027",
+    summary: "Tamil Nadu Government to Disburse ₹4.52 Crore as Monsoon Maintenance Allowance to 9,049 Potters for 2026–2027.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr221226_11.jpg"],
+    pdfUrls: []
+  },
+  {
+    id: 20261222002,
+    dept: ["Water Resources Dept"],
+    date: "December 22, 2026",
+    dateValue: "2026-12-22",
+    title: "Tamil Nadu Government Orders Release of Water from Palar-Porundalar Dam for Drinking Water Needs and Irrigation",
+    summary: "Tamil Nadu Government Orders Release of Water from Palar-Porundalar Dam for Drinking Water Needs and Irrigation.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr221226_1268.pdf"]
+  },
+  {
+    id: 20261223001,
+    dept: ["CMO"],
+    date: "December 23, 2026",
+    dateValue: "2026-12-23",
+    title: "Communist Party of India  National and Tamil Nadu Leaders Meet Hon’ble Chief Minister of Tamil Nadu to Discuss Various Demands at the Secretariat",
+    summary: "Communist Party of India National and Tamil Nadu Leaders Meet the Chief Minister of Tamil Nadu to Discuss Various Demands at the Secretariat.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr231226_5.jpeg"],
+    pdfUrls: []
+  },
+  {
+    id: 20261223002,
+    dept: ["CMO"],
+    date: "December 23, 2026",
+    dateValue: "2026-12-23",
+    title: "Hon’ble Chief Minister of Tamil Nadu  Chairs Review Meeting to Ensure Uninterrupted Drinking Water Supply Across Tamil Nadu During Summer",
+    summary: "At a December 23, 2026 review, the Chief Minister considered emergency plans to add 1,008.06 MLD of drinking water daily for summer: Chennai 353 MLD, TWAD schemes 153, corporations/municipalities 245.21, town panchayats 38.85 and rural areas 218. Rainfall to December 21 was 571.5 mm, 24% below normal; about 80% of 14,141 irrigation tanks are under half full. Collectors must monitor supply daily.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr231226_4.JPG"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr231226_1273.pdf"]
+  },
+  {
+    id: 20261223003,
+    dept: ["CMO"],
+    date: "December 23, 2026",
+    dateValue: "2026-12-23",
+    title: "Chennai to Host Inaugural Round of ‘Total Chess World Championship’ in March 2027 – FIDE Vice President Viswanathan Anand Meets Hon’ble Chief Minister  of Tamil Nadu",
+    summary: "FIDE Deputy President Viswanathan Anand and Norway Chess representative Nandini Kumar met the Chief Minister on December 23, 2026. Chennai will host the opening leg of the FIDE-recognised Total Chess World Championship Tour, created by Norway Chess, in March 2027, and its opening legs for three years (2027–2029). The CM said facilities would be provided through the Sports Development Authority of Tamil Nadu.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr231226_1.jpg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr231226_2.jpg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr231226_1272.pdf"]
+  },
+  {
+    id: 20261223004,
+    dept: ["Govt of TN"],
+    date: "December 23, 2026",
+    dateValue: "2026-12-23",
+    title: "Online Applications Invited for Special Scholarship Schemes (ELITE, MIMS and CDS) for Outstanding Sportspersons and Para-Sportspersons - Tamil Version",
+    summary: "Online Applications Invited for Special Scholarship Schemes (ELITE, MIMS and CDS) for Outstanding Sportspersons and Para-Sportspersons - Tamil Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr231226_t_1271.pdf"]
+  },
+  {
+    id: 20261223005,
+    dept: ["Govt of TN"],
+    date: "December 23, 2026",
+    dateValue: "2026-12-23",
+    title: "Online Applications Invited for Special Scholarship Schemes (ELITE, MIMS and CDS) for Outstanding Sportspersons and Para-Sportspersons - English Version",
+    summary: "Online Applications Invited for Special Scholarship Schemes (ELITE, MIMS and CDS) for Outstanding Sportspersons and Para-Sportspersons - English Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr231226_e_1271.pdf"]
+  },
+  {
+    id: 20261223006,
+    dept: ["CMO"],
+    date: "December 23, 2026",
+    dateValue: "2026-12-23",
+    title: "Hon’ble Chief Minister of Tamil Nadu Shares National Farmers’ Day Message",
+    summary: "The Chief Minister of Tamil Nadu Shares National Farmers’ Day Message.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr231226_1270.pdf"]
+  },
+  {
+    id: 20261223007,
+    dept: ["CMO"],
+    date: "December 23, 2026",
+    dateValue: "2026-12-23",
+    title: "Hon’ble Chief Minister of Tamil Nadu Announces ₹1,000 Crore Initial Relief Assistance for Farmers in 24 Drought-Affected Districts",
+    summary: "The Chief Minister ordered an initial ₹1,000 crore and the government declared 24 districts drought-affected over the northeast monsoon deficit: Ariyalur, Cuddalore, Dharmapuri, Erode, Chengalpattu, Kancheepuram, Kanniyakumari, Karur, Krishnagiri, Madurai, Mayiladuthurai, Nagapattinam, Namakkal, Perambalur, Pudukkottai, Salem, Thanjavur, Tiruvallur, Tiruvannamalai, Tiruvarur, Tiruppur, Ranipet, Kallakurichi, Villupuram. Funds cover drinking water, fodder, water-body restoration, crop-loss relief and short-to-medium-term loan conversion.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr231226_1269.pdf"]
+  },
+  {
+    id: 20261224001,
+    dept: ["CMO"],
+    date: "December 24, 2026",
+    dateValue: "2026-12-24",
+    title: "Hon’ble Chief Minister of Tamil Nadu paid floral tributes to the portraits of Thanthai Periyar and former Chief Minister Puratchi Thalaivar Dr. M.G.R. at the Cabinet Meeting Hall in the Secretariat, on the occasion of their death anniversaries.",
+    summary: "The Chief Minister of Tamil Nadu paid floral tributes to the portraits of Thanthai Periyar and former Chief Minister Puratchi Thalaivar Dr. M.G.R. at the Cabinet Meeting Hall in the Secretariat, on the occasion of their death anniversaries.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr241226_7.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr241226_8.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr241226_9.jpeg"],
+    pdfUrls: []
+  },
+  {
+    id: 20261224002,
+    dept: ["Govt of TN"],
+    date: "December 24, 2026",
+    dateValue: "2026-12-24",
+    title: "The Hon’ble Minister for Micro, Small and Medium Enterprises inaugurated a new Poompuhar sales outlet in Bengaluru, the capital of the state of Karnataka, on 23.12.2026.",
+    summary: "The Minister for Micro, Small and Medium Enterprises inaugurated a new Poompuhar sales outlet in Bengaluru, the capital of the state of Karnataka, on 23.12.2026.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr241226_12.jpeg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr241226_1281.pdf"]
+  },
+  {
+    id: 20261224003,
+    dept: ["Govt of TN"],
+    date: "December 24, 2026",
+    dateValue: "2026-12-24",
+    title: "Finance Department - English Version.",
+    summary: "The Finance Department notified that the outstanding balance of the 7.20% Tamil Nadu State Development Loan (SDL) 2027 will be repaid at par on January 25, 2027, with interest up to January 24, 2027; no interest accrues thereafter. Holders without electronic bank mandates should tender securities at the Public Debt Office 20 days in advance.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr241226_e_1280.pdf"]
+  },
+  {
+    id: 20261224004,
+    dept: ["Govt of TN"],
+    date: "December 24, 2026",
+    dateValue: "2026-12-24",
+    title: "Finance Department - Tamil Version.",
+    summary: "Finance Department - Tamil Version.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr241226_t_1280.pdf"]
+  },
+  {
+    id: 20261224005,
+    dept: ["PWD"],
+    date: "December 24, 2026",
+    dateValue: "2026-12-24",
+    title: "Sports Development Authority of Tamil Nadu - Silambam Rules and standards for referees and umpires have been published on the SDAT website. Comments and clarifications are invited.",
+    summary: "Sports Development Authority of Tamil Nadu - Silambam Rules and standards for referees and umpires have been published on the SDAT website. Comments and clarifications are invited.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr241226_1279.pdf"]
+  },
+  {
+    id: 20261224006,
+    dept: ["CMO"],
+    date: "December 24, 2026",
+    dateValue: "2026-12-24",
+    title: "At a Cabinet meeting chaired by the Hon’ble Chief Minister of Tamil Nadu, approval was granted for new industrial investment projects with an outlay of 97,060.13 crore, which will generate employment opportunities for 40,335 individuals.",
+    summary: "At the fourth Cabinet meeting, chaired by the Chief Minister on December 24, 2026, 17 new industrial projects worth ₹97,060.13 crore creating 40,335 jobs were approved, with ₹54,783.64 crore in incentives, across Coimbatore, Krishnagiri, Chennai, Kancheepuram, Tiruvallur, Tirunelveli, Salem and backward districts Cuddalore, Ramanathapuram, Sivaganga, Theni and Thoothukudi. MoUs since May 2026 total ₹1,73,851.91 crore and 1,99,024 jobs.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr241226_10.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr241226_11.jpeg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr241226_1278.pdf"],
+    highlight: true
+  },
+  {
+    id: 20261224007,
+    dept: ["CMO"],
+    date: "December 24, 2026",
+    dateValue: "2026-12-24",
+    title: "In accordance with the directive of the  Hon’ble Chief Minister of Tamil Nadu, an allocation of Rs. 476.43 crore has been made for compensation cases related to accidents involving government buses.",
+    summary: "On the Chief Minister's orders, ₹476.43 crore was sanctioned for 3,448 pending motor accident compensation cases of the eight state transport corporations, to be paid through the Tamil Nadu Transport Development Finance Corporation. This implements the Transport Minister's September 8, 2026 Assembly announcement of ₹500.67 crore for such cases.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr241226_1277.pdf"]
+  },
+  {
+    id: 20261224008,
+    dept: ["CMO"],
+    date: "December 24, 2026",
+    dateValue: "2026-12-24",
+    title: "The  Hon’ble Chief Minister of Tamil Nadu inaugurated two hostel buildings—one for postgraduate medical students at the Madras Medical College and the other for students at the Tamil Nadu Government Dental College—constructed at a cost of Rs. 167.14 crore.",
+    summary: "On December 24, 2026, the Chief Minister opened two hostels worth ₹167.14 crore on the Tamil Nadu Government Dental College campus, Chennai: a ₹102.24 crore ten-floor Madras Medical College postgraduate hostel (305 rooms, 614 students) and a ₹64.90 crore Dental College student hostel (157 rooms, 376 students), with gyms, study and recreation rooms.",
+    imageUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr241226_1.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr241226_2.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr241226_3.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr241226_4.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr241226_5.jpeg", "https://cms.tn.gov.in/cms_migrated/document/press_release/pr241226_6.jpeg"],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr241226_1276.pdf"]
+  },
+  {
+    id: 20261224009,
+    dept: ["CMO"],
+    date: "December 24, 2026",
+    dateValue: "2026-12-24",
+    title: "Hon’ble CM Social Message on the Death Anniversary of Puratchi Thalaivar M.G.R.",
+    summary: "The CM Social Message on the Death Anniversary of Puratchi Thalaivar M.G.R.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr241226_1275.pdf"]
+  },
+  {
+    id: 20261224010,
+    dept: ["CMO"],
+    date: "December 24, 2026",
+    dateValue: "2026-12-24",
+    title: "Hon’ble CM Social Media Message on the Death Anniversary of E.V.R. Periyar.",
+    summary: "The CM Social Media Message on the Death Anniversary of E.V.R. Periyar.",
+    imageUrls: [],
+    pdfUrls: ["https://cms.tn.gov.in/cms_migrated/document/press_release/pr241226_1274.pdf"]
+  },
 ];

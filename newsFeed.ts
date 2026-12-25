@@ -957,4 +957,133 @@ export const newsFeed: FeedItem[] = [
     source: "Source: CMO Press Release",
     color: "#64a8ff"
   },
+  {
+    id: 20261212001,
+    date: "December 12, 2026",
+    dateValue: "2026-12-12",
+    text: "Vetri Veedu housing: unit cost raised to ₹5 lakh per house on the CM's orders, with 70,000 houses targeted this financial year at ₹3,500 crore. A GO amending the scheme rules lets eligible families missed in earlier surveys be included; bribery complaints can be made at police stations or Collectorates.",
+    source: "Source: Govt of TN Press Release",
+    color: "#FF6B00"
+  },
+  {
+    id: 20261212002,
+    date: "December 12, 2026",
+    dateValue: "2026-12-12",
+    text: "Speaker J.C.D. Prabhakar dismisses AIADMK leader Edappadi K. Palaniswami's petition to disqualify four former AIADMK MLAs — S. Jayakumar, Maragatham Kumaravel, P. Sathyabama and Esakki Subbaiah — who backed the government in the May 13 trust vote and later joined TVK, ruling within the Madras High Court's two-month deadline.",
+    source: "Source: UNI / Dynamite News",
+    color: "#1A73E8"
+  },
+  {
+    id: 20261215001,
+    date: "December 15, 2026",
+    dateValue: "2026-12-15",
+    text: "Thiruparankundram contempt case: the Supreme Court rejects Tamil Nadu officials' explanations as 'passing the buck', orders their call, WhatsApp and email records to be preserved, and directs the Chief Secretary, DGP and other noticees to appear in person on January 11, 2027.",
+    source: "Source: Verdictum / Indian Masterminds",
+    color: "#FF4757"
+  },
+  {
+    id: 20261216001,
+    date: "December 16, 2026",
+    dateValue: "2026-12-16",
+    text: "CM Vijay launches 30 more services under the 'SimpleGov' initiative — including 12 SIPCOT NOCs, Legal Metrology and fertiliser licences, clinical-establishment registrations and three pension schemes for destitute widows, deserted and unmarried women — and receives President Droupadi Murmu at Chennai Airport.",
+    source: "Source: CMO Press Release",
+    color: "#FF6B00"
+  },
+  {
+    id: 20261217001,
+    date: "December 17, 2026",
+    dateValue: "2026-12-17",
+    text: "CM Vijay hands over government SUVs to 75 MLAs (of 123 who opted in) for constituency work, implementing his August 19 Rule 110 announcement; all DMK MLAs, the Left parties and two PMK MLAs declined the vehicles.",
+    source: "Source: CMO Press Release / The News Minute",
+    color: "#1A73E8"
+  },
+  {
+    id: 20261217002,
+    date: "December 17, 2026",
+    dateValue: "2026-12-17",
+    text: "Supreme Court issues notice on the AIADMK whip's appeal against the Madras High Court verdict upholding the Speaker's acceptance of the resignations of six AIADMK MLAs who backed the TVK government; no stay granted.",
+    source: "Source: LiveLaw / Bar & Bench",
+    color: "#1A73E8"
+  },
+  {
+    id: 20261218001,
+    date: "December 18, 2026",
+    dateValue: "2026-12-18",
+    text: "In the Nilgiris, CM Vijay opens 20 projects worth ₹49.72 crore, lays foundations for 40 worth ₹62.35 crore and gives ₹55.87 crore of aid to 2,760 beneficiaries; at the Irular hamlet of Sundapatti he hands out Vetri Veedu house-construction orders.",
+    source: "Source: CMO Press Release",
+    color: "#FF6B00"
+  },
+  {
+    id: 20261218002,
+    date: "December 18, 2026",
+    dateValue: "2026-12-18",
+    text: "Madras High Court: a full bench holds that using temple funds to pay HR&CE department staff is a 'colourable exercise' and that the levy of up to 12% lacks legal authority; separately, the first bench issues notice on DMK MLA T.R.B. Rajaa's petition challenging the scrapping of the Parandur airport project, listed for January.",
+    source: "Source: DT Next / LiveLaw",
+    color: "#FF4757"
+  },
+  {
+    id: 20261219001,
+    date: "December 19, 2026",
+    dateValue: "2026-12-19",
+    text: "CM Vijay inspects the breakthrough of tunnel boring machine 'Peacock' at Boat Club after a 1,898 m drive from Panagal Park on Corridor 4 of Chennai Metro Phase II — the project's 31st TBM breakthrough.",
+    source: "Source: CMO Press Release",
+    color: "#1A73E8"
+  },
+  {
+    id: 20261221001,
+    date: "December 21, 2026",
+    dateValue: "2026-12-21",
+    text: "Mekedatu: after the National Board for Wildlife standing committee recommended letting Karnataka drill 20 survey boreholes in the Cauvery Wildlife Sanctuary, CM Vijay writes to PM Modi urging its cancellation, citing the Cauvery Tribunal award and the 2018 Supreme Court judgment, and calls an all-party meeting for December 28; the DMK says it will attend.",
+    source: "Source: CMO Press Release / DT Next",
+    color: "#FF4757"
+  },
+  {
+    id: 20261221002,
+    date: "December 21, 2026",
+    dateValue: "2026-12-21",
+    text: "₹12.34 crore sanctioned to 64 startups: ₹7 crore to 51 under TANSEED's 8th edition (20 women-led, from 17 districts) and ₹5.34 crore to 13 under the Tamil Nadu Space Tech Fund, including Agnikul Cosmos and Hather Rockets.",
+    source: "Source: CMO Press Release",
+    color: "#00C9A7"
+  },
+  {
+    id: 20261222001,
+    date: "December 22, 2026",
+    dateValue: "2026-12-22",
+    text: "DVAC registers a ₹10.19 crore disproportionate-assets case against former DMK minister R. Sakkarapani and his wife, with searches at 26 locations; M.K. Stalin calls it political vendetta.",
+    source: "Source: DT Next",
+    color: "#FF4757"
+  },
+  {
+    id: 20261223001,
+    date: "December 23, 2026",
+    dateValue: "2026-12-23",
+    text: "Government declares 24 districts drought-affected after a weak North East monsoon (rainfall 24% below normal) and releases ₹1,000 crore as first-phase relief for drinking water, fodder, water-body restoration, crop-loss relief and loan conversion. A summer plan adds 1,008 MLD of drinking water a day; a ministers' committee is inspecting crops in the Delta and southern districts.",
+    source: "Source: CMO Press Release",
+    color: "#FF4757"
+  },
+  {
+    id: 20261223002,
+    date: "December 23, 2026",
+    dateValue: "2026-12-23",
+    text: "FIDE's Viswanathan Anand calls on CM Vijay: Chennai will host the opening leg of the Total Chess World Championship Tour, created by Norway Chess, in March 2027 and for its first three years (2027–2029).",
+    source: "Source: CMO Press Release",
+    color: "#64a8ff"
+  },
+  {
+    id: 20261224001,
+    date: "December 24, 2026",
+    dateValue: "2026-12-24",
+    text: "Fourth Cabinet meeting approves 17 industrial projects worth ₹97,060.13 crore creating 40,335 jobs, with ₹54,783.64 crore of incentives, across Coimbatore, Krishnagiri, Chennai, Kancheepuram, Tiruvallur, Tirunelveli, Salem and backward districts. MoUs signed since May now total ₹1,73,851.91 crore and 1,99,024 projected jobs. The Cabinet also ratifies the cancellation of the Parandur airport project.",
+    source: "Source: CMO Press Release / The Federal",
+    color: "#00C9A7",
+    highlight: true
+  },
+  {
+    id: 20261224002,
+    date: "December 24, 2026",
+    dateValue: "2026-12-24",
+    text: "₹476.43 crore sanctioned to settle 3,448 pending motor-accident compensation cases of the state transport corporations; CM Vijay also opens ₹167.14 crore hostels for Madras Medical College postgraduates (614 students) and Government Dental College students (376).",
+    source: "Source: CMO Press Release",
+    color: "#FF6B00"
+  },
 ];

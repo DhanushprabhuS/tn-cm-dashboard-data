@@ -245,7 +245,7 @@ export const assemblyLog: AssemblySession[] = [
     month: "August 2026",
     badgeLabel: "Day 18",
     badgeClass: "",
-    title: "📜 Twin Resolutions — NEET Abolition &amp; Opposing FCRA Amendment",
+    title: "📜 Twin Resolutions — NEET Abolition & Opposing FCRA Amendment",
     highlights: [
       "Assembly <strong>unanimously adopted</strong> a resolution moved by Health Minister <strong>K. Arunraaj</strong> urging the Centre to abolish NEET for UG medical admissions in favour of Class 12 marks; only the lone BJP MLA walked out.",
       "Assembly also <strong>unanimously adopted</strong> a resolution moved by Minister <strong>Rajmohan</strong> opposing the proposed Foreign Contribution (Regulation) Amendment Bill, 2026, following a meeting between Christian and Muslim community leaders and CM Vijay the day before.",
@@ -315,7 +315,7 @@ export const assemblyLog: AssemblySession[] = [
     month: "August 2026",
     badgeLabel: "Day 22",
     badgeClass: "",
-    title: "🏥 ₹25 Lakh Health Cover Announced — &apos;Files&apos; Warning to DMK",
+    title: "🏥 ₹25 Lakh Health Cover Announced — 'Files' Warning to DMK",
     highlights: [
       "<strong>CM Vijay</strong> (Rule 110): CM&apos;s Comprehensive Health Insurance cover raised from <strong>₹5 lakh to ₹25 lakh</strong> a year; ₹300 crore 400-bed super-speciality hospital at Perambur; ₹673.44 crore Cancer Care Mission; milk procurement price raised from ₹38 to ₹41 per litre; vehicles and allowances for MLAs.",
       "Demands for <strong>Water Resources, Rural Development &amp; Panchayat Raj and Tourism</strong> — Water Resources Minister <strong>N. Anand</strong> announced 10,000 new ponds at ₹650 crore.",
@@ -331,7 +331,7 @@ export const assemblyLog: AssemblySession[] = [
     month: "August 2026",
     badgeLabel: "Day 23",
     badgeClass: "",
-    title: "🌾 Food &amp; Cooperation Demands",
+    title: "🌾 Food & Cooperation Demands",
     highlights: [
       "Demands for <strong>Food &amp; Consumer Protection</strong> (Minister P. Venkataramanan) and <strong>Cooperation</strong> (Minister V. Gandhiraj).",
       "Announced: 100 new direct paddy procurement centres and 150 new fair-price shops.",
@@ -345,7 +345,7 @@ export const assemblyLog: AssemblySession[] = [
     month: "August 2026",
     badgeLabel: "Day 24",
     badgeClass: "",
-    title: "⚖️ Justice, Energy &amp; HR&amp;CE Demands — &apos;Corruption Files&apos; Row",
+    title: "⚖️ Justice, Energy & HR&CE Demands — 'Corruption Files' Row",
     highlights: [
       "Demands for Administration of Justice, Prisons, Energy, Law, HR&amp;CE and Special Programme Implementation.",
       "Leader of Opposition <strong>Udhayanidhi Stalin</strong> dared the CM to open the &apos;corruption files&apos;; the Speaker warned that broadcasting expunged remarks could be a breach of privilege.",
@@ -359,7 +359,7 @@ export const assemblyLog: AssemblySession[] = [
     month: "August 2026",
     badgeLabel: "Day 25",
     badgeClass: "",
-    title: "🍳 Free LPG, Vettri Payanam &amp; Parandur Withdrawal",
+    title: "🍳 Free LPG, Vettri Payanam & Parandur Withdrawal",
     highlights: [
       "<strong>CM Vijay</strong> (Rule 110): &apos;Annapoorani Super Six&apos; — 3 free LPG cylinders a year for ~1.3 crore families from Pongal 2027; &apos;Vettri Payanam&apos; free bus travel for women extended to Express, Deluxe and mofussil buses from October 2; <strong>Parandur airport project withdrawn</strong>, with Terminal-5 planned at Chennai airport.",
       "<strong>DMK walked out</strong> over the Parandur withdrawal after the Speaker refused a debate under Rule 55.",
@@ -375,7 +375,7 @@ export const assemblyLog: AssemblySession[] = [
     month: "August 2026",
     badgeLabel: "Day 26",
     badgeClass: "",
-    title: "🏭 Industries &amp; IT Demands",
+    title: "🏭 Industries & IT Demands",
     highlights: [
       "Demands for <strong>Natural Resources</strong> (Dr T.K. Prabhu), <strong>Industries</strong> (S. Keerthana) and <strong>IT &amp; Digital Services</strong> (Dr R. Kumar).",
       "Heated exchanges over the six vacant Assembly constituencies.",
@@ -389,7 +389,7 @@ export const assemblyLog: AssemblySession[] = [
     month: "August 2026",
     badgeLabel: "Day 27",
     badgeClass: "",
-    title: "🤝 Social Justice &amp; Minorities Demands — First Question Hour",
+    title: "🤝 Social Justice & Minorities Demands — First Question Hour",
     highlights: [
       "Question Hour held for the first time in the session.",
       "Demands for <strong>Social Justice</strong> (Vanni Arasu) and <strong>BC/MBC &amp; Minorities Welfare</strong> (V. Sampathkumar, A.M. Shahjahan).",
@@ -418,7 +418,7 @@ export const assemblyLog: AssemblySession[] = [
     month: "August 2026",
     badgeLabel: "Day 29",
     badgeClass: "",
-    title: "⚡ Power, Semiconductor &amp; FinTech Announcements",
+    title: "⚡ Power, Semiconductor & FinTech Announcements",
     highlights: [
       "<strong>CM Vijay</strong> (Rule 110): ₹33,066 crore Transmission Improvement Scheme; ₹20,800 crore 1,600 MW supercritical plant at Thoothukudi (PPP); ₹175 crore SIPCOT Semiconductor Park at Mathuramangalam; ₹400 crore Coimbatore FinTech Hub.",
       "Demands for Welfare of the Differently Abled (moved by the CM), Prohibition &amp; Excise, Social Welfare and Agriculture — debates on 32 departments completed.",
@@ -433,7 +433,7 @@ export const assemblyLog: AssemblySession[] = [
     month: "September 2026",
     badgeLabel: "Day 30",
     badgeClass: "",
-    title: "🧵 Handlooms, Labour &amp; MSME Demands",
+    title: "🧵 Handlooms, Labour & MSME Demands",
     highlights: [
       "Demands for Handlooms &amp; Textiles, Khadi &amp; Handicrafts, Labour Welfare &amp; Skill Development and MSME.",
       "Handlooms Minister <strong>M. Vijay Balaji</strong> announced wage increases for weavers.",
